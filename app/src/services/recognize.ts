@@ -1,7 +1,7 @@
 import type { Book, CandidateRef, Detection } from '../db/types';
 import { uid } from '../db/db';
 import { getPhoto, listBooks, listDetections, saveDetections, updateDetection, updatePhoto } from '../db/repo';
-import { fallbackQuery, match, queryFromOcr, type MatchResult } from '../match/matcher';
+import { fallbackQuery, match, queryFromOcr, titleIsOtherCandidatesAuthor, type MatchResult } from '../match/matcher';
 import { minAreaRect, rectPoints, type Pt } from '../pipeline/geometry';
 import { orderTL } from '../pipeline/segment';
 import type { PipelineResult, SpineResult } from '../pipeline/pipeline';
@@ -214,7 +214,9 @@ export async function lookupOnline(
         const recs = found.map((c, i) => ({ ...c, id: `${c.source}:${c.sourceId ?? i}` }));
         const m = match(d.ocrText, recs);
         // an online record without author cannot be confirmed from the title alone
-        const conf = m.candidates[0] && !m.candidates[0].record.authors?.length ? Math.min(m.confidence, 0.7) : m.confidence;
+        let conf = m.candidates[0] && !m.candidates[0].record.authors?.length ? Math.min(m.confidence, 0.7) : m.confidence;
+        // only the author's name was read and the results contain books about that person
+        if (m.candidates[0] && titleIsOtherCandidatesAuthor(m.candidates[0].record, recs)) conf = Math.min(conf, 0.6);
         if (m.candidates.length && conf > best.conf) {
           best = { conf, cands: m.candidates.map((c) => ({ ...(c.record as CandidateRef), score: c.score })) };
         }

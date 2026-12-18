@@ -292,3 +292,22 @@ export function fallbackQuery(query: string, keep = 3): string {
   const longest = new Set(words.slice().sort((a, b) => b.length - a.length).slice(0, keep));
   return words.filter((w) => longest.has(w)).join(' ');
 }
+
+/**
+ * The best match's title is the name of an author of another candidate, e.g. OCR
+ * read only "Jan Werich" and the catalogue returned both his books and a
+ * biography titled "Jan Werich": the spine text cannot tell them apart.
+ */
+export function titleIsOtherCandidatesAuthor(best: MatchableRecord, candidates: MatchableRecord[]): boolean {
+  const title = new Set(tokenize(best.title).filter((t) => !STOPWORDS.has(t)));
+  if (title.size < 2) return false;
+  for (const c of candidates) {
+    if (c === best) continue;
+    for (const a of c.authors ?? []) {
+      const at = new Set(tokenize(a));
+      if (!at.size) continue;
+      if ([...title].every((t) => at.has(t)) || (at.size >= 2 && [...at].every((t) => title.has(t)))) return true;
+    }
+  }
+  return false;
+}

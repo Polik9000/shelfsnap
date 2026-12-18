@@ -28,7 +28,7 @@ import urllib.request
 from rapidfuzz import fuzz
 
 from common import ROOT, load_split, record_by_id
-from matcher import fallback_query, match, normalize, query_from_ocr, tokenize
+from matcher import fallback_query, match, normalize, query_from_ocr, title_is_other_candidates_author, tokenize
 
 HARD_CAP = 100
 CACHE_DIR = os.path.join(ROOT, "research", "results", "cache", "online")
@@ -152,9 +152,12 @@ def main():
         best = m["candidates"][0]["record"] if m["candidates"] else None
         if best and not best.get("authors"):
             m["confidence"] = min(m["confidence"], 0.7)  # online record without author: needs review
+        if best and title_is_other_candidates_author(best, cands):
+            m["confidence"] = min(m["confidence"], 0.6)  # only the author's name was read
         ok = bool(best and correct(best, it["title"], it["author"]))
         results.append(dict(kind=it["kind"], query=q, gt=f'{it["title"]} / {it["author"]}', best=f'{best["title"]} / {best["authors"][:1]}' if best else None,
-                            conf=m["confidence"], correct_any_conf=ok))
+                            conf=m["confidence"], correct_any_conf=ok, ocr=it["text"], gt_title=it["title"], gt_author=it["author"],
+                            candidates=[dict(title=c["title"], authors=c.get("authors", [])[:3]) for c in cands[:10]]))
     summary = dict(source=args.source, requests_sent=src.requests, cache_hits=src.cache_hits, n=len(results))
     for t in (0.5, 0.75):
         acc = [r for r in results if r["conf"] >= t]

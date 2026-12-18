@@ -246,3 +246,20 @@ def fallback_query(query: str, keep: int = 3) -> str:
         return ""
     longest = sorted(words, key=len, reverse=True)[:keep]
     return " ".join(w for w in words if w in longest)
+
+
+def title_is_other_candidates_author(best: dict, candidates: list[dict]) -> bool:
+    """The best match's title is the name of an author of another candidate, e.g.
+    OCR read only "Jan Werich" and the catalogue returned both his books and a
+    biography titled "Jan Werich". Then the spine evidence cannot tell them apart."""
+    title = set(t for t in tokenize(best.get("title", "")) if t not in STOPWORDS)
+    if len(title) < 2:
+        return False
+    for c in candidates:
+        if c is best:
+            continue
+        for a in c.get("authors", []) or []:
+            at = set(tokenize(a))
+            if at and (title <= at or (len(at) >= 2 and at <= title)):
+                return True
+    return False

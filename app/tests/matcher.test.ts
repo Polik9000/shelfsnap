@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { match, normalize, queryFromOcr, similarity, tokenize, workKey } from '../src/match/matcher';
+import { match, normalize, queryFromOcr, similarity, titleIsOtherCandidatesAuthor, tokenize, workKey } from '../src/match/matcher';
 
 const root = join(__dirname, '..', '..');
 const catalog = JSON.parse(readFileSync(join(root, 'dataset/catalog/test_catalog.json'), 'utf8')).records;
@@ -49,6 +49,15 @@ describe('matching OCR text to the catalogue', () => {
   });
   it('work key ignores edition differences', () => {
     expect(workKey('Solaris', ['Stanisław Lem'])).toBe(workKey('SOLARIS', ['Stanislaw Lem']));
+  });
+});
+
+describe('author-only reads', () => {
+  it('detects a title that is the author of another candidate (biography vs. books by the author)', () => {
+    const bio = { id: '1', title: 'Jan Werich', authors: ['Pavel Chrastil'] };
+    const book = { id: '2', title: 'Fimfárum', authors: ['Jan Werich'] };
+    expect(titleIsOtherCandidatesAuthor(bio, [bio, book])).toBe(true);
+    expect(titleIsOtherCandidatesAuthor(book, [bio, book])).toBe(false);
   });
 });
 
