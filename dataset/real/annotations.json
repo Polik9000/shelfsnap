@@ -1,0 +1,113 @@
+{
+  "description": "Real CC-licensed photos (Wikimedia Commons) with title-level reference data. Spine boxes are NOT annotated here; the benchmark checks whether each readable title is found in the OCR output of the detected spines and whether it is identified against the test catalog.",
+  "annotation_method": "Visual transcription of clearly readable spines from zoomed crops by Claude (AI assistant). Not yet verified by a human. Please check against the photos and correct before relying on the numbers.",
+  "verified_by_human": false,
+  "images": [
+    {
+      "image": "images/catch22.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Catch_22_Situation_(Unsplash).jpg",
+      "license": "CC0", "author": "Hans Vivek (Unsplash)",
+      "notes": "single book lying horizontally, stylised '22'",
+      "readable_books": [
+        {"title": "Catch-22", "author": "Joseph Heller", "orientation": "horizontal"}
+      ]
+    },
+    {
+      "image": "images/parl.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:05_-_Parlamentn%C3%AD_knihovna,_uk%C3%A1zka_fondu,_foto_2._9._2008,_O._P%C5%99ibyl.jpg",
+      "license": "CC BY-SA 4.0", "author": "Ondřej Přibyl",
+      "notes": "Czech/German bound volumes, ornamental gold lettering, 3 lying + 6 standing volumes in front",
+      "readable_books": [
+        {"title": "Stenog. zprávy sněmu král. českého", "author": null, "orientation": "vertical-horizontal-text"},
+        {"title": "Beilagen Haus der Abgeordneten", "author": null, "orientation": "vertical-horizontal-text", "copies": 5},
+        {"title": "Beilagen Haus der Abgeordneten", "author": null, "orientation": "horizontal", "copies": 3}
+      ]
+    },
+    {
+      "image": "images/libros.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Libros_2013_001.jpg",
+      "license": "CC BY-SA 3.0", "author": "Veronidae",
+      "notes": "Spanish books, oblique view, small text on white volumes",
+      "readable_books": [
+        {"title": "Guía Viajera 2010", "author": null, "orientation": "vertical"},
+        {"title": "Shōninki", "author": "Natori Masazumi", "orientation": "vertical"},
+        {"title": "Obras selectas", "author": "Manuel Díaz Rodríguez", "orientation": "vertical-horizontal-text"},
+        {"title": "Obras selectas", "author": "Ramón Díaz Sánchez", "orientation": "vertical-horizontal-text", "partially_cut": true},
+        {"title": "La segunda guerra mundial", "author": "Winston S. Churchill", "orientation": "vertical", "legibility": "small", "copies": 2}
+      ]
+    },
+    {
+      "image": "images/heaps.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Heaps_of_books_(Unsplash).jpg",
+      "license": "CC0", "author": "Cristina Gottardi (Unsplash)",
+      "notes": "Italian books lying in heaps, shallow depth of field (blur)",
+      "readable_books": [
+        {"title": "Il cacciatore del buio", "author": "Donato Carrisi", "orientation": "horizontal"},
+        {"title": "Il legato romano", "author": null, "orientation": "horizontal"},
+        {"title": "La chimica della morte", "author": null, "orientation": "horizontal"},
+        {"title": "Lettera d'amore a una ragazza di una volta", "author": "Enzo Biagi", "orientation": "horizontal"},
+        {"title": "Il potere", "author": "Jacqueline Wilson", "orientation": "horizontal", "partially_hidden": true},
+        {"title": "Il fiume nero dell'anima", "author": "Dean Koontz", "orientation": "horizontal", "legibility": "blurred"}
+      ]
+    },
+    {
+      "image": "images/chamblin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shelves,_Chamblin%27s_Bookmine,_Jacksonville,_FL.jpg",
+      "license": "CC BY-SA 4.0", "author": "Anthony M. Inswasty",
+      "notes": "dense second-hand bookshop, low light, slight blur; only clearly readable spines listed",
+      "readable_books": [
+        {"title": "A Force Upon the Plain", "author": null, "orientation": "vertical"},
+        {"title": "The Knights Templar", "author": null, "orientation": "vertical"},
+        {"title": "Genesis of the Grail Kings", "author": "Laurence Gardner", "orientation": "horizontal"},
+        {"title": "A Good Enough Parent", "author": null, "orientation": "vertical"},
+        {"title": "Girl in the Mirror", "author": null, "orientation": "vertical"},
+        {"title": "Feed Your Kids Well", "author": null, "orientation": "vertical"},
+        {"title": "Divorce Poison", "author": null, "orientation": "vertical"},
+        {"title": "The Good Son", "author": null, "orientation": "vertical"},
+        {"title": "The Family Track", "author": null, "orientation": "horizontal"},
+        {"title": "The Growing Years", "author": null, "orientation": "horizontal"}
+      ]
+    },
+    {
+      "image": "images/nowicki.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Andrzej_Nowicki_(filozof)_-_biblioteka,_fot_Ivonna_Nowicka.jpg",
+      "license": "CC BY-SA 4.0", "author": "Ivonna Nowicka",
+      "notes": "Polish home library, hand-written labels on stacked folders, signs covering spines (occlusion)",
+      "readable_books": [
+        {"title": "Poezja polska", "author": null, "orientation": "horizontal"},
+        {"title": "Portugalia", "author": null, "orientation": "horizontal"},
+        {"title": "Ukraina", "author": null, "orientation": "horizontal"},
+        {"title": "Korea", "author": null, "orientation": "horizontal"},
+        {"title": "Hiszpania", "author": null, "orientation": "horizontal"},
+        {"title": "Czechy", "author": null, "orientation": "horizontal"},
+        {"title": "Bruno", "author": null, "orientation": "horizontal"},
+        {"title": "Die Fragmente der Vorsokratiker", "author": null, "orientation": "horizontal", "copies": 2}
+      ]
+    },
+    {
+      "image": "images/disorganised.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Disorganised_bookshelf.jpg",
+      "license": "CC BY-SA 2.0", "author": "hobvias sudoneighm (Edmonton, Canada)",
+      "notes": "low resolution (960 px), whole bookcase in one photo",
+      "readable_books": [
+        {"title": "Guide to Getting It On", "author": null, "orientation": "vertical"},
+        {"title": "Vegetarian", "author": null, "orientation": "horizontal"},
+        {"title": "World Vegetarian", "author": null, "orientation": "vertical"},
+        {"title": "Film Theory", "author": null, "orientation": "vertical"},
+        {"title": "Dangerous Drawings", "author": null, "orientation": "vertical"}
+      ]
+    },
+    {
+      "image": "images/pila.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Piladelibros.JPG",
+      "license": "CC BY-SA 4.0", "author": "Aleposta",
+      "notes": "stacks of lying books, most spines without visible title (books without readable title)",
+      "readable_books": [
+        {"title": "Guía Visual de Buenos Aires", "author": null, "orientation": "horizontal"},
+        {"title": "Guía Visual de Mar del Plata", "author": null, "orientation": "horizontal"},
+        {"title": "Guía Visual de Córdoba", "author": null, "orientation": "horizontal"},
+        {"title": "Federico B. Kirbus", "author": null, "orientation": "horizontal"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+ "image": "synth_test_019.jpg",
+ "width": 1600,
+ "height": 1200,
+ "seed": 2019,
+ "split": "test",
+ "conditions": [
+  "dim"
+ ],
+ "n_rows": 1,
+ "rows": [
+  {
+   "y_top": 95,
+   "y_bottom": 1125
+  }
+ ],
+ "books": [
+  {
+   "idx": 0,
+   "polygon": [
+    [
+     36.4,
+     516.3
+    ],
+    [
+     124.4,
+     515.7
+    ],
+    [
+     128.0,
+     1124.7
+    ],
+    [
+     40.0,
+     1125.3
+    ]
+   ],
+   "bbox": [
+    36.4,
+    515.7,
+    128.0,
+    1125.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-1984",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "1984",
+   "author_text": "George Orwell",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerifBold.ttf",
+   "tilt_deg": -0.34,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 1,
+   "polygon": [
+    [
+     118.7,
+     171.3
+    ],
+    [
+     168.7,
+     170.8
+    ],
+    [
+     179.0,
+     1124.7
+    ],
+    [
+     129.0,
+     1125.3
+    ]
+   ],
+   "bbox": [
+    118.7,
+    170.8,
+    179.0,
+    1125.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-bidnici",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Bídníci",
+   "author_text": "Victor Hugo",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": -0.62,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 2,
+   "polygon": [
+    [
+     182.1,
+     281.0
+    ],
+    [
+     243.1,
+     281.0
+    ],
+    [
+     242.0,
+     1125.0
+    ],
+    [
+     181.0,
+     1125.0
+    ]
+   ],
+   "bbox": [
+    181.0,
+    281.0,
+    243.1,
+    1125.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-rychle-sipy",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Rychlé šípy",
+   "author_text": "Jaroslav Foglar",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Carlito-Bold.ttf",
+   "tilt_deg": 0.07,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 3,
+   "polygon": [
+    [
+     274.0,
+     1085.0
+    ],
+    [
+     831.0,
+     1085.0
+    ],
+    [
+     831.0,
+     1125.0
+    ],
+    [
+     274.0,
+     1125.0
+    ]
+   ],
+   "bbox": [
+    274.0,
+    1085.0,
+    831.0,
+    1125.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "en-jane-eyre",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Jane Eyre",
+   "author_text": "Charlotte Brontë",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Caladea-Bold.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 4,
+   "polygon": [
+    [
+     276.0,
+     1058.0
+    ],
+    [
+     829.0,
+     1058.0
+    ],
+    [
+     829.0,
+     1085.0
+    ],
+    [
+     276.0,
+     1085.0
+    ]
+   ],
+   "bbox": [
+    276.0,
+    1058.0,
+    829.0,
+    1085.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "es-cien-anos",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Cien años de soledad",
+   "author_text": "Gabriel García Márquez",
+   "legibility": "low_contrast",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-Light.otf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 5,
+   "polygon": [
+    [
+     263.0,
+     1010.0
+    ],
+    [
+     841.0,
+     1010.0
+    ],
+    [
+     841.0,
+     1058.0
+    ],
+    [
+     263.0,
+     1058.0
+    ]
+   ],
+   "bbox": [
+    263.0,
+    1010.0,
+    841.0,
+    1058.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "cz-saturnin-se-vraci",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Saturnin se vrací",
+   "author_text": "Miroslav Macek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSans-Bold.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 6,
+   "polygon": [
+    [
+     253.0,
+     977.0
+    ],
+    [
+     852.0,
+     977.0
+    ],
+    [
+     852.0,
+     1010.0
+    ],
+    [
+     253.0,
+     1010.0
+    ]
+   ],
+   "bbox": [
+    253.0,
+    977.0,
+    852.0,
+    1010.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "en-catcher",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Catcher in the Rye",
+   "author_text": "J. D. Salinger",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 7,
+   "polygon": [
+    [
+     894.5,
+     443.8
+    ],
+    [
+     974.5,
+     444.2
+    ],
+    [
+     971.0,
+     1125.2
+    ],
+    [
+     891.0,
+     1124.8
+    ]
+   ],
+   "bbox": [
+    891.0,
+    443.8,
+    974.5,
+    1125.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-sapiens",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Sapiens",
+   "author_text": "Yuval Noah Harari",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "FreeSerif.ttf",
+   "tilt_deg": 0.29,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 8,
+   "polygon": [
+    [
+     982.8,
+     290.8
+    ],
+    [
+     1021.8,
+     291.3
+    ],
+    [
+     1013.0,
+     1125.2
+    ],
+    [
+     974.0,
+     1124.8
+    ]
+   ],
+   "bbox": [
+    974.0,
+    290.8,
+    1021.8,
+    1125.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "off-the-trial",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "The Trial",
+   "author_text": "Franz Kafka",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": 0.6,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 9,
+   "polygon": [
+    [
+     1006.4,
+     242.2
+    ],
+    [
+     1047.4,
+     241.9
+    ],
+    [
+     1055.0,
+     1124.8
+    ],
+    [
+     1014.0,
+     1125.2
+    ]
+   ],
+   "bbox": [
+    1006.4,
+    241.9,
+    1055.0,
+    1125.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-dracula",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Dracula",
+   "author_text": "Bram Stoker",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "InterDisplay-ExtraBold.otf",
+   "tilt_deg": -0.5,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 10,
+   "polygon": [
+    [
+     1066.4,
+     218.7
+    ],
+    [
+     1141.4,
+     219.4
+    ],
+    [
+     1133.0,
+     1125.3
+    ],
+    [
+     1058.0,
+     1124.7
+    ]
+   ],
+   "bbox": [
+    1058.0,
+    218.7,
+    1141.4,
+    1125.3
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 0.53,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 11,
+   "polygon": [
+    [
+     1125.8,
+     386.4
+    ],
+    [
+     1197.7,
+     385.6
+    ],
+    [
+     1206.0,
+     1124.6
+    ],
+    [
+     1134.0,
+     1125.4
+    ]
+   ],
+   "bbox": [
+    1125.8,
+    385.6,
+    1206.0,
+    1125.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-rur",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "R.U.R.",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSerif-Bold.ttf",
+   "tilt_deg": -0.64,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 12,
+   "polygon": [
+    [
+     1208.6,
+     200.0
+    ],
+    [
+     1249.6,
+     200.0
+    ],
+    [
+     1250.0,
+     1125.0
+    ],
+    [
+     1209.0,
+     1125.0
+    ]
+   ],
+   "bbox": [
+    1208.6,
+    200.0,
+    1250.0,
+    1125.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-zitkovske-bohyne",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Žítkovské bohyně",
+   "author_text": "Kateřina Tučková",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": -0.03,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 13,
+   "polygon": [
+    [
+     1266.5,
+     283.8
+    ],
+    [
+     1304.5,
+     284.5
+    ],
+    [
+     1288.0,
+     1125.4
+    ],
+    [
+     1250.0,
+     1124.6
+    ]
+   ],
+   "bbox": [
+    1250.0,
+    283.8,
+    1304.5,
+    1125.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-hordubal",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Hordubal",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-Light.otf",
+   "tilt_deg": 1.12,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 14,
+   "polygon": [
+    [
+     1303.1,
+     186.8
+    ],
+    [
+     1348.1,
+     187.4
+    ],
+    [
+     1334.0,
+     1125.3
+    ],
+    [
+     1289.0,
+     1124.7
+    ]
+   ],
+   "bbox": [
+    1289.0,
+    186.8,
+    1348.1,
+    1125.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-hordubal",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Hordubal",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "InterDisplay-ExtraBold.otf",
+   "tilt_deg": 0.86,
+   "duplicate_of_previous": true
+  },
+  {
+   "idx": 15,
+   "polygon": [
+    [
+     1349.8,
+     253.6
+    ],
+    [
+     1406.8,
+     254.6
+    ],
+    [
+     1392.0,
+     1125.5
+    ],
+    [
+     1335.0,
+     1124.5
+    ]
+   ],
+   "bbox": [
+    1335.0,
+    253.6,
+    1406.8,
+    1125.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-pan-prstenu-2",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Pán prstenů: Dvě věže",
+   "author_text": "J. R. R. Tolkien",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": 0.98,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 16,
+   "polygon": [
+    [
+     1374.8,
+     174.8
+    ],
+    [
+     1441.8,
+     173.5
+    ],
+    [
+     1460.0,
+     1124.4
+    ],
+    [
+     1393.0,
+     1125.6
+    ]
+   ],
+   "bbox": [
+    1374.8,
+    173.5,
+    1460.0,
+    1125.6
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-maly-princ",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Malý princ",
+   "author_text": "Antoine de Saint-Exupéry",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSans-Regular.ttf",
+   "tilt_deg": -1.1,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 17,
+   "polygon": [
+    [
+     1503.4,
+     178.8
+    ],
+    [
+     1542.4,
+     179.3
+    ],
+    [
+     1531.0,
+     1125.2
+    ],
+    [
+     1492.0,
+     1124.8
+    ]
+   ],
+   "bbox": [
+    1492.0,
+    178.8,
+    1542.4,
+    1125.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-hordubal",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Hordubal",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": 0.69,
+   "duplicate_of_previous": false
+  }
+ ],
+ "generator": "research/datagen/synth.py",
+ "jpeg_quality": 89
+}

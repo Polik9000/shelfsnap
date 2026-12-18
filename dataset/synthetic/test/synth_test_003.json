@@ -1,0 +1,1420 @@
+{
+ "image": "synth_test_003.jpg",
+ "width": 1200,
+ "height": 1600,
+ "seed": 2003,
+ "split": "test",
+ "conditions": [
+  "blur",
+  "motion_blur"
+ ],
+ "n_rows": 2,
+ "rows": [
+  {
+   "y_top": 115,
+   "y_bottom": 793
+  },
+  {
+   "y_top": 833,
+   "y_bottom": 1511
+  }
+ ],
+ "books": [
+  {
+   "idx": 0,
+   "polygon": [
+    [
+     49.5,
+     153.1
+    ],
+    [
+     83.5,
+     152.9
+    ],
+    [
+     86.0,
+     792.9
+    ],
+    [
+     52.0,
+     793.1
+    ]
+   ],
+   "bbox": [
+    49.5,
+    152.9,
+    86.0,
+    793.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-obsluhoval-jsem",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Obsluhoval jsem anglického krále",
+   "author_text": "Bohumil Hrabal",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": -0.22,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 1,
+   "polygon": [
+    [
+     85.8,
+     231.0
+    ],
+    [
+     101.8,
+     231.0
+    ],
+    [
+     102.0,
+     793.0
+    ],
+    [
+     86.0,
+     793.0
+    ]
+   ],
+   "bbox": [
+    85.8,
+    231.0,
+    102.0,
+    793.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-jak-jsem-potkal-ryby",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Jak jsem potkal ryby",
+   "author_text": "Ota Pavel",
+   "legibility": "small",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": -0.03,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 2,
+   "polygon": [
+    [
+     103.0,
+     268.0
+    ],
+    [
+     127.0,
+     268.0
+    ],
+    [
+     128.0,
+     793.0
+    ],
+    [
+     104.0,
+     793.0
+    ]
+   ],
+   "bbox": [
+    103.0,
+    268.0,
+    128.0,
+    793.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-psohlavci",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Psohlavci",
+   "author_text": "Alois Jirásek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Carlito-Bold.ttf",
+   "tilt_deg": -0.11,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 3,
+   "polygon": [
+    [
+     156.0,
+     766.0
+    ],
+    [
+     643.0,
+     766.0
+    ],
+    [
+     643.0,
+     793.0
+    ],
+    [
+     156.0,
+     793.0
+    ]
+   ],
+   "bbox": [
+    156.0,
+    766.0,
+    643.0,
+    793.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "cz-babicka",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Babička",
+   "author_text": "Božena Němcová",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "DejaVuSans-Bold.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 4,
+   "polygon": [
+    [
+     142.0,
+     728.0
+    ],
+    [
+     658.0,
+     728.0
+    ],
+    [
+     658.0,
+     766.0
+    ],
+    [
+     142.0,
+     766.0
+    ]
+   ],
+   "bbox": [
+    142.0,
+    728.0,
+    658.0,
+    766.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "off-the-trial",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "The Trial",
+   "author_text": "Franz Kafka",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSerif-Regular.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 5,
+   "polygon": [
+    [
+     133.0,
+     694.0
+    ],
+    [
+     666.0,
+     694.0
+    ],
+    [
+     666.0,
+     728.0
+    ],
+    [
+     133.0,
+     728.0
+    ]
+   ],
+   "bbox": [
+    133.0,
+    694.0,
+    666.0,
+    728.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "es-cien-anos",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Cien años de soledad",
+   "author_text": "Gabriel García Márquez",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-Light.otf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 6,
+   "polygon": [
+    [
+     675.2,
+     357.9
+    ],
+    [
+     715.2,
+     358.2
+    ],
+    [
+     712.0,
+     793.1
+    ],
+    [
+     672.0,
+     792.9
+    ]
+   ],
+   "bbox": [
+    672.0,
+    357.9,
+    715.2,
+    793.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "es-cien-anos",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Cien años de soledad",
+   "author_text": "Gabriel García Márquez",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.088,
+   "layout": "inline",
+   "font": "InterDisplay-ExtraBold.otf",
+   "tilt_deg": 0.42,
+   "duplicate_of_previous": true
+  },
+  {
+   "idx": 7,
+   "polygon": [
+    [
+     716.1,
+     350.9
+    ],
+    [
+     738.1,
+     351.1
+    ],
+    [
+     735.0,
+     793.1
+    ],
+    [
+     713.0,
+     792.9
+    ]
+   ],
+   "bbox": [
+    713.0,
+    350.9,
+    738.1,
+    793.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "off-rok-dabla",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Rok ďábla",
+   "author_text": "Michal Viewegh",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.918,
+   "layout": "inline",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": 0.41,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 8,
+   "polygon": [
+    [
+     747.3,
+     259.9
+    ],
+    [
+     766.3,
+     260.3
+    ],
+    [
+     756.0,
+     793.2
+    ],
+    [
+     737.0,
+     792.8
+    ]
+   ],
+   "bbox": [
+    737.0,
+    259.9,
+    766.3,
+    793.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-rok-dabla",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Rok ďábla",
+   "author_text": "Michal Viewegh",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": 1.11,
+   "duplicate_of_previous": true
+  },
+  {
+   "idx": 9,
+   "polygon": [
+    [
+     760.8,
+     224.9
+    ],
+    [
+     805.8,
+     225.1
+    ],
+    [
+     804.0,
+     793.1
+    ],
+    [
+     759.0,
+     792.9
+    ]
+   ],
+   "bbox": [
+    759.0,
+    224.9,
+    805.8,
+    793.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-krysar",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Krysař",
+   "author_text": "Viktor Dyk",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Carlito-Bold.ttf",
+   "tilt_deg": 0.18,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 10,
+   "polygon": [
+    [
+     801.5,
+     395.2
+    ],
+    [
+     836.5,
+     394.9
+    ],
+    [
+     840.0,
+     792.8
+    ],
+    [
+     805.0,
+     793.2
+    ]
+   ],
+   "bbox": [
+    801.5,
+    394.9,
+    840.0,
+    793.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "de-parfum",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Das Parfum",
+   "author_text": "Patrick Süskind",
+   "legibility": "ok",
+   "occluded_text_fraction": 1.0,
+   "layout": "segments",
+   "font": "Inter-Light.otf",
+   "tilt_deg": -0.51,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 11,
+   "polygon": [
+    [
+     832.9,
+     295.3
+    ],
+    [
+     853.9,
+     294.9
+    ],
+    [
+     863.0,
+     792.8
+    ],
+    [
+     842.0,
+     793.2
+    ]
+   ],
+   "bbox": [
+    832.9,
+    294.9,
+    863.0,
+    793.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "off-oliver-twist",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Oliver Twist",
+   "author_text": "Charles Dickens",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.102,
+   "layout": "inline",
+   "font": "LiberationSans-Regular.ttf",
+   "tilt_deg": -1.05,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 12,
+   "polygon": [
+    [
+     860.9,
+     247.2
+    ],
+    [
+     933.9,
+     246.8
+    ],
+    [
+     937.0,
+     792.8
+    ],
+    [
+     864.0,
+     793.2
+    ]
+   ],
+   "bbox": [
+    860.9,
+    246.8,
+    937.0,
+    793.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-mor",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Mor",
+   "author_text": "Albert Camus",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.002,
+   "layout": "inline",
+   "font": "Inter-Black.otf",
+   "tilt_deg": -0.32,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 13,
+   "polygon": [
+    [
+     943.0,
+     202.8
+    ],
+    [
+     1013.0,
+     203.3
+    ],
+    [
+     1009.0,
+     793.2
+    ],
+    [
+     939.0,
+     792.8
+    ]
+   ],
+   "bbox": [
+    939.0,
+    202.8,
+    1013.0,
+    793.2
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 0.39,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 14,
+   "polygon": [
+    [
+     1002.9,
+     240.2
+    ],
+    [
+     1027.9,
+     239.9
+    ],
+    [
+     1035.0,
+     792.8
+    ],
+    [
+     1010.0,
+     793.2
+    ]
+   ],
+   "bbox": [
+    1002.9,
+    239.9,
+    1035.0,
+    793.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-rok-dabla",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Rok ďábla",
+   "author_text": "Michal Viewegh",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.384,
+   "layout": "segments",
+   "font": "Caladea-Bold.ttf",
+   "tilt_deg": -0.73,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 15,
+   "polygon": [
+    [
+     1041.7,
+     242.9
+    ],
+    [
+     1084.7,
+     243.2
+    ],
+    [
+     1081.0,
+     793.1
+    ],
+    [
+     1038.0,
+     792.9
+    ]
+   ],
+   "bbox": [
+    1038.0,
+    242.9,
+    1084.7,
+    793.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-good-soldier-svejk",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Good Soldier Švejk",
+   "author_text": "Jaroslav Hašek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-Light.otf",
+   "tilt_deg": 0.38,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 16,
+   "polygon": [
+    [
+     63.1,
+     1043.7
+    ],
+    [
+     114.1,
+     1044.4
+    ],
+    [
+     107.0,
+     1511.4
+    ],
+    [
+     56.0,
+     1510.6
+    ]
+   ],
+   "bbox": [
+    56.0,
+    1043.7,
+    114.1,
+    1511.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 1,
+   "book_id": "tr-pes-baskervillsky",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Pes baskervillský",
+   "author_text": "Arthur Conan Doyle",
+   "legibility": "low_contrast",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": 0.87,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 17,
+   "polygon": [
+    [
+     103.9,
+     974.1
+    ],
+    [
+     146.9,
+     973.9
+    ],
+    [
+     150.0,
+     1510.9
+    ],
+    [
+     107.0,
+     1511.1
+    ]
+   ],
+   "bbox": [
+    103.9,
+    973.9,
+    150.0,
+    1511.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 1,
+   "book_id": "en-moby-dick",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Moby-Dick",
+   "author_text": "Herman Melville",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSerif-Regular.ttf",
+   "tilt_deg": -0.34,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 18,
+   "polygon": [
+    [
+     145.2,
+     1055.3
+    ],
+    [
+     200.2,
+     1054.7
+    ],
+    [
+     205.0,
+     1510.7
+    ],
+    [
+     150.0,
+     1511.3
+    ]
+   ],
+   "bbox": [
+    145.2,
+    1054.7,
+    205.0,
+    1511.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 1,
+   "book_id": "de-steppenwolf",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Der Steppenwolf",
+   "author_text": "Hermann Hesse",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Regular.ttf",
+   "tilt_deg": -0.6,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 19,
+   "polygon": [
+    [
+     219.1,
+     899.6
+    ],
+    [
+     270.1,
+     900.6
+    ],
+    [
+     259.0,
+     1511.5
+    ],
+    [
+     208.0,
+     1510.5
+    ]
+   ],
+   "bbox": [
+    208.0,
+    899.6,
+    270.1,
+    1511.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 1,
+   "book_id": "tr-maly-princ",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Malý princ",
+   "author_text": "Antoine de Saint-Exupéry",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": 1.04,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 20,
+   "polygon": [
+    [
+     258.9,
+     955.1
+    ],
+    [
+     287.9,
+     954.9
+    ],
+    [
+     291.0,
+     1510.9
+    ],
+    [
+     262.0,
+     1511.1
+    ]
+   ],
+   "bbox": [
+    258.9,
+    954.9,
+    291.0,
+    1511.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 1,
+   "book_id": "cz-lovci-mamutu",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Lovci mamutů",
+   "author_text": "Eduard Štorch",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSans-Bold.ttf",
+   "tilt_deg": -0.32,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 21,
+   "polygon": [
+    [
+     283.3,
+     1066.5
+    ],
+    [
+     327.3,
+     1065.7
+    ],
+    [
+     336.0,
+     1510.6
+    ],
+    [
+     292.0,
+     1511.4
+    ]
+   ],
+   "bbox": [
+    283.3,
+    1065.7,
+    336.0,
+    1511.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 1,
+   "book_id": "off-lolita",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Lolita",
+   "author_text": "Vladimir Nabokov",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSans-Bold.ttf",
+   "tilt_deg": -1.12,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 22,
+   "polygon": [
+    [
+     342.2,
+     948.9
+    ],
+    [
+     370.2,
+     949.1
+    ],
+    [
+     366.0,
+     1511.1
+    ],
+    [
+     338.0,
+     1510.9
+    ]
+   ],
+   "bbox": [
+    338.0,
+    948.9,
+    370.2,
+    1511.1
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 1,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 0.42,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 23,
+   "polygon": [
+    [
+     418.0,
+     1469.0
+    ],
+    [
+     835.0,
+     1469.0
+    ],
+    [
+     835.0,
+     1511.0
+    ],
+    [
+     418.0,
+     1511.0
+    ]
+   ],
+   "bbox": [
+    418.0,
+    1469.0,
+    835.0,
+    1511.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 1,
+   "book_id": "cz-lovci-mamutu",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Lovci mamutů",
+   "author_text": "Eduard Štorch",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSans-Bold.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 24,
+   "polygon": [
+    [
+     401.0,
+     1436.0
+    ],
+    [
+     852.0,
+     1436.0
+    ],
+    [
+     852.0,
+     1469.0
+    ],
+    [
+     401.0,
+     1469.0
+    ]
+   ],
+   "bbox": [
+    401.0,
+    1436.0,
+    852.0,
+    1469.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 1,
+   "book_id": "tr-anna-karenina",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Anna Karenina",
+   "author_text": "Lev Nikolajevič Tolstoj",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Regular.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 25,
+   "polygon": [
+    [
+     412.0,
+     1391.0
+    ],
+    [
+     841.0,
+     1391.0
+    ],
+    [
+     841.0,
+     1436.0
+    ],
+    [
+     412.0,
+     1436.0
+    ]
+   ],
+   "bbox": [
+    412.0,
+    1391.0,
+    841.0,
+    1436.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 1,
+   "book_id": "tr-hp3",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Harry Potter a vězeň z Azkabanu",
+   "author_text": "J. K. Rowlingová",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 26,
+   "polygon": [
+    [
+     404.0,
+     1351.0
+    ],
+    [
+     849.0,
+     1351.0
+    ],
+    [
+     849.0,
+     1391.0
+    ],
+    [
+     404.0,
+     1391.0
+    ]
+   ],
+   "bbox": [
+    404.0,
+    1351.0,
+    849.0,
+    1391.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 1,
+   "book_id": "es-cien-anos",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Cien años de soledad",
+   "author_text": "Gabriel García Márquez",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Carlito-Bold.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 27,
+   "polygon": [
+    [
+     873.2,
+     1099.9
+    ],
+    [
+     908.2,
+     1100.1
+    ],
+    [
+     906.0,
+     1511.1
+    ],
+    [
+     871.0,
+     1510.9
+    ]
+   ],
+   "bbox": [
+    871.0,
+    1099.9,
+    908.2,
+    1511.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 1,
+   "book_id": "en-unbearable",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Unbearable Lightness of Being",
+   "author_text": "Milan Kundera",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSerif.ttf",
+   "tilt_deg": 0.31,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 28,
+   "polygon": [
+    [
+     892.7,
+     876.5
+    ],
+    [
+     928.7,
+     875.8
+    ],
+    [
+     942.0,
+     1510.6
+    ],
+    [
+     906.0,
+     1511.4
+    ]
+   ],
+   "bbox": [
+    892.7,
+    875.8,
+    942.0,
+    1511.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 1,
+   "book_id": "fr-petit-prince",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Le Petit Prince",
+   "author_text": "Antoine de Saint-Exupéry",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerifBold.ttf",
+   "tilt_deg": -1.2,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 29,
+   "polygon": [
+    [
+     944.9,
+     918.0
+    ],
+    [
+     990.9,
+     918.0
+    ],
+    [
+     991.0,
+     1511.0
+    ],
+    [
+     945.0,
+     1511.0
+    ]
+   ],
+   "bbox": [
+    944.9,
+    918.0,
+    991.0,
+    1511.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 1,
+   "book_id": "de-verwandlung",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Die Verwandlung",
+   "author_text": "Franz Kafka",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": -0.01,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 30,
+   "polygon": [
+    [
+     995.9,
+     1115.9
+    ],
+    [
+     1013.9,
+     1116.1
+    ],
+    [
+     1011.0,
+     1511.1
+    ],
+    [
+     993.0,
+     1510.9
+    ]
+   ],
+   "bbox": [
+    993.0,
+    1115.9,
+    1013.9,
+    1511.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 1,
+   "book_id": "tr-starec-a-more",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Stařec a moře",
+   "author_text": "Ernest Hemingway",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": 0.42,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 31,
+   "polygon": [
+    [
+     1006.3,
+     978.2
+    ],
+    [
+     1038.3,
+     977.9
+    ],
+    [
+     1044.0,
+     1510.8
+    ],
+    [
+     1012.0,
+     1511.2
+    ]
+   ],
+   "bbox": [
+    1006.3,
+    977.9,
+    1044.0,
+    1511.2
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 1,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": -0.62,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 32,
+   "polygon": [
+    [
+     1036.9,
+     1017.3
+    ],
+    [
+     1065.9,
+     1016.8
+    ],
+    [
+     1074.0,
+     1510.8
+    ],
+    [
+     1045.0,
+     1511.2
+    ]
+   ],
+   "bbox": [
+    1036.9,
+    1016.8,
+    1074.0,
+    1511.2
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 1,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": -0.94,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 33,
+   "polygon": [
+    [
+     1079.0,
+     965.0
+    ],
+    [
+     1108.0,
+     965.1
+    ],
+    [
+     1106.0,
+     1511.1
+    ],
+    [
+     1077.0,
+     1510.9
+    ]
+   ],
+   "bbox": [
+    1077.0,
+    965.0,
+    1108.0,
+    1511.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 1,
+   "book_id": "tr-kdo-chyta-v-zite",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Kdo chytá v žitě",
+   "author_text": "J. D. Salinger",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": 0.21,
+   "duplicate_of_previous": false
+  }
+ ],
+ "generator": "research/datagen/synth.py",
+ "jpeg_quality": 69
+}

@@ -1,0 +1,32 @@
+{
+  "name": "shelfsnap",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "ShelfSnap \u2013 digitalizace dom\u00e1c\u00ed knihovny z fotografi\u00ed polic (PWA, OCR v prohl\u00ed\u017ee\u010di)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "test:e2e": "node e2e/run-e2e.mjs",
+    "bench:browser": "node e2e/bench-browser.mjs",
+    "models": "node scripts/fetch-models.mjs",
+    "typecheck": "tsc --noEmit",
+    "prebuild": "node scripts/fetch-models.mjs --check"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "idb": "^8.0.4",
+    "onnxruntime-web": "^1.31.1",
+    "preact": "^10.29.8"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "fake-indexeddb": "^6.2.9",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^3.2.7"
+  }
+}

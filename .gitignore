@@ -1,0 +1,12 @@
+node_modules/
+app/dist/
+research/results/cache/
+research/results/raw/*_dev_*
+research/results/raw/crops_dev*
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.local
+.DS_Store

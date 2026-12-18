@@ -1,0 +1,3719 @@
+{
+ "generated_by": "research/bench/make_matcher_fixture.py",
+ "catalog": "dataset/catalog/test_catalog.json",
+ "cases": [
+  {
+   "ocr": "",
+   "normalized": "",
+   "tokens": [],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Babička Božena Němcová",
+   "normalized": "babicka bozena nemcova",
+   "tokens": [
+    "babicka",
+    "bozena",
+    "nemcova"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-babicka",
+     "score": 1.0
+    },
+    {
+     "id": "tr-babicka-drsnacka",
+     "score": 0.3127
+    }
+   ]
+  },
+  {
+   "ocr": "BABICKA NEMCOVA",
+   "normalized": "babicka nemcova",
+   "tokens": [
+    "babicka",
+    "nemcova"
+   ],
+   "confidence": 0.9538,
+   "top": [
+    {
+     "id": "cz-babicka",
+     "score": 0.9538
+    },
+    {
+     "id": "tr-babicka-drsnacka",
+     "score": 0.3267
+    }
+   ]
+  },
+  {
+   "ocr": "Babicka",
+   "normalized": "babicka",
+   "tokens": [
+    "babicka"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "cz-babicka",
+     "score": 0.8
+    },
+    {
+     "id": "tr-babicka-drsnacka",
+     "score": 0.3733
+    }
+   ]
+  },
+  {
+   "ocr": "Valka s mloky Karel Capek",
+   "normalized": "valka s mloky karel capek",
+   "tokens": [
+    "valka",
+    "s",
+    "mloky",
+    "karel",
+    "capek"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-valka-s-mloky",
+     "score": 1.0
+    },
+    {
+     "id": "tr-valka-svetu",
+     "score": 0.325
+    }
+   ]
+  },
+  {
+   "ocr": "VÁLKA SVĚTŮ H.G. WELLS",
+   "normalized": "valka svetu h g wells",
+   "tokens": [
+    "valka",
+    "svetu",
+    "hg",
+    "wells"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-valka-svetu",
+     "score": 1.0
+    },
+    {
+     "id": "cz-valka-s-mloky",
+     "score": 0.3252
+    }
+   ]
+  },
+  {
+   "ocr": "R.U.R. Karel Čapek",
+   "normalized": "r u r karel capek",
+   "tokens": [
+    "rur",
+    "karel",
+    "capek"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-rur",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "RUR",
+   "normalized": "rur",
+   "tokens": [
+    "rur"
+   ],
+   "confidence": 0.45,
+   "top": [
+    {
+     "id": "cz-rur",
+     "score": 0.45
+    }
+   ]
+  },
+  {
+   "ocr": "1984 George Orwell",
+   "normalized": "1984 george orwell",
+   "tokens": [
+    "1984",
+    "george",
+    "orwell"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-1984",
+     "score": 1.0
+    },
+    {
+     "id": "tr-1q84",
+     "score": 0.2689
+    }
+   ]
+  },
+  {
+   "ocr": "1Q84 Haruki Murakami",
+   "normalized": "1q84 haruki murakami",
+   "tokens": [
+    "1q84",
+    "haruki",
+    "murakami"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-1q84",
+     "score": 1.0
+    },
+    {
+     "id": "tr-1984",
+     "score": 0.2672
+    }
+   ]
+  },
+  {
+   "ocr": "MAJ",
+   "normalized": "maj",
+   "tokens": [
+    "maj"
+   ],
+   "confidence": 0.45,
+   "top": [
+    {
+     "id": "cz-maj",
+     "score": 0.45
+    }
+   ]
+  },
+  {
+   "ocr": "Máj Karel Hynek Mácha",
+   "normalized": "maj karel hynek macha",
+   "tokens": [
+    "maj",
+    "karel",
+    "hynek",
+    "macha"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-maj",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "DUNA FRANK HERBERT",
+   "normalized": "duna frank herbert",
+   "tokens": [
+    "duna",
+    "frank",
+    "herbert"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-duna",
+     "score": 1.0
+    },
+    {
+     "id": "en-dune",
+     "score": 0.7383
+    },
+    {
+     "id": "tr-mesias-duny",
+     "score": 0.2953
+    }
+   ]
+  },
+  {
+   "ocr": "Dune Frank Herbert",
+   "normalized": "dune frank herbert",
+   "tokens": [
+    "dune",
+    "frank",
+    "herbert"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-dune",
+     "score": 1.0
+    },
+    {
+     "id": "tr-duna",
+     "score": 0.7383
+    },
+    {
+     "id": "tr-mesias-duny",
+     "score": 0.2953
+    }
+   ]
+  },
+  {
+   "ocr": "Harry Potter a Kámen mudreù J.K. Rowlingová",
+   "normalized": "harry potter a kamen mudreu j k rowlingova",
+   "tokens": [
+    "harry",
+    "potter",
+    "a",
+    "kamen",
+    "mudreu",
+    "jk",
+    "rowlingova"
+   ],
+   "confidence": 0.9476,
+   "top": [
+    {
+     "id": "tr-hp1",
+     "score": 0.9476
+    },
+    {
+     "id": "tr-hp4",
+     "score": 0.4622
+    },
+    {
+     "id": "tr-hp3",
+     "score": 0.4197
+    }
+   ]
+  },
+  {
+   "ocr": "HARRYPOTTERA OHNIVY POHAR",
+   "normalized": "harrypottera ohnivy pohar",
+   "tokens": [
+    "harrypottera",
+    "ohnivy",
+    "pohar"
+   ],
+   "confidence": 0.791,
+   "top": [
+    {
+     "id": "tr-hp4",
+     "score": 0.791
+    },
+    {
+     "id": "tr-hp1",
+     "score": 0.3482
+    },
+    {
+     "id": "tr-hp3",
+     "score": 0.3162
+    }
+   ]
+  },
+  {
+   "ocr": "Saturnin vri Mrov",
+   "normalized": "saturnin vri mrov",
+   "tokens": [
+    "saturnin",
+    "vri",
+    "mrov"
+   ],
+   "confidence": 0.7067,
+   "top": [
+    {
+     "id": "cz-saturnin",
+     "score": 0.7067
+    },
+    {
+     "id": "cz-saturnin-se-vraci",
+     "score": 0.4188
+    }
+   ]
+  },
+  {
+   "ocr": "Saturnin Zdeněk Jirotka Argo",
+   "normalized": "saturnin zdenek jirotka argo",
+   "tokens": [
+    "saturnin",
+    "zdenek",
+    "jirotka",
+    "argo"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-saturnin",
+     "score": 1.0
+    },
+    {
+     "id": "cz-saturnin-se-vraci",
+     "score": 0.4124
+    }
+   ]
+  },
+  {
+   "ocr": "Catch-2 Joseph Heller VINTAGE",
+   "normalized": "catch 2 joseph heller vintage",
+   "tokens": [
+    "catch",
+    "2",
+    "joseph",
+    "heller",
+    "vintage"
+   ],
+   "confidence": 0.7143,
+   "top": [
+    {
+     "id": "en-catch-22",
+     "score": 0.7143
+    },
+    {
+     "id": "en-catcher",
+     "score": 0.2917
+    }
+   ]
+  },
+  {
+   "ocr": "ULYSSES James Joyce",
+   "normalized": "ulysses james joyce",
+   "tokens": [
+    "ulysses",
+    "james",
+    "joyce"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Der Prozess FRANZ KAFKA Fischer",
+   "normalized": "der prozess franz kafka fischer",
+   "tokens": [
+    "der",
+    "prozess",
+    "franz",
+    "kafka",
+    "fischer"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "de-prozess",
+     "score": 1.0
+    },
+    {
+     "id": "tr-proces",
+     "score": 0.7948
+    }
+   ]
+  },
+  {
+   "ocr": "Le Petit Prince",
+   "normalized": "le petit prince",
+   "tokens": [
+    "le",
+    "petit",
+    "prince"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "fr-petit-prince",
+     "score": 0.8
+    },
+    {
+     "id": "tr-maly-princ",
+     "score": 0.3838
+    }
+   ]
+  },
+  {
+   "ocr": "L'Étranger Albert Camus",
+   "normalized": "l etranger albert camus",
+   "tokens": [
+    "l",
+    "etranger",
+    "albert",
+    "camus"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "fr-etranger",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Cien años de soledad",
+   "normalized": "cien anos de soledad",
+   "tokens": [
+    "cien",
+    "anos",
+    "de",
+    "soledad"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "es-cien-anos",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "Solaris Stanisław Lem",
+   "normalized": "solaris stanislaw lem",
+   "tokens": [
+    "solaris",
+    "stanislaw",
+    "lem"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-solaris",
+     "score": 1.0
+    },
+    {
+     "id": "pl-solaris",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Mistr a Markétka Bulgakov",
+   "normalized": "mistr a marketka bulgakov",
+   "tokens": [
+    "mistr",
+    "a",
+    "marketka",
+    "bulgakov"
+   ],
+   "confidence": 0.9531,
+   "top": [
+    {
+     "id": "tr-mistr-a-marketka",
+     "score": 0.9531
+    },
+    {
+     "id": "tr-sifra-mistra-leonarda",
+     "score": 0.202
+    }
+   ]
+  },
+  {
+   "ocr": "Il cacciatore del buio Donato Carrisi",
+   "normalized": "il cacciatore del buio donato carrisi",
+   "tokens": [
+    "il",
+    "cacciatore",
+    "del",
+    "buio",
+    "donato",
+    "carrisi"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "real-il-cacciatore-del-buio-donato-carrisi",
+     "score": 1.0
+    },
+    {
+     "id": "real-il-fiume-nero-dell-anima-dean-koontz",
+     "score": 0.1538
+    },
+    {
+     "id": "real-il-potere-jacqueline-wilson",
+     "score": 0.15
+    }
+   ]
+  },
+  {
+   "ocr": "Guía Viajera 2010",
+   "normalized": "guia viajera 2010",
+   "tokens": [
+    "guia",
+    "viajera",
+    "2010"
+   ],
+   "confidence": 0.9,
+   "top": [
+    {
+     "id": "real-guia-viajera-2010",
+     "score": 0.9
+    },
+    {
+     "id": "real-guia-visual-de-cordoba",
+     "score": 0.168
+    }
+   ]
+  },
+  {
+   "ocr": "SHONINKI",
+   "normalized": "shoninki",
+   "tokens": [
+    "shoninki"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "real-shoninki-natori-masazumi",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "Pán prstenů Dvě věže Tolkien",
+   "normalized": "pan prstenu dve veze tolkien",
+   "tokens": [
+    "pan",
+    "prstenu",
+    "dve",
+    "veze",
+    "tolkien"
+   ],
+   "confidence": 0.9739,
+   "top": [
+    {
+     "id": "tr-pan-prstenu-2",
+     "score": 0.9739
+    },
+    {
+     "id": "tr-pan-prstenu-1",
+     "score": 0.5293
+    },
+    {
+     "id": "tr-pan-prstenu-3",
+     "score": 0.43
+    }
+   ]
+  },
+  {
+   "ocr": "Pan prstenu navrat krale",
+   "normalized": "pan prstenu navrat krale",
+   "tokens": [
+    "pan",
+    "prstenu",
+    "navrat",
+    "krale"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "tr-pan-prstenu-3",
+     "score": 0.8
+    },
+    {
+     "id": "tr-pan-prstenu-2",
+     "score": 0.409
+    },
+    {
+     "id": "tr-pan-prstenu-1",
+     "score": 0.4076
+    }
+   ]
+  },
+  {
+   "ocr": "zlocin a trest",
+   "normalized": "zlocin a trest",
+   "tokens": [
+    "zlocin",
+    "a",
+    "trest"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "tr-zlocin-a-trest",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "1Q84",
+   "normalized": "1q84",
+   "tokens": [
+    "1q84"
+   ],
+   "confidence": 0.4279,
+   "top": [
+    {
+     "id": "tr-1q84",
+     "score": 0.45
+    },
+    {
+     "id": "tr-1984",
+     "score": 0.3164
+    }
+   ]
+  },
+  {
+   "ocr": "Karel Čapek R.U.R. Academia",
+   "normalized": "karel capek r u r academia",
+   "tokens": [
+    "karel",
+    "capek",
+    "rur",
+    "academia"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-rur",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "JANE EYRE Charlotte Brontë",
+   "normalized": "jane eyre charlotte bronte",
+   "tokens": [
+    "jane",
+    "eyre",
+    "charlotte",
+    "bronte"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-jane-eyre",
+     "score": 1.0
+    },
+    {
+     "id": "tr-jana-eyrova",
+     "score": 0.279
+    },
+    {
+     "id": "tr-na-zapadni-fronte",
+     "score": 0.1839
+    }
+   ]
+  },
+  {
+   "ocr": "Hermann Hesse",
+   "normalized": "hermann hesse",
+   "tokens": [
+    "hermann",
+    "hesse"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Postrižiny BOHUMI. ABAL",
+   "normalized": "postriziny bohumi abal",
+   "tokens": [
+    "postriziny",
+    "bohumi",
+    "abal"
+   ],
+   "confidence": 0.8406,
+   "top": [
+    {
+     "id": "cz-postriziny",
+     "score": 0.8406
+    },
+    {
+     "id": "cz-ostre-sledovane-vlaky",
+     "score": 0.1725
+    }
+   ]
+  },
+  {
+   "ocr": "Michai Viewrgh ROK ĎÁBLA",
+   "normalized": "michai viewrgh rok dabla",
+   "tokens": [
+    "michai",
+    "viewrgh",
+    "rok",
+    "dabla"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "laruki Murakami KAFKA NA POBREŽÍ",
+   "normalized": "laruki murakami kafka na pobrezi",
+   "tokens": [
+    "laruki",
+    "murakami",
+    "kafka",
+    "na",
+    "pobrezi"
+   ],
+   "confidence": 0.375,
+   "top": [
+    {
+     "id": "cz-krakatit",
+     "score": 0.375
+    }
+   ]
+  },
+  {
+   "ocr": "Smrt krásných srncû",
+   "normalized": "smrt krasnych srncu",
+   "tokens": [
+    "smrt",
+    "krasnych",
+    "srncu"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "cz-smrt-krasnych-srncu",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "J.D.Salinger Kdo chytá v žit",
+   "normalized": "j d salinger kdo chyta v zit",
+   "tokens": [
+    "jd",
+    "salinger",
+    "kdo",
+    "chyta",
+    "v",
+    "zit"
+   ],
+   "confidence": 0.9093,
+   "top": [
+    {
+     "id": "tr-kdo-chyta-v-zite",
+     "score": 0.9093
+    },
+    {
+     "id": "real-dangerous-drawings",
+     "score": 0.1985
+    }
+   ]
+  },
+  {
+   "ocr": "Fimfárum",
+   "normalized": "fimfarum",
+   "tokens": [
+    "fimfarum"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "cz-fimfarum",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "Fischer Hordubal Karel Capek",
+   "normalized": "fischer hordubal karel capek",
+   "tokens": [
+    "fischer",
+    "hordubal",
+    "karel",
+    "capek"
+   ],
+   "confidence": 0.3015,
+   "top": [
+    {
+     "id": "cz-valka-s-mloky",
+     "score": 0.359
+    },
+    {
+     "id": "tr-valka-svetu",
+     "score": 0.2624
+    },
+    {
+     "id": "real-guia-visual-de-cordoba",
+     "score": 0.2109
+    }
+   ]
+  },
+  {
+   "ocr": "R.U.R. Karel Capek",
+   "normalized": "r u r karel capek",
+   "tokens": [
+    "rur",
+    "karel",
+    "capek"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-rur",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Na západní frontě klid",
+   "normalized": "na zapadni fronte klid",
+   "tokens": [
+    "na",
+    "zapadni",
+    "fronte",
+    "klid"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "tr-na-zapadni-fronte",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "Michail Bulgaltov Mistr a Marketka Fisch",
+   "normalized": "michail bulgaltov mistr a marketka fisch",
+   "tokens": [
+    "michail",
+    "bulgaltov",
+    "mistr",
+    "a",
+    "marketka",
+    "fisch"
+   ],
+   "confidence": 0.9163,
+   "top": [
+    {
+     "id": "tr-mistr-a-marketka",
+     "score": 0.9163
+    },
+    {
+     "id": "tr-sifra-mistra-leonarda",
+     "score": 0.1972
+    }
+   ]
+  },
+  {
+   "ocr": "Frank Herbert Mesiáš Duny",
+   "normalized": "frank herbert mesias duny",
+   "tokens": [
+    "frank",
+    "herbert",
+    "mesias",
+    "duny"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-mesias-duny",
+     "score": 1.0
+    },
+    {
+     "id": "tr-duna",
+     "score": 0.6903
+    },
+    {
+     "id": "en-dune",
+     "score": 0.6903
+    }
+   ]
+  },
+  {
+   "ocr": "Eduard Storch LOVCI MAMUTÙ Argo",
+   "normalized": "eduard storch lovci mamutu argo",
+   "tokens": [
+    "eduard",
+    "storch",
+    "lovci",
+    "mamutu",
+    "argo"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-lovci-mamutu",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "BÍLÁ VODA Kateñina Tučková",
+   "normalized": "bila voda katenina tuckova",
+   "tokens": [
+    "bila",
+    "voda",
+    "katenina",
+    "tuckova"
+   ],
+   "confidence": 0.9821,
+   "top": [
+    {
+     "id": "cz-bila-voda",
+     "score": 0.9821
+    },
+    {
+     "id": "tr-anna-karenina",
+     "score": 0.3855
+    },
+    {
+     "id": "cz-bila-nemoc",
+     "score": 0.2821
+    }
+   ]
+  },
+  {
+   "ocr": "HERMANMELVILLE Moby-Dick Host",
+   "normalized": "hermanmelville moby dick host",
+   "tokens": [
+    "hermanmelville",
+    "moby",
+    "dick",
+    "host"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-moby-dick",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Albert Camus Mor",
+   "normalized": "albert camus mor",
+   "tokens": [
+    "albert",
+    "camus",
+    "mor"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-mor",
+     "score": 1.0
+    },
+    {
+     "id": "tr-starec-a-more",
+     "score": 0.185
+    }
+   ]
+  },
+  {
+   "ocr": ".Rowlingova Harry tter Kámen",
+   "normalized": "rowlingova harry tter kamen",
+   "tokens": [
+    "rowlingova",
+    "harry",
+    "tter",
+    "kamen"
+   ],
+   "confidence": 0.4436,
+   "top": [
+    {
+     "id": "tr-hp1",
+     "score": 0.4436
+    },
+    {
+     "id": "real-the-growing-years",
+     "score": 0.291
+    },
+    {
+     "id": "tr-hp4",
+     "score": 0.2102
+    }
+   ]
+  },
+  {
+   "ocr": "LADISLAV FUKS Spalovač mrtvol Aondemis",
+   "normalized": "ladislav fuks spalovac mrtvol aondemis",
+   "tokens": [
+    "ladislav",
+    "fuks",
+    "spalovac",
+    "mrtvol",
+    "aondemis"
+   ],
+   "confidence": 0.9412,
+   "top": [
+    {
+     "id": "cz-spalovac-mrtvol",
+     "score": 0.9412
+    },
+    {
+     "id": "tr-quo-vadis",
+     "score": 0.3188
+    }
+   ]
+  },
+  {
+   "ocr": "HENRYK SIENKIEWICZ",
+   "normalized": "henryk sienkiewicz",
+   "tokens": [
+    "henryk",
+    "sienkiewicz"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Gab PEA Márquez ONE HUNDRED YEARS OF SOLITUDE",
+   "normalized": "gab pea marquez one hundred years of solitude",
+   "tokens": [
+    "gab",
+    "pea",
+    "marquez",
+    "one",
+    "hundred",
+    "years",
+    "of",
+    "solitude"
+   ],
+   "confidence": 0.8828,
+   "top": [
+    {
+     "id": "en-hundred-years",
+     "score": 0.8828
+    },
+    {
+     "id": "real-the-growing-years",
+     "score": 0.277
+    }
+   ]
+  },
+  {
+   "ocr": "MARY SHELLEY Frankenstein",
+   "normalized": "mary shelley frankenstein",
+   "tokens": [
+    "mary",
+    "shelley",
+    "frankenstein"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-frankenstein",
+     "score": 1.0
+    },
+    {
+     "id": "cz-maly-bobes",
+     "score": 0.2087
+    },
+    {
+     "id": "tr-maly-princ",
+     "score": 0.2087
+    }
+   ]
+  },
+  {
+   "ocr": "Alois Jirásek",
+   "normalized": "alois jirasek",
+   "tokens": [
+    "alois",
+    "jirasek"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "VIKTOR DYK Krysar",
+   "normalized": "viktor dyk krysar",
+   "tokens": [
+    "viktor",
+    "dyk",
+    "krysar"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-krysar",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Kenel",
+   "normalized": "kenel",
+   "tokens": [
+    "kenel"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Vladisiav Vančura Rozmarné léto",
+   "normalized": "vladisiav vancura rozmarne leto",
+   "tokens": [
+    "vladisiav",
+    "vancura",
+    "rozmarne",
+    "leto"
+   ],
+   "confidence": 0.3257,
+   "top": [
+    {
+     "id": "tr-quo-vadis",
+     "score": 0.3257
+    }
+   ]
+  },
+  {
+   "ocr": "Pan Theodor Mundstock",
+   "normalized": "pan theodor mundstock",
+   "tokens": [
+    "pan",
+    "theodor",
+    "mundstock"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "cz-pan-theodor-mundstock",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "Pride and Prejudice Jane Austen",
+   "normalized": "pride and prejudice jane austen",
+   "tokens": [
+    "pride",
+    "and",
+    "prejudice",
+    "jane",
+    "austen"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-pride",
+     "score": 1.0
+    },
+    {
+     "id": "en-jane-eyre",
+     "score": 0.3148
+    },
+    {
+     "id": "tr-jana-eyrova",
+     "score": 0.1867
+    }
+   ]
+  },
+  {
+   "ocr": "HARRYPOTTER A KAMEN MUDRCO L.K. ROIREINOORA",
+   "normalized": "harrypotter a kamen mudrco l k roireinoora",
+   "tokens": [
+    "harrypotter",
+    "a",
+    "kamen",
+    "mudrco",
+    "lk",
+    "roireinoora"
+   ],
+   "confidence": 0.6946,
+   "top": [
+    {
+     "id": "tr-hp1",
+     "score": 0.6946
+    },
+    {
+     "id": "tr-hp4",
+     "score": 0.3371
+    },
+    {
+     "id": "tr-hp3",
+     "score": 0.3061
+    }
+   ]
+  },
+  {
+   "ocr": "Kateřina Tučková",
+   "normalized": "katerina tuckova",
+   "tokens": [
+    "katerina",
+    "tuckova"
+   ],
+   "confidence": 0.34,
+   "top": [
+    {
+     "id": "tr-anna-karenina",
+     "score": 0.34
+    }
+   ]
+  },
+  {
+   "ocr": "POTTER",
+   "normalized": "potter",
+   "tokens": [
+    "potter"
+   ],
+   "confidence": 0.1187,
+   "top": [
+    {
+     "id": "tr-hp1",
+     "score": 0.2157
+    },
+    {
+     "id": "tr-hp4",
+     "score": 0.2157
+    },
+    {
+     "id": "tr-hp3",
+     "score": 0.1959
+    }
+   ]
+  },
+  {
+   "ocr": "The Catcher in the Rye J. D. Salinger",
+   "normalized": "the catcher in the rye j d salinger",
+   "tokens": [
+    "the",
+    "catcher",
+    "in",
+    "the",
+    "rye",
+    "jd",
+    "salinger"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-catcher",
+     "score": 1.0
+    },
+    {
+     "id": "en-catch-22",
+     "score": 0.4702
+    },
+    {
+     "id": "real-dangerous-drawings",
+     "score": 0.1985
+    }
+   ]
+  },
+  {
+   "ocr": "Oliver Twist CHARLES DICKENS",
+   "normalized": "oliver twist charles dickens",
+   "tokens": [
+    "oliver",
+    "twist",
+    "charles",
+    "dickens"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Hordubal KAREL CAPEK",
+   "normalized": "hordubal karel capek",
+   "tokens": [
+    "hordubal",
+    "karel",
+    "capek"
+   ],
+   "confidence": 0.302,
+   "top": [
+    {
+     "id": "cz-valka-s-mloky",
+     "score": 0.3469
+    },
+    {
+     "id": "tr-valka-svetu",
+     "score": 0.24
+    },
+    {
+     "id": "real-guia-visual-de-cordoba",
+     "score": 0.1929
+    }
+   ]
+  },
+  {
+   "ocr": "anglického krále Obsluhovaljse ROHEUMIELHRABA",
+   "normalized": "anglickeho krale obsluhovaljse roheumielhraba",
+   "tokens": [
+    "anglickeho",
+    "krale",
+    "obsluhovaljse",
+    "roheumielhraba"
+   ],
+   "confidence": 0.6322,
+   "top": [
+    {
+     "id": "cz-obsluhoval-jsem",
+     "score": 0.6322
+    },
+    {
+     "id": "tr-hrabe-monte-christo",
+     "score": 0.1537
+    }
+   ]
+  },
+  {
+   "ocr": "J. D. Salinger Kdo chytá v žitě Folio",
+   "normalized": "j d salinger kdo chyta v zite folio",
+   "tokens": [
+    "jd",
+    "salinger",
+    "kdo",
+    "chyta",
+    "v",
+    "zite",
+    "folio"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-kdo-chyta-v-zite",
+     "score": 1.0
+    },
+    {
+     "id": "real-dangerous-drawings",
+     "score": 0.2118
+    }
+   ]
+  },
+  {
+   "ocr": "Vladimir Nabokov OLITA",
+   "normalized": "vladimir nabokov olita",
+   "tokens": [
+    "vladimir",
+    "nabokov",
+    "olita"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "KAREL HYNEK MACHA Máj Host",
+   "normalized": "karel hynek macha maj host",
+   "tokens": [
+    "karel",
+    "hynek",
+    "macha",
+    "maj",
+    "host"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-maj",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Sapiens Yuval Noah Harari",
+   "normalized": "sapiens yuval noah harari",
+   "tokens": [
+    "sapiens",
+    "yuval",
+    "noah",
+    "harari"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-sapiens",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Oliver Twist odeon",
+   "normalized": "oliver twist odeon",
+   "tokens": [
+    "oliver",
+    "twist",
+    "odeon"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "HEANEssE Der Steppenwolf Host",
+   "normalized": "heanesse der steppenwolf host",
+   "tokens": [
+    "heanesse",
+    "der",
+    "steppenwolf",
+    "host"
+   ],
+   "confidence": 0.8934,
+   "top": [
+    {
+     "id": "de-steppenwolf",
+     "score": 0.8934
+    }
+   ]
+  },
+  {
+   "ocr": "Kniha Zlin R.U.R. KAREL ČAPEK",
+   "normalized": "kniha zlin r u r karel capek",
+   "tokens": [
+    "kniha",
+    "zlin",
+    "rur",
+    "karel",
+    "capek"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-rur",
+     "score": 1.0
+    },
+    {
+     "id": "cz-kniha-smichu",
+     "score": 0.1684
+    }
+   ]
+  },
+  {
+   "ocr": "Albert Camus CIZINEC Paseka",
+   "normalized": "albert camus cizinec paseka",
+   "tokens": [
+    "albert",
+    "camus",
+    "cizinec",
+    "paseka"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-cizinec",
+     "score": 1.0
+    },
+    {
+     "id": "cz-dasenka",
+     "score": 0.1734
+    }
+   ]
+  },
+  {
+   "ocr": "Odeon Valérie a týden divù",
+   "normalized": "odeon valerie a tyden divu",
+   "tokens": [
+    "odeon",
+    "valerie",
+    "a",
+    "tyden",
+    "divu"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "cz-valerie",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "Penguin VÁLKA S MLOKY Karel Čapek",
+   "normalized": "penguin valka s mloky karel capek",
+   "tokens": [
+    "penguin",
+    "valka",
+    "s",
+    "mloky",
+    "karel",
+    "capek"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-valka-s-mloky",
+     "score": 1.0
+    },
+    {
+     "id": "tr-valka-svetu",
+     "score": 0.3444
+    }
+   ]
+  },
+  {
+   "ocr": "KNIHA SMÍCHU A ZAPOMNÈNÍ Milan Kundera",
+   "normalized": "kniha smichu a zapomneni milan kundera",
+   "tokens": [
+    "kniha",
+    "smichu",
+    "a",
+    "zapomneni",
+    "milan",
+    "kundera"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-kniha-smichu",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Arthur Conan Doyle Pes baskervillský",
+   "normalized": "arthur conan doyle pes baskervillsky",
+   "tokens": [
+    "arthur",
+    "conan",
+    "doyle",
+    "pes",
+    "baskervillsky"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-pes-baskervillsky",
+     "score": 1.0
+    },
+    {
+     "id": "tr-na-vetrne-hurce",
+     "score": 0.2087
+    }
+   ]
+  },
+  {
+   "ocr": "Neuromancer",
+   "normalized": "neuromancer",
+   "tokens": [
+    "neuromancer"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "en-neuromancer",
+     "score": 0.8
+    },
+    {
+     "id": "real-il-legato-romano",
+     "score": 0.308
+    }
+   ]
+  },
+  {
+   "ocr": "Proměna ranz Kafka",
+   "normalized": "promena ranz kafka",
+   "tokens": [
+    "promena",
+    "ranz",
+    "kafka"
+   ],
+   "confidence": 0.9773,
+   "top": [
+    {
+     "id": "tr-promena",
+     "score": 0.9773
+    }
+   ]
+  },
+  {
+   "ocr": "J.K Rowlingova Hanry Potter a Ohnivy pohár Plus",
+   "normalized": "j k rowlingova hanry potter a ohnivy pohar plus",
+   "tokens": [
+    "jk",
+    "rowlingova",
+    "hanry",
+    "potter",
+    "a",
+    "ohnivy",
+    "pohar",
+    "plus"
+   ],
+   "confidence": 0.9484,
+   "top": [
+    {
+     "id": "tr-hp4",
+     "score": 0.9484
+    },
+    {
+     "id": "tr-hp1",
+     "score": 0.4223
+    },
+    {
+     "id": "tr-hp3",
+     "score": 0.3835
+    }
+   ]
+  },
+  {
+   "ocr": "WAAS Rozmarné léto »",
+   "normalized": "waas rozmarne leto",
+   "tokens": [
+    "waas",
+    "rozmarne",
+    "leto"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Henryk Sienkiewicz Quo vadis Argo",
+   "normalized": "henryk sienkiewicz quo vadis argo",
+   "tokens": [
+    "henryk",
+    "sienkiewicz",
+    "quo",
+    "vadis",
+    "argo"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-quo-vadis",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Jan Karafiát Broučci",
+   "normalized": "jan karafiat broucci",
+   "tokens": [
+    "jan",
+    "karafiat",
+    "broucci"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-broucci",
+     "score": 1.0
+    },
+    {
+     "id": "en-jane-eyre",
+     "score": 0.2344
+    },
+    {
+     "id": "tr-jana-eyrova",
+     "score": 0.1875
+    }
+   ]
+  },
+  {
+   "ocr": "Michril Bulgalkov Mistr a Markétka",
+   "normalized": "michril bulgalkov mistr a marketka",
+   "tokens": [
+    "michril",
+    "bulgalkov",
+    "mistr",
+    "a",
+    "marketka"
+   ],
+   "confidence": 0.9595,
+   "top": [
+    {
+     "id": "tr-mistr-a-marketka",
+     "score": 0.9595
+    },
+    {
+     "id": "tr-sifra-mistra-leonarda",
+     "score": 0.1985
+    }
+   ]
+  },
+  {
+   "ocr": "Ladislav Fuks Spalovač mrtvol",
+   "normalized": "ladislav fuks spalovac mrtvol",
+   "tokens": [
+    "ladislav",
+    "fuks",
+    "spalovac",
+    "mrtvol"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-spalovac-mrtvol",
+     "score": 1.0
+    },
+    {
+     "id": "tr-quo-vadis",
+     "score": 0.3246
+    }
+   ]
+  },
+  {
+   "ocr": "FOSTRIZINY BOHUMIL HRABAL",
+   "normalized": "fostriziny bohumil hrabal",
+   "tokens": [
+    "fostriziny",
+    "bohumil",
+    "hrabal"
+   ],
+   "confidence": 0.8902,
+   "top": [
+    {
+     "id": "cz-postriziny",
+     "score": 0.8902
+    },
+    {
+     "id": "cz-ostre-sledovane-vlaky",
+     "score": 0.2059
+    }
+   ]
+  },
+  {
+   "ocr": "Plus",
+   "normalized": "plus",
+   "tokens": [
+    "plus"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Franz Kafka PROCES",
+   "normalized": "franz kafka proces",
+   "tokens": [
+    "franz",
+    "kafka",
+    "proces"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-proces",
+     "score": 1.0
+    },
+    {
+     "id": "de-prozess",
+     "score": 0.6279
+    }
+   ]
+  },
+  {
+   "ocr": "MARY SHELLEY Frankenstein Penguin",
+   "normalized": "mary shelley frankenstein penguin",
+   "tokens": [
+    "mary",
+    "shelley",
+    "frankenstein",
+    "penguin"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-frankenstein",
+     "score": 1.0
+    },
+    {
+     "id": "cz-maly-bobes",
+     "score": 0.2222
+    },
+    {
+     "id": "tr-maly-princ",
+     "score": 0.2222
+    }
+   ]
+  },
+  {
+   "ocr": "Kene eapeke R.U.R.",
+   "normalized": "kene eapeke r u r",
+   "tokens": [
+    "kene",
+    "eapeke",
+    "rur"
+   ],
+   "confidence": 0.6267,
+   "top": [
+    {
+     "id": "cz-rur",
+     "score": 0.6267
+    }
+   ]
+  },
+  {
+   "ocr": "Lalo Babička Botena Nêmcová",
+   "normalized": "lalo babicka botena nemcova",
+   "tokens": [
+    "lalo",
+    "babicka",
+    "botena",
+    "nemcova"
+   ],
+   "confidence": 0.9406,
+   "top": [
+    {
+     "id": "cz-babicka",
+     "score": 0.9406
+    },
+    {
+     "id": "tr-babicka-drsnacka",
+     "score": 0.3072
+    }
+   ]
+  },
+  {
+   "ocr": "wuthering Heights",
+   "normalized": "wuthering heights",
+   "tokens": [
+    "wuthering",
+    "heights"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "en-wuthering",
+     "score": 0.8
+    },
+    {
+     "id": "real-the-knights-templar",
+     "score": 0.2526
+    },
+    {
+     "id": "en-1984",
+     "score": 0.184
+    }
+   ]
+  },
+  {
+   "ocr": "Válka s mloky Karel Capel",
+   "normalized": "valka s mloky karel capel",
+   "tokens": [
+    "valka",
+    "s",
+    "mloky",
+    "karel",
+    "capel"
+   ],
+   "confidence": 0.9582,
+   "top": [
+    {
+     "id": "cz-valka-s-mloky",
+     "score": 0.9582
+    },
+    {
+     "id": "tr-valka-svetu",
+     "score": 0.325
+    }
+   ]
+  },
+  {
+   "ocr": "edeSane Empey MALY PRINC Ikar",
+   "normalized": "edesane empey maly princ ikar",
+   "tokens": [
+    "edesane",
+    "empey",
+    "maly",
+    "princ",
+    "ikar"
+   ],
+   "confidence": 0.704,
+   "top": [
+    {
+     "id": "tr-maly-princ",
+     "score": 0.704
+    },
+    {
+     "id": "cz-maly-bobes",
+     "score": 0.2951
+    },
+    {
+     "id": "fr-petit-prince",
+     "score": 0.2893
+    }
+   ]
+  },
+  {
+   "ocr": "Fische Maly prine ANORE DE SU",
+   "normalized": "fische maly prine anore de su",
+   "tokens": [
+    "fische",
+    "maly",
+    "prine",
+    "anore",
+    "de",
+    "su"
+   ],
+   "confidence": 0.6133,
+   "top": [
+    {
+     "id": "tr-maly-princ",
+     "score": 0.6133
+    },
+    {
+     "id": "cz-maly-bobes",
+     "score": 0.2844
+    },
+    {
+     "id": "fr-petit-prince",
+     "score": 0.2831
+    }
+   ]
+  },
+  {
+   "ocr": "HRABÉ MONTE CHRISTO",
+   "normalized": "hrabe monte christo",
+   "tokens": [
+    "hrabe",
+    "monte",
+    "christo"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "tr-hrabe-monte-christo",
+     "score": 0.8
+    },
+    {
+     "id": "real-la-chimica-della-morte",
+     "score": 0.1664
+    }
+   ]
+  },
+  {
+   "ocr": "NINETEEN EIGHTY-FOUR Vintage George Orwell",
+   "normalized": "nineteen eighty four vintage george orwell",
+   "tokens": [
+    "nineteen",
+    "eighty",
+    "four",
+    "vintage",
+    "george",
+    "orwell"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-1984",
+     "score": 1.0
+    },
+    {
+     "id": "en-wuthering",
+     "score": 0.2066
+    }
+   ]
+  },
+  {
+   "ocr": "Victor Hugo CI",
+   "normalized": "victor hugo ci",
+   "tokens": [
+    "victor",
+    "hugo",
+    "ci"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Jan Werich Fimfárum Fischer",
+   "normalized": "jan werich fimfarum fischer",
+   "tokens": [
+    "jan",
+    "werich",
+    "fimfarum",
+    "fischer"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-fimfarum",
+     "score": 1.0
+    },
+    {
+     "id": "en-jane-eyre",
+     "score": 0.2539
+    },
+    {
+     "id": "tr-jana-eyrova",
+     "score": 0.2031
+    }
+   ]
+  },
+  {
+   "ocr": "Farma zviřat GEORGE ORWELL",
+   "normalized": "farma zvirat george orwell",
+   "tokens": [
+    "farma",
+    "zvirat",
+    "george",
+    "orwell"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-farma-zvirat",
+     "score": 1.0
+    },
+    {
+     "id": "en-animal-farm",
+     "score": 0.2957
+    }
+   ]
+  },
+  {
+   "ocr": "Thinking, Fast and Slow Daniel Kahneman",
+   "normalized": "thinking fast and slow daniel kahneman",
+   "tokens": [
+    "thinking",
+    "fast",
+    "and",
+    "slow",
+    "daniel",
+    "kahneman"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-thinking-fast",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Vintage Máj Karel Hynek Mácha",
+   "normalized": "vintage maj karel hynek macha",
+   "tokens": [
+    "vintage",
+    "maj",
+    "karel",
+    "hynek",
+    "macha"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-maj",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Yorel Cape",
+   "normalized": "yorel cape",
+   "tokens": [
+    "yorel",
+    "cape"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Die Verwandlung Ikar",
+   "normalized": "die verwandlung ikar",
+   "tokens": [
+    "die",
+    "verwandlung",
+    "ikar"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "de-verwandlung",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "WILLIAM GIBSON Neuromancer Argo",
+   "normalized": "william gibson neuromancer argo",
+   "tokens": [
+    "william",
+    "gibson",
+    "neuromancer",
+    "argo"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-neuromancer",
+     "score": 1.0
+    },
+    {
+     "id": "real-il-legato-romano",
+     "score": 0.2789
+    }
+   ]
+  },
+  {
+   "ocr": "J.D. Salinger KDO CHYTÁ V ŽITÈ",
+   "normalized": "j d salinger kdo chyta v zite",
+   "tokens": [
+    "jd",
+    "salinger",
+    "kdo",
+    "chyta",
+    "v",
+    "zite"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-kdo-chyta-v-zite",
+     "score": 1.0
+    },
+    {
+     "id": "real-dangerous-drawings",
+     "score": 0.1985
+    }
+   ]
+  },
+  {
+   "ocr": "L'Étranger Albert Camus",
+   "normalized": "l etranger albert camus",
+   "tokens": [
+    "l",
+    "etranger",
+    "albert",
+    "camus"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "fr-etranger",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "IM WESTEN NICHTS NEUES",
+   "normalized": "im westen nichts neues",
+   "tokens": [
+    "im",
+    "westen",
+    "nichts",
+    "neues"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "de-im-westen",
+     "score": 0.8
+    },
+    {
+     "id": "real-the-knights-templar",
+     "score": 0.248
+    }
+   ]
+  },
+  {
+   "ocr": "GabrielGarcia Márquez CIEN AÑOS DE SOLEDAD Ikar",
+   "normalized": "gabrielgarcia marquez cien anos de soledad ikar",
+   "tokens": [
+    "gabrielgarcia",
+    "marquez",
+    "cien",
+    "anos",
+    "de",
+    "soledad",
+    "ikar"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "es-cien-anos",
+     "score": 1.0
+    },
+    {
+     "id": "en-brief-history",
+     "score": 0.1609
+    }
+   ]
+  },
+  {
+   "ocr": "William Golding LORD OF THE FLIES Madá fronta",
+   "normalized": "william golding lord of the flies mada fronta",
+   "tokens": [
+    "william",
+    "golding",
+    "lord",
+    "of",
+    "the",
+    "flies",
+    "mada",
+    "fronta"
+   ],
+   "confidence": 0.9722,
+   "top": [
+    {
+     "id": "en-lord-of-the-flies",
+     "score": 0.9722
+    },
+    {
+     "id": "cz-slepa-mapa",
+     "score": 0.2167
+    },
+    {
+     "id": "tr-na-zapadni-fronte",
+     "score": 0.181
+    }
+   ]
+  },
+  {
+   "ocr": ". R. R. Tolkien The Hobbit Labyrint",
+   "normalized": "r r tolkien the hobbit labyrint",
+   "tokens": [
+    "rr",
+    "tolkien",
+    "the",
+    "hobbit",
+    "labyrint"
+   ],
+   "confidence": 0.9739,
+   "top": [
+    {
+     "id": "en-hobbit",
+     "score": 0.9739
+    },
+    {
+     "id": "tr-hobit",
+     "score": 0.1604
+    }
+   ]
+  },
+  {
+   "ocr": "PAY THEODOR MESDITOCE",
+   "normalized": "pay theodor mesditoce",
+   "tokens": [
+    "pay",
+    "theodor",
+    "mesditoce"
+   ],
+   "confidence": 0.2482,
+   "top": [
+    {
+     "id": "cz-pan-theodor-mundstock",
+     "score": 0.2482
+    }
+   ]
+  },
+  {
+   "ocr": "Spalovač mrtvol",
+   "normalized": "spalovac mrtvol",
+   "tokens": [
+    "spalovac",
+    "mrtvol"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "cz-spalovac-mrtvol",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "LOLITA Viadimie Nabokaw",
+   "normalized": "lolita viadimie nabokaw",
+   "tokens": [
+    "lolita",
+    "viadimie",
+    "nabokaw"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "no krále",
+   "normalized": "no krale",
+   "tokens": [
+    "no",
+    "krale"
+   ],
+   "confidence": 0.1905,
+   "top": [
+    {
+     "id": "tr-pan-prstenu-3",
+     "score": 0.1905
+    }
+   ]
+  },
+  {
+   "ocr": "D. . Salinger KDO CHYTÁ V ŽITÉ",
+   "normalized": "d salinger kdo chyta v zite",
+   "tokens": [
+    "d",
+    "salinger",
+    "kdo",
+    "chyta",
+    "v",
+    "zite"
+   ],
+   "confidence": 0.9839,
+   "top": [
+    {
+     "id": "tr-kdo-chyta-v-zite",
+     "score": 0.9839
+    }
+   ]
+  },
+  {
+   "ocr": "Coudy doroajika Sejkazvitivill",
+   "normalized": "coudy doroajika sejkazvitivill",
+   "tokens": [
+    "coudy",
+    "doroajika",
+    "sejkazvitivill"
+   ],
+   "confidence": 0.15,
+   "top": [
+    {
+     "id": "cz-dasenka",
+     "score": 0.15
+    }
+   ]
+  },
+  {
+   "ocr": "chova div",
+   "normalized": "chova div",
+   "tokens": [
+    "chova",
+    "div"
+   ],
+   "confidence": 0.2655,
+   "top": [
+    {
+     "id": "tr-quo-vadis",
+     "score": 0.3
+    },
+    {
+     "id": "cz-vychova-divek",
+     "score": 0.1883
+    }
+   ]
+  },
+  {
+   "ocr": "Josef Vaclav Pleva Maly Bobeš",
+   "normalized": "josef vaclav pleva maly bobes",
+   "tokens": [
+    "josef",
+    "vaclav",
+    "pleva",
+    "maly",
+    "bobes"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-maly-bobes",
+     "score": 1.0
+    },
+    {
+     "id": "tr-maly-princ",
+     "score": 0.2809
+    }
+   ]
+  },
+  {
+   "ocr": "Slaughterhouse-Five KURT VONNEGUT",
+   "normalized": "slaughterhouse five kurt vonnegut",
+   "tokens": [
+    "slaughterhouse",
+    "five",
+    "kurt",
+    "vonnegut"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-slaughterhouse",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "George Orwell NINETEEN EIGHTY-FOUR",
+   "normalized": "george orwell nineteen eighty four",
+   "tokens": [
+    "george",
+    "orwell",
+    "nineteen",
+    "eighty",
+    "four"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-1984",
+     "score": 1.0
+    },
+    {
+     "id": "en-wuthering",
+     "score": 0.1964
+    }
+   ]
+  },
+  {
+   "ocr": "EAE EARH The Road",
+   "normalized": "eae earh the road",
+   "tokens": [
+    "eae",
+    "earh",
+    "the",
+    "road"
+   ],
+   "confidence": 0.7,
+   "top": [
+    {
+     "id": "en-the-road",
+     "score": 0.7
+    }
+   ]
+  },
+  {
+   "ocr": "Nineteen Eighty-Four George Orwell",
+   "normalized": "nineteen eighty four george orwell",
+   "tokens": [
+    "nineteen",
+    "eighty",
+    "four",
+    "george",
+    "orwell"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-1984",
+     "score": 1.0
+    },
+    {
+     "id": "en-wuthering",
+     "score": 0.1964
+    }
+   ]
+  },
+  {
+   "ocr": "Jamasjeyce Ulysses",
+   "normalized": "jamasjeyce ulysses",
+   "tokens": [
+    "jamasjeyce",
+    "ulysses"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Argo",
+   "normalized": "argo",
+   "tokens": [
+    "argo"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "EROINUNGOV",
+   "normalized": "eroinungov",
+   "tokens": [
+    "eroinungov"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "de",
+   "normalized": "de",
+   "tokens": [
+    "de"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "The Hitchhiker's Guide to the Galaxy Douglas Adams",
+   "normalized": "the hitchhiker s guide to the galaxy douglas adams",
+   "tokens": [
+    "the",
+    "hitchhiker",
+    "s",
+    "guide",
+    "to",
+    "the",
+    "galaxy",
+    "douglas",
+    "adams"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-hitchhiker",
+     "score": 1.0
+    },
+    {
+     "id": "real-guide-to-getting-it-on",
+     "score": 0.2581
+    },
+    {
+     "id": "tr-stoparuv-pruvodce",
+     "score": 0.1818
+    }
+   ]
+  },
+  {
+   "ocr": "MESIÁŠ",
+   "normalized": "mesias",
+   "tokens": [
+    "mesias"
+   ],
+   "confidence": 0.48,
+   "top": [
+    {
+     "id": "tr-mesias-duny",
+     "score": 0.48
+    }
+   ]
+  },
+  {
+   "ocr": "Jane Eyre Charlotte Bront",
+   "normalized": "jane eyre charlotte bront",
+   "tokens": [
+    "jane",
+    "eyre",
+    "charlotte",
+    "bront"
+   ],
+   "confidence": 0.9689,
+   "top": [
+    {
+     "id": "en-jane-eyre",
+     "score": 0.9689
+    },
+    {
+     "id": "tr-jana-eyrova",
+     "score": 0.2497
+    }
+   ]
+  },
+  {
+   "ocr": "Ade iey BRAVE NEW WORLD Hast",
+   "normalized": "ade iey brave new world hast",
+   "tokens": [
+    "ade",
+    "iey",
+    "brave",
+    "new",
+    "world",
+    "hast"
+   ],
+   "confidence": 0.713,
+   "top": [
+    {
+     "id": "en-brave-new-world",
+     "score": 0.713
+    },
+    {
+     "id": "cz-ferda-mravenec",
+     "score": 0.293
+    },
+    {
+     "id": "real-world-vegetarian",
+     "score": 0.2413
+    }
+   ]
+  },
+  {
+   "ocr": "Albert Camus Cizinec",
+   "normalized": "albert camus cizinec",
+   "tokens": [
+    "albert",
+    "camus",
+    "cizinec"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-cizinec",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "J. D. Salinger",
+   "normalized": "j d salinger",
+   "tokens": [
+    "jd",
+    "salinger"
+   ],
+   "confidence": 0.1985,
+   "top": [
+    {
+     "id": "real-dangerous-drawings",
+     "score": 0.1985
+    }
+   ]
+  },
+  {
+   "ocr": "Božena Němcová Babička",
+   "normalized": "bozena nemcova babicka",
+   "tokens": [
+    "bozena",
+    "nemcova",
+    "babicka"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-babicka",
+     "score": 1.0
+    },
+    {
+     "id": "tr-babicka-drsnacka",
+     "score": 0.3127
+    }
+   ]
+  },
+  {
+   "ocr": "Fischer Proměna",
+   "normalized": "fischer promena",
+   "tokens": [
+    "fischer",
+    "promena"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "tr-promena",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "FII",
+   "normalized": "fii",
+   "tokens": [
+    "fii"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "The Road CORMAC MCCARTHY",
+   "normalized": "the road cormac mccarthy",
+   "tokens": [
+    "the",
+    "road",
+    "cormac",
+    "mccarthy"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-the-road",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "KAPSY",
+   "normalized": "kapsy",
+   "tokens": [
+    "kapsy"
+   ],
+   "confidence": 0.2319,
+   "top": [
+    {
+     "id": "cz-povidky-z-jedne-kapsy",
+     "score": 0.2319
+    }
+   ]
+  },
+  {
+   "ocr": "George Orwell Animal Farm Paseka",
+   "normalized": "george orwell animal farm paseka",
+   "tokens": [
+    "george",
+    "orwell",
+    "animal",
+    "farm",
+    "paseka"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-animal-farm",
+     "score": 1.0
+    },
+    {
+     "id": "tr-farma-zvirat",
+     "score": 0.3416
+    },
+    {
+     "id": "real-il-fiume-nero-dell-anima-dean-koontz",
+     "score": 0.1777
+    }
+   ]
+  },
+  {
+   "ocr": "Krysaf",
+   "normalized": "krysaf",
+   "tokens": [
+    "krysaf"
+   ],
+   "confidence": 0.6389,
+   "top": [
+    {
+     "id": "cz-krysar",
+     "score": 0.6389
+    }
+   ]
+  },
+  {
+   "ocr": "Bílá nemoc",
+   "normalized": "bila nemoc",
+   "tokens": [
+    "bila",
+    "nemoc"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "cz-bila-nemoc",
+     "score": 0.8
+    },
+    {
+     "id": "cz-bila-voda",
+     "score": 0.3444
+    }
+   ]
+  },
+  {
+   "ocr": "Kniha smichu a zapomneni Miln Kimfe",
+   "normalized": "kniha smichu a zapomneni miln kimfe",
+   "tokens": [
+    "kniha",
+    "smichu",
+    "a",
+    "zapomneni",
+    "miln",
+    "kimfe"
+   ],
+   "confidence": 0.7904,
+   "top": [
+    {
+     "id": "cz-kniha-smichu",
+     "score": 0.7904
+    }
+   ]
+  },
+  {
+   "ocr": "Karel Capek Hordubal",
+   "normalized": "karel capek hordubal",
+   "tokens": [
+    "karel",
+    "capek",
+    "hordubal"
+   ],
+   "confidence": 0.1929,
+   "top": [
+    {
+     "id": "real-guia-visual-de-cordoba",
+     "score": 0.1929
+    }
+   ]
+  },
+  {
+   "ocr": "HARRY POTTERA KÁMEN MUDRCÓ 1.C.Ronigoa",
+   "normalized": "harry pottera kamen mudrco 1 c ronigoa",
+   "tokens": [
+    "harry",
+    "pottera",
+    "kamen",
+    "mudrco",
+    "1",
+    "c",
+    "ronigoa"
+   ],
+   "confidence": 0.6984,
+   "top": [
+    {
+     "id": "tr-hp1",
+     "score": 0.6984
+    },
+    {
+     "id": "real-il-potere-jacqueline-wilson",
+     "score": 0.3393
+    },
+    {
+     "id": "tr-hp4",
+     "score": 0.3329
+    }
+   ]
+  },
+  {
+   "ocr": "Bohumil Hrabal POSTRIŽINY",
+   "normalized": "bohumil hrabal postriziny",
+   "tokens": [
+    "bohumil",
+    "hrabal",
+    "postriziny"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-postriziny",
+     "score": 1.0
+    },
+    {
+     "id": "cz-ostre-sledovane-vlaky",
+     "score": 0.2059
+    }
+   ]
+  },
+  {
+   "ocr": "FRANK HE",
+   "normalized": "frank he",
+   "tokens": [
+    "frank",
+    "he"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "The Catcher in the Rve",
+   "normalized": "the catcher in the rve",
+   "tokens": [
+    "the",
+    "catcher",
+    "in",
+    "the",
+    "rve"
+   ],
+   "confidence": 0.4532,
+   "top": [
+    {
+     "id": "en-catcher",
+     "score": 0.5719
+    },
+    {
+     "id": "en-catch-22",
+     "score": 0.4911
+    }
+   ]
+  },
+  {
+   "ocr": "Paseka Faust Johann Wolfgang von Goethe",
+   "normalized": "paseka faust johann wolfgang von goethe",
+   "tokens": [
+    "paseka",
+    "faust",
+    "johann",
+    "wolfgang",
+    "von",
+    "goethe"
+   ],
+   "confidence": 0.1588,
+   "top": [
+    {
+     "id": "cz-dasenka",
+     "score": 0.1588
+    }
+   ]
+  },
+  {
+   "ocr": "FRANZ KAFKA Der Prozess Paseka",
+   "normalized": "franz kafka der prozess paseka",
+   "tokens": [
+    "franz",
+    "kafka",
+    "der",
+    "prozess",
+    "paseka"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "de-prozess",
+     "score": 1.0
+    },
+    {
+     "id": "tr-proces",
+     "score": 0.7933
+    },
+    {
+     "id": "cz-dasenka",
+     "score": 0.1615
+    }
+   ]
+  },
+  {
+   "ocr": "Jan Karafiát Broučci vintage",
+   "normalized": "jan karafiat broucci vintage",
+   "tokens": [
+    "jan",
+    "karafiat",
+    "broucci",
+    "vintage"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-broucci",
+     "score": 1.0
+    },
+    {
+     "id": "en-jane-eyre",
+     "score": 0.2528
+    },
+    {
+     "id": "tr-jana-eyrova",
+     "score": 0.2022
+    }
+   ]
+  },
+  {
+   "ocr": "Karerrvauen",
+   "normalized": "karerrvauen",
+   "tokens": [
+    "karerrvauen"
+   ],
+   "confidence": 0.25,
+   "top": [
+    {
+     "id": "tr-anna-karenina",
+     "score": 0.25
+    }
+   ]
+  },
+  {
+   "ocr": "Hobit aneb Cesta tam a zase zpátky J. R. R. Tolkien",
+   "normalized": "hobit aneb cesta tam a zase zpatky j r r tolkien",
+   "tokens": [
+    "hobit",
+    "aneb",
+    "cesta",
+    "tam",
+    "a",
+    "zase",
+    "zpatky",
+    "jrr",
+    "tolkien"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-hobit",
+     "score": 1.0
+    },
+    {
+     "id": "en-hobbit",
+     "score": 0.6265
+    }
+   ]
+  },
+  {
+   "ocr": ". K. ROWLINGOVÁ Harry Potte",
+   "normalized": "k rowlingova harry potte",
+   "tokens": [
+    "k",
+    "rowlingova",
+    "harry",
+    "potte"
+   ],
+   "confidence": 0.2414,
+   "top": [
+    {
+     "id": "tr-hp1",
+     "score": 0.4389
+    },
+    {
+     "id": "tr-hp4",
+     "score": 0.4389
+    },
+    {
+     "id": "tr-hp3",
+     "score": 0.3986
+    }
+   ]
+  },
+  {
+   "ocr": "PRIDE AND PREJUDICE",
+   "normalized": "pride and prejudice",
+   "tokens": [
+    "pride",
+    "and",
+    "prejudice"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "en-pride",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "Oscar Wilde The Picture of Dorian Gray Fischer",
+   "normalized": "oscar wilde the picture of dorian gray fischer",
+   "tokens": [
+    "oscar",
+    "wilde",
+    "the",
+    "picture",
+    "of",
+    "dorian",
+    "gray",
+    "fischer"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-dorian-gray",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Heann Hesz DER STEPPENWOLF odes",
+   "normalized": "heann hesz der steppenwolf odes",
+   "tokens": [
+    "heann",
+    "hesz",
+    "der",
+    "steppenwolf",
+    "odes"
+   ],
+   "confidence": 0.773,
+   "top": [
+    {
+     "id": "de-steppenwolf",
+     "score": 0.773
+    }
+   ]
+  },
+  {
+   "ocr": "RYKSIENKIEWICZ",
+   "normalized": "ryksienkiewicz",
+   "tokens": [
+    "ryksienkiewicz"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "Mor",
+   "normalized": "mor",
+   "tokens": [
+    "mor"
+   ],
+   "confidence": 0.45,
+   "top": [
+    {
+     "id": "tr-mor",
+     "score": 0.45
+    },
+    {
+     "id": "tr-starec-a-more",
+     "score": 0.2195
+    }
+   ]
+  },
+  {
+   "ocr": "ERICH MARIA REMARQUE Im n Westen nichts Neues",
+   "normalized": "erich maria remarque im n westen nichts neues",
+   "tokens": [
+    "erich",
+    "maria",
+    "remarque",
+    "im",
+    "n",
+    "westen",
+    "nichts",
+    "neues"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "de-im-westen",
+     "score": 1.0
+    },
+    {
+     "id": "real-the-knights-templar",
+     "score": 0.2382
+    }
+   ]
+  },
+  {
+   "ocr": "DER PROZESS Folio",
+   "normalized": "der prozess folio",
+   "tokens": [
+    "der",
+    "prozess",
+    "folio"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "de-prozess",
+     "score": 0.8
+    },
+    {
+     "id": "tr-proces",
+     "score": 0.6111
+    }
+   ]
+  },
+  {
+   "ocr": "Pán prstenú: Návrat krále",
+   "normalized": "pan prstenu navrat krale",
+   "tokens": [
+    "pan",
+    "prstenu",
+    "navrat",
+    "krale"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "tr-pan-prstenu-3",
+     "score": 0.8
+    },
+    {
+     "id": "tr-pan-prstenu-2",
+     "score": 0.409
+    },
+    {
+     "id": "tr-pan-prstenu-1",
+     "score": 0.4076
+    }
+   ]
+  },
+  {
+   "ocr": "Alois Jirásek PSOHLAVCI",
+   "normalized": "alois jirasek psohlavci",
+   "tokens": [
+    "alois",
+    "jirasek",
+    "psohlavci"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-psohlavci",
+     "score": 1.0
+    },
+    {
+     "id": "cz-lovci-mamutu",
+     "score": 0.2431
+    }
+   ]
+  },
+  {
+   "ocr": "Emily Brontëová Na Větrné hürce",
+   "normalized": "emily bronteova na vetrne hurce",
+   "tokens": [
+    "emily",
+    "bronteova",
+    "na",
+    "vetrne",
+    "hurce"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-na-vetrne-hurce",
+     "score": 1.0
+    },
+    {
+     "id": "tr-na-zapadni-fronte",
+     "score": 0.2074
+    },
+    {
+     "id": "tr-hrabe-monte-christo",
+     "score": 0.1547
+    }
+   ]
+  },
+  {
+   "ocr": "Frankenstein Mary Shelley",
+   "normalized": "frankenstein mary shelley",
+   "tokens": [
+    "frankenstein",
+    "mary",
+    "shelley"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-frankenstein",
+     "score": 1.0
+    },
+    {
+     "id": "cz-maly-bobes",
+     "score": 0.2087
+    },
+    {
+     "id": "tr-maly-princ",
+     "score": 0.2087
+    }
+   ]
+  },
+  {
+   "ocr": "sop .-Exupiry Le Petit Prince Fischer",
+   "normalized": "sop exupiry le petit prince fischer",
+   "tokens": [
+    "sop",
+    "exupiry",
+    "le",
+    "petit",
+    "prince",
+    "fischer"
+   ],
+   "confidence": 0.8687,
+   "top": [
+    {
+     "id": "fr-petit-prince",
+     "score": 0.8687
+    },
+    {
+     "id": "tr-maly-princ",
+     "score": 0.4558
+    }
+   ]
+  },
+  {
+   "ocr": "KAREL HYNEKMACHA Máj Folio",
+   "normalized": "karel hynekmacha maj folio",
+   "tokens": [
+    "karel",
+    "hynekmacha",
+    "maj",
+    "folio"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-maj",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "ANNA KARENINA Argo",
+   "normalized": "anna karenina argo",
+   "tokens": [
+    "anna",
+    "karenina",
+    "argo"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "tr-anna-karenina",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "TRI MUŠKETYRI Alexandre Dumas",
+   "normalized": "tri musketyri alexandre dumas",
+   "tokens": [
+    "tri",
+    "musketyri",
+    "alexandre",
+    "dumas"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-tri-musketyri",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Fimfárum JAN WERICH",
+   "normalized": "fimfarum jan werich",
+   "tokens": [
+    "fimfarum",
+    "jan",
+    "werich"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-fimfarum",
+     "score": 1.0
+    },
+    {
+     "id": "en-jane-eyre",
+     "score": 0.2349
+    },
+    {
+     "id": "tr-jana-eyrova",
+     "score": 0.1879
+    }
+   ]
+  },
+  {
+   "ocr": "Válka s mloky Karel Capelk",
+   "normalized": "valka s mloky karel capelk",
+   "tokens": [
+    "valka",
+    "s",
+    "mloky",
+    "karel",
+    "capelk"
+   ],
+   "confidence": 0.9637,
+   "top": [
+    {
+     "id": "cz-valka-s-mloky",
+     "score": 0.9637
+    },
+    {
+     "id": "tr-valka-svetu",
+     "score": 0.3238
+    }
+   ]
+  },
+  {
+   "ocr": "J. R. R. Tolkien Pán prstenù: Společenstvo Prstenu",
+   "normalized": "j r r tolkien pan prstenu spolecenstvo prstenu",
+   "tokens": [
+    "jrr",
+    "tolkien",
+    "pan",
+    "prstenu",
+    "spolecenstvo",
+    "prstenu"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-pan-prstenu-1",
+     "score": 1.0
+    },
+    {
+     "id": "tr-pan-prstenu-2",
+     "score": 0.543
+    },
+    {
+     "id": "tr-pan-prstenu-3",
+     "score": 0.4396
+    }
+   ]
+  },
+  {
+   "ocr": "The Grapes of Wrath Odeon",
+   "normalized": "the grapes of wrath odeon",
+   "tokens": [
+    "the",
+    "grapes",
+    "of",
+    "wrath",
+    "odeon"
+   ],
+   "confidence": 0.8,
+   "top": [
+    {
+     "id": "en-grapes-of-wrath",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "ocr": "J.R.R. Tolkien Pán prstenù: Návrat krále",
+   "normalized": "j r r tolkien pan prstenu navrat krale",
+   "tokens": [
+    "jrr",
+    "tolkien",
+    "pan",
+    "prstenu",
+    "navrat",
+    "krale"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-pan-prstenu-3",
+     "score": 1.0
+    },
+    {
+     "id": "tr-pan-prstenu-2",
+     "score": 0.5361
+    },
+    {
+     "id": "tr-pan-prstenu-1",
+     "score": 0.5342
+    }
+   ]
+  },
+  {
+   "ocr": "Eduard Storch Lovci mamutú Argo",
+   "normalized": "eduard storch lovci mamutu argo",
+   "tokens": [
+    "eduard",
+    "storch",
+    "lovci",
+    "mamutu",
+    "argo"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-lovci-mamutu",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "SOLARIS STANISLAW LEM",
+   "normalized": "solaris stanislaw lem",
+   "tokens": [
+    "solaris",
+    "stanislaw",
+    "lem"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-solaris",
+     "score": 1.0
+    },
+    {
+     "id": "pl-solaris",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Mistr a Markétka Folio MICHAIL BULGAKOV",
+   "normalized": "mistr a marketka folio michail bulgakov",
+   "tokens": [
+    "mistr",
+    "a",
+    "marketka",
+    "folio",
+    "michail",
+    "bulgakov"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-mistr-a-marketka",
+     "score": 1.0
+    },
+    {
+     "id": "tr-sifra-mistra-leonarda",
+     "score": 0.207
+    }
+   ]
+  },
+  {
+   "ocr": "1984",
+   "normalized": "1984",
+   "tokens": [
+    "1984"
+   ],
+   "confidence": 0.4279,
+   "top": [
+    {
+     "id": "tr-1984",
+     "score": 0.45
+    },
+    {
+     "id": "tr-1q84",
+     "score": 0.3164
+    }
+   ]
+  },
+  {
+   "ocr": "Postřižiny Bohumil Hrabal",
+   "normalized": "postriziny bohumil hrabal",
+   "tokens": [
+    "postriziny",
+    "bohumil",
+    "hrabal"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-postriziny",
+     "score": 1.0
+    },
+    {
+     "id": "cz-ostre-sledovane-vlaky",
+     "score": 0.2059
+    }
+   ]
+  },
+  {
+   "ocr": "CIZINEC Albert Camus",
+   "normalized": "cizinec albert camus",
+   "tokens": [
+    "cizinec",
+    "albert",
+    "camus"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-cizinec",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "Ladislav Fuks Pan Theodor Mundstock",
+   "normalized": "ladislav fuks pan theodor mundstock",
+   "tokens": [
+    "ladislav",
+    "fuks",
+    "pan",
+    "theodor",
+    "mundstock"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-pan-theodor-mundstock",
+     "score": 1.0
+    },
+    {
+     "id": "tr-quo-vadis",
+     "score": 0.3206
+    }
+   ]
+  },
+  {
+   "ocr": "Johann Wolfgang von Goethe Faust",
+   "normalized": "johann wolfgang von goethe faust",
+   "tokens": [
+    "johann",
+    "wolfgang",
+    "von",
+    "goethe",
+    "faust"
+   ],
+   "confidence": 0.0,
+   "top": []
+  },
+  {
+   "ocr": "THINKING, FAST AND SLOW Fischer DANIEL KAHNEMAN",
+   "normalized": "thinking fast and slow fischer daniel kahneman",
+   "tokens": [
+    "thinking",
+    "fast",
+    "and",
+    "slow",
+    "fischer",
+    "daniel",
+    "kahneman"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-thinking-fast",
+     "score": 1.0
+    },
+    {
+     "id": "cz-ferda-mravenec",
+     "score": 0.1954
+    }
+   ]
+  },
+  {
+   "ocr": "KMOTR Mario Puzo",
+   "normalized": "kmotr mario puzo",
+   "tokens": [
+    "kmotr",
+    "mario",
+    "puzo"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "tr-kmotr",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "1084",
+   "normalized": "1084",
+   "tokens": [
+    "1084"
+   ],
+   "confidence": 0.174,
+   "top": [
+    {
+     "id": "tr-1984",
+     "score": 0.3164
+    },
+    {
+     "id": "tr-1q84",
+     "score": 0.3164
+    }
+   ]
+  },
+  {
+   "ocr": "JAROSLAV FOGLAR Hoši od Bobří řeky",
+   "normalized": "jaroslav foglar hosi od bobri reky",
+   "tokens": [
+    "jaroslav",
+    "foglar",
+    "hosi",
+    "od",
+    "bobri",
+    "reky"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "cz-hosi-od-bobri-reky",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "ocr": "William Gibson Neuromancer Allatros",
+   "normalized": "william gibson neuromancer allatros",
+   "tokens": [
+    "william",
+    "gibson",
+    "neuromancer",
+    "allatros"
+   ],
+   "confidence": 0.9375,
+   "top": [
+    {
+     "id": "en-neuromancer",
+     "score": 0.9375
+    },
+    {
+     "id": "real-il-legato-romano",
+     "score": 0.2641
+    }
+   ]
+  },
+  {
+   "ocr": "EMILY BRONTÊ Wuthering Heights",
+   "normalized": "emily bronte wuthering heights",
+   "tokens": [
+    "emily",
+    "bronte",
+    "wuthering",
+    "heights"
+   ],
+   "confidence": 1.0,
+   "top": [
+    {
+     "id": "en-wuthering",
+     "score": 1.0
+    },
+    {
+     "id": "real-the-knights-templar",
+     "score": 0.2429
+    },
+    {
+     "id": "tr-na-zapadni-fronte",
+     "score": 0.182
+    }
+   ]
+  },
+  {
+   "ocr": "aOmLNCOVC Potter Tajo nakomnata Pudo",
+   "normalized": "aomlncovc potter tajo nakomnata pudo",
+   "tokens": [
+    "aomlncovc",
+    "potter",
+    "tajo",
+    "nakomnata",
+    "pudo"
+   ],
+   "confidence": 0.3668,
+   "top": [
+    {
+     "id": "tr-hp2",
+     "score": 0.3668
+    },
+    {
+     "id": "tr-hp1",
+     "score": 0.1719
+    },
+    {
+     "id": "tr-hp4",
+     "score": 0.1719
+    }
+   ]
+  }
+ ]
+}

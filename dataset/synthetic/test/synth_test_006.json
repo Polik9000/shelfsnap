@@ -1,0 +1,677 @@
+{
+ "image": "synth_test_006.jpg",
+ "width": 1600,
+ "height": 1200,
+ "seed": 2006,
+ "split": "test",
+ "conditions": [
+  "good"
+ ],
+ "n_rows": 1,
+ "rows": [
+  {
+   "y_top": 74,
+   "y_bottom": 1128
+  }
+ ],
+ "books": [
+  {
+   "idx": 0,
+   "polygon": [
+    [
+     50.6,
+     432.8
+    ],
+    [
+     85.6,
+     433.3
+    ],
+    [
+     76.0,
+     1128.2
+    ],
+    [
+     41.0,
+     1127.8
+    ]
+   ],
+   "bbox": [
+    41.0,
+    432.8,
+    85.6,
+    1128.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-solaris",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Solaris",
+   "author_text": "Stanisław Lem",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-Black.otf",
+   "tilt_deg": 0.79,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 1,
+   "polygon": [
+    [
+     73.7,
+     412.2
+    ],
+    [
+     159.7,
+     411.8
+    ],
+    [
+     163.0,
+     1127.8
+    ],
+    [
+     77.0,
+     1128.2
+    ]
+   ],
+   "bbox": [
+    73.7,
+    411.8,
+    163.0,
+    1128.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "off-dekameron",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Dekameron",
+   "author_text": "Giovanni Boccaccio",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSans-Regular.ttf",
+   "tilt_deg": -0.26,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 2,
+   "polygon": [
+    [
+     147.7,
+     125.5
+    ],
+    [
+     189.7,
+     124.8
+    ],
+    [
+     208.0,
+     1127.6
+    ],
+    [
+     166.0,
+     1128.4
+    ]
+   ],
+   "bbox": [
+    147.7,
+    124.8,
+    208.0,
+    1128.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "es-cien-anos",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Cien años de soledad",
+   "author_text": "Gabriel García Márquez",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": -1.04,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 3,
+   "polygon": [
+    [
+     204.2,
+     250.3
+    ],
+    [
+     276.2,
+     249.8
+    ],
+    [
+     282.0,
+     1127.8
+    ],
+    [
+     210.0,
+     1128.2
+    ]
+   ],
+   "bbox": [
+    204.2,
+    249.8,
+    282.0,
+    1128.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "en-catcher",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Catcher in the Rye",
+   "author_text": "J. D. Salinger",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "two_line",
+   "font": "LiberationSans-Regular.ttf",
+   "tilt_deg": -0.38,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 4,
+   "polygon": [
+    [
+     273.6,
+     133.3
+    ],
+    [
+     327.6,
+     132.8
+    ],
+    [
+     336.0,
+     1127.8
+    ],
+    [
+     282.0,
+     1128.2
+    ]
+   ],
+   "bbox": [
+    273.6,
+    132.8,
+    336.0,
+    1128.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-audience",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Audience",
+   "author_text": "Václav Havel",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-Black.otf",
+   "tilt_deg": -0.48,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 5,
+   "polygon": [
+    [
+     344.1,
+     515.8
+    ],
+    [
+     389.1,
+     516.4
+    ],
+    [
+     381.0,
+     1128.3
+    ],
+    [
+     336.0,
+     1127.7
+    ]
+   ],
+   "bbox": [
+    336.0,
+    515.8,
+    389.1,
+    1128.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-bylo-nas-pet",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Bylo nás pět",
+   "author_text": "Karel Poláček",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSerif.ttf",
+   "tilt_deg": 0.76,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 6,
+   "polygon": [
+    [
+     387.0,
+     1098.0
+    ],
+    [
+     1095.0,
+     1098.0
+    ],
+    [
+     1095.0,
+     1128.0
+    ],
+    [
+     387.0,
+     1128.0
+    ]
+   ],
+   "bbox": [
+    387.0,
+    1098.0,
+    1095.0,
+    1128.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 7,
+   "polygon": [
+    [
+     396.0,
+     1072.0
+    ],
+    [
+     1087.0,
+     1072.0
+    ],
+    [
+     1087.0,
+     1098.0
+    ],
+    [
+     396.0,
+     1098.0
+    ]
+   ],
+   "bbox": [
+    396.0,
+    1072.0,
+    1087.0,
+    1098.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "tr-solaris",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Solaris",
+   "author_text": "Stanisław Lem",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.566,
+   "layout": "inline",
+   "font": "Caladea-Bold.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 8,
+   "polygon": [
+    [
+     1118.2,
+     312.9
+    ],
+    [
+     1144.2,
+     313.2
+    ],
+    [
+     1136.0,
+     1128.1
+    ],
+    [
+     1110.0,
+     1127.9
+    ]
+   ],
+   "bbox": [
+    1110.0,
+    312.9,
+    1144.2,
+    1128.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "en-sapiens",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Sapiens",
+   "author_text": "Yuval Noah Harari",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerif.ttf",
+   "tilt_deg": 0.58,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 9,
+   "polygon": [
+    [
+     1137.1,
+     245.0
+    ],
+    [
+     1183.1,
+     245.0
+    ],
+    [
+     1182.0,
+     1128.0
+    ],
+    [
+     1136.0,
+     1128.0
+    ]
+   ],
+   "bbox": [
+    1136.0,
+    245.0,
+    1183.1,
+    1128.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-krakatit",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Krakatit",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerifBold.ttf",
+   "tilt_deg": 0.07,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 10,
+   "polygon": [
+    [
+     1189.5,
+     173.9
+    ],
+    [
+     1238.5,
+     174.2
+    ],
+    [
+     1232.0,
+     1128.2
+    ],
+    [
+     1183.0,
+     1127.8
+    ]
+   ],
+   "bbox": [
+    1183.0,
+    173.9,
+    1238.5,
+    1128.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-dorian-gray",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Picture of Dorian Gray",
+   "author_text": "Oscar Wilde",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-Light.otf",
+   "tilt_deg": 0.39,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 11,
+   "polygon": [
+    [
+     1218.1,
+     246.3
+    ],
+    [
+     1240.1,
+     245.9
+    ],
+    [
+     1254.0,
+     1127.8
+    ],
+    [
+     1232.0,
+     1128.2
+    ]
+   ],
+   "bbox": [
+    1218.1,
+    245.9,
+    1254.0,
+    1128.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-kdo-chyta-v-zite",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Kdo chytá v žitě",
+   "author_text": "J. D. Salinger",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": -0.9,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 12,
+   "polygon": [
+    [
+     1262.0,
+     485.8
+    ],
+    [
+     1327.0,
+     486.3
+    ],
+    [
+     1322.0,
+     1128.3
+    ],
+    [
+     1257.0,
+     1127.7
+    ]
+   ],
+   "bbox": [
+    1257.0,
+    485.8,
+    1327.0,
+    1128.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-brief-history",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "A Brief History of Time",
+   "author_text": "Stephen Hawking",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "two_line",
+   "font": "Inter-Light.otf",
+   "tilt_deg": 0.45,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 13,
+   "polygon": [
+    [
+     1366.1,
+     219.9
+    ],
+    [
+     1391.1,
+     220.2
+    ],
+    [
+     1380.0,
+     1128.2
+    ],
+    [
+     1355.0,
+     1127.8
+    ]
+   ],
+   "bbox": [
+    1355.0,
+    219.9,
+    1391.1,
+    1128.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-fimfarum",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Fimfárum",
+   "author_text": "Jan Werich",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": 0.7,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 14,
+   "polygon": [
+    [
+     1384.1,
+     158.0
+    ],
+    [
+     1412.1,
+     158.0
+    ],
+    [
+     1411.0,
+     1128.0
+    ],
+    [
+     1383.0,
+     1128.0
+    ]
+   ],
+   "bbox": [
+    1383.0,
+    158.0,
+    1412.1,
+    1128.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "off-lolita",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Lolita",
+   "author_text": "Vladimir Nabokov",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "DejaVuSans.ttf",
+   "tilt_deg": 0.07,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 15,
+   "polygon": [
+    [
+     1444.1,
+     214.1
+    ],
+    [
+     1465.1,
+     214.0
+    ],
+    [
+     1471.0,
+     1127.9
+    ],
+    [
+     1450.0,
+     1128.1
+    ]
+   ],
+   "bbox": [
+    1444.1,
+    214.0,
+    1471.0,
+    1128.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-bidnici",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Bídníci",
+   "author_text": "Victor Hugo",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": -0.37,
+   "duplicate_of_previous": false
+  }
+ ],
+ "generator": "research/datagen/synth.py",
+ "jpeg_quality": 71
+}

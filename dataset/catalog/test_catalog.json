@@ -1,0 +1,1536 @@
+{
+ "description": "Test catalog simulating the user's own book database. Bibliographic data only.",
+ "records": [
+  {
+   "id": "cz-babicka",
+   "title": "Babička",
+   "authors": [
+    "Božena Němcová"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-valka-s-mloky",
+   "title": "Válka s mloky",
+   "authors": [
+    "Karel Čapek"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-rur",
+   "title": "R.U.R.",
+   "authors": [
+    "Karel Čapek"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-krakatit",
+   "title": "Krakatit",
+   "authors": [
+    "Karel Čapek"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-bila-nemoc",
+   "title": "Bílá nemoc",
+   "authors": [
+    "Karel Čapek"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-povidky-z-jedne-kapsy",
+   "title": "Povídky z jedné kapsy",
+   "authors": [
+    "Karel Čapek"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-dasenka",
+   "title": "Dášeňka čili Život štěněte",
+   "authors": [
+    "Karel Čapek"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-devatero-pohadek",
+   "title": "Devatero pohádek",
+   "authors": [
+    "Karel Čapek"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-svejk",
+   "title": "Osudy dobrého vojáka Švejka za světové války",
+   "authors": [
+    "Jaroslav Hašek"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-saturnin",
+   "title": "Saturnin",
+   "authors": [
+    "Zdeněk Jirotka"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-saturnin-se-vraci",
+   "title": "Saturnin se vrací",
+   "authors": [
+    "Miroslav Macek"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-spalovac-mrtvol",
+   "title": "Spalovač mrtvol",
+   "authors": [
+    "Ladislav Fuks"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-pan-theodor-mundstock",
+   "title": "Pan Theodor Mundstock",
+   "authors": [
+    "Ladislav Fuks"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-zert",
+   "title": "Žert",
+   "authors": [
+    "Milan Kundera"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-nesnesitelna-lehkost",
+   "title": "Nesnesitelná lehkost bytí",
+   "authors": [
+    "Milan Kundera"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-kniha-smichu",
+   "title": "Kniha smíchu a zapomnění",
+   "authors": [
+    "Milan Kundera"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-obsluhoval-jsem",
+   "title": "Obsluhoval jsem anglického krále",
+   "authors": [
+    "Bohumil Hrabal"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-prilis-hlucna-samota",
+   "title": "Příliš hlučná samota",
+   "authors": [
+    "Bohumil Hrabal"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-ostre-sledovane-vlaky",
+   "title": "Ostře sledované vlaky",
+   "authors": [
+    "Bohumil Hrabal"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-postriziny",
+   "title": "Postřižiny",
+   "authors": [
+    "Bohumil Hrabal"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-krysar",
+   "title": "Krysař",
+   "authors": [
+    "Viktor Dyk"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-maj",
+   "title": "Máj",
+   "authors": [
+    "Karel Hynek Mácha"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-kytice",
+   "title": "Kytice",
+   "authors": [
+    "Karel Jaromír Erben"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-bylo-nas-pet",
+   "title": "Bylo nás pět",
+   "authors": [
+    "Karel Poláček"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-lovci-mamutu",
+   "title": "Lovci mamutů",
+   "authors": [
+    "Eduard Štorch"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-rychle-sipy",
+   "title": "Rychlé šípy",
+   "authors": [
+    "Jaroslav Foglar"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-hosi-od-bobri-reky",
+   "title": "Hoši od Bobří řeky",
+   "authors": [
+    "Jaroslav Foglar"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-tajemstvi-velkeho-vonta",
+   "title": "Tajemství Velkého Vonta",
+   "authors": [
+    "Jaroslav Foglar"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-hana",
+   "title": "Hana",
+   "authors": [
+    "Alena Mornštajnová"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-slepa-mapa",
+   "title": "Slepá mapa",
+   "authors": [
+    "Alena Mornštajnová"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-zitkovske-bohyne",
+   "title": "Žítkovské bohyně",
+   "authors": [
+    "Kateřina Tučková"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-vyhnani-gerty",
+   "title": "Vyhnání Gerty Schnirch",
+   "authors": [
+    "Kateřina Tučková"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-bila-voda",
+   "title": "Bílá Voda",
+   "authors": [
+    "Kateřina Tučková"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-petrolejove-lampy",
+   "title": "Petrolejové lampy",
+   "authors": [
+    "Jaroslav Havlíček"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-stare-povesti",
+   "title": "Staré pověsti české",
+   "authors": [
+    "Alois Jirásek"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-psohlavci",
+   "title": "Psohlavci",
+   "authors": [
+    "Alois Jirásek"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-smrt-krasnych-srncu",
+   "title": "Smrt krásných srnců",
+   "authors": [
+    "Ota Pavel"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-jak-jsem-potkal-ryby",
+   "title": "Jak jsem potkal ryby",
+   "authors": [
+    "Ota Pavel"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-bajecna-leta",
+   "title": "Báječná léta pod psa",
+   "authors": [
+    "Michal Viewegh"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-vychova-divek",
+   "title": "Výchova dívek v Čechách",
+   "authors": [
+    "Michal Viewegh"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-valerie",
+   "title": "Valérie a týden divů",
+   "authors": [
+    "Vítězslav Nezval"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-ferda-mravenec",
+   "title": "Ferda Mravenec",
+   "authors": [
+    "Ondřej Sekora"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-fimfarum",
+   "title": "Fimfárum",
+   "authors": [
+    "Jan Werich"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-broucci",
+   "title": "Broučci",
+   "authors": [
+    "Jan Karafiát"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-maly-bobes",
+   "title": "Malý Bobeš",
+   "authors": [
+    "Josef Václav Pleva"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "cz-audience",
+   "title": "Audience",
+   "authors": [
+    "Václav Havel"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-proces",
+   "title": "Proces",
+   "authors": [
+    "Franz Kafka"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-zamek",
+   "title": "Zámek",
+   "authors": [
+    "Franz Kafka"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-promena",
+   "title": "Proměna",
+   "authors": [
+    "Franz Kafka"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-mistr-a-marketka",
+   "title": "Mistr a Markétka",
+   "authors": [
+    "Michail Bulgakov"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-maly-princ",
+   "title": "Malý princ",
+   "authors": [
+    "Antoine de Saint-Exupéry"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-sto-roku-samoty",
+   "title": "Sto roků samoty",
+   "authors": [
+    "Gabriel García Márquez"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-pycha-a-predsudek",
+   "title": "Pýcha a předsudek",
+   "authors": [
+    "Jane Austenová"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-hp1",
+   "title": "Harry Potter a Kámen mudrců",
+   "authors": [
+    "J. K. Rowlingová"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-hp2",
+   "title": "Harry Potter a Tajemná komnata",
+   "authors": [
+    "J. K. Rowlingová"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-hp3",
+   "title": "Harry Potter a vězeň z Azkabanu",
+   "authors": [
+    "J. K. Rowlingová"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-hp4",
+   "title": "Harry Potter a Ohnivý pohár",
+   "authors": [
+    "J. K. Rowlingová"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-pan-prstenu-1",
+   "title": "Pán prstenů: Společenstvo Prstenu",
+   "authors": [
+    "J. R. R. Tolkien"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-pan-prstenu-2",
+   "title": "Pán prstenů: Dvě věže",
+   "authors": [
+    "J. R. R. Tolkien"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-pan-prstenu-3",
+   "title": "Pán prstenů: Návrat krále",
+   "authors": [
+    "J. R. R. Tolkien"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-hobit",
+   "title": "Hobit aneb Cesta tam a zase zpátky",
+   "authors": [
+    "J. R. R. Tolkien"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-zlocin-a-trest",
+   "title": "Zločin a trest",
+   "authors": [
+    "Fjodor Michajlovič Dostojevskij"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-bratri-karamazovi",
+   "title": "Bratři Karamazovi",
+   "authors": [
+    "Fjodor Michajlovič Dostojevskij"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-anna-karenina",
+   "title": "Anna Karenina",
+   "authors": [
+    "Lev Nikolajevič Tolstoj"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-vojna-a-mir",
+   "title": "Vojna a mír",
+   "authors": [
+    "Lev Nikolajevič Tolstoj"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-jmeno-ruze",
+   "title": "Jméno růže",
+   "authors": [
+    "Umberto Eco"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-starec-a-more",
+   "title": "Stařec a moře",
+   "authors": [
+    "Ernest Hemingway"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-na-zapadni-fronte",
+   "title": "Na západní frontě klid",
+   "authors": [
+    "Erich Maria Remarque"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-farma-zvirat",
+   "title": "Farma zvířat",
+   "authors": [
+    "George Orwell"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-1984",
+   "title": "1984",
+   "authors": [
+    "George Orwell"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-1q84",
+   "title": "1Q84",
+   "authors": [
+    "Haruki Murakami"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-velky-gatsby",
+   "title": "Velký Gatsby",
+   "authors": [
+    "F. Scott Fitzgerald"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-kdo-chyta-v-zite",
+   "title": "Kdo chytá v žitě",
+   "authors": [
+    "J. D. Salinger"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-jana-eyrova",
+   "title": "Jana Eyrová",
+   "authors": [
+    "Charlotte Brontëová"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-na-vetrne-hurce",
+   "title": "Na Větrné hůrce",
+   "authors": [
+    "Emily Brontëová"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-bidnici",
+   "title": "Bídníci",
+   "authors": [
+    "Victor Hugo"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-tri-musketyri",
+   "title": "Tři mušketýři",
+   "authors": [
+    "Alexandre Dumas"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-hrabe-monte-christo",
+   "title": "Hrabě Monte Christo",
+   "authors": [
+    "Alexandre Dumas"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-robinson",
+   "title": "Robinson Crusoe",
+   "authors": [
+    "Daniel Defoe"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-ostrov-pokladu",
+   "title": "Ostrov pokladů",
+   "authors": [
+    "Robert Louis Stevenson"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-sifra-mistra-leonarda",
+   "title": "Šifra mistra Leonarda",
+   "authors": [
+    "Dan Brown"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-muzi-kteri-nenavidi",
+   "title": "Muži, kteří nenávidí ženy",
+   "authors": [
+    "Stieg Larsson"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-alchymista",
+   "title": "Alchymista",
+   "authors": [
+    "Paulo Coelho"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-kmotr",
+   "title": "Kmotr",
+   "authors": [
+    "Mario Puzo"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-pes-baskervillsky",
+   "title": "Pes baskervillský",
+   "authors": [
+    "Arthur Conan Doyle"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-vrazda-v-orient",
+   "title": "Vražda v Orient expresu",
+   "authors": [
+    "Agatha Christie"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-duna",
+   "title": "Duna",
+   "authors": [
+    "Frank Herbert"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-mesias-duny",
+   "title": "Mesiáš Duny",
+   "authors": [
+    "Frank Herbert"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-stoparuv-pruvodce",
+   "title": "Stopařův průvodce po Galaxii",
+   "authors": [
+    "Douglas Adams"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-valka-svetu",
+   "title": "Válka světů",
+   "authors": [
+    "H. G. Wells"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-cizinec",
+   "title": "Cizinec",
+   "authors": [
+    "Albert Camus"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-mor",
+   "title": "Mor",
+   "authors": [
+    "Albert Camus"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-babicka-drsnacka",
+   "title": "Babička drsňačka",
+   "authors": [
+    "David Walliams"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-solaris",
+   "title": "Solaris",
+   "authors": [
+    "Stanisław Lem"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "tr-quo-vadis",
+   "title": "Quo vadis",
+   "authors": [
+    "Henryk Sienkiewicz"
+   ],
+   "lang": "cs",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-hobbit",
+   "title": "The Hobbit",
+   "authors": [
+    "J. R. R. Tolkien"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-catch-22",
+   "title": "Catch-22",
+   "authors": [
+    "Joseph Heller"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-mockingbird",
+   "title": "To Kill a Mockingbird",
+   "authors": [
+    "Harper Lee"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-pride",
+   "title": "Pride and Prejudice",
+   "authors": [
+    "Jane Austen"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-gatsby",
+   "title": "The Great Gatsby",
+   "authors": [
+    "F. Scott Fitzgerald"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-brave-new-world",
+   "title": "Brave New World",
+   "authors": [
+    "Aldous Huxley"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-animal-farm",
+   "title": "Animal Farm",
+   "authors": [
+    "George Orwell"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-1984",
+   "title": "Nineteen Eighty-Four",
+   "authors": [
+    "George Orwell"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-catcher",
+   "title": "The Catcher in the Rye",
+   "authors": [
+    "J. D. Salinger"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-lord-of-the-flies",
+   "title": "Lord of the Flies",
+   "authors": [
+    "William Golding"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-slaughterhouse",
+   "title": "Slaughterhouse-Five",
+   "authors": [
+    "Kurt Vonnegut"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-the-road",
+   "title": "The Road",
+   "authors": [
+    "Cormac McCarthy"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-dune",
+   "title": "Dune",
+   "authors": [
+    "Frank Herbert"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-frankenstein",
+   "title": "Frankenstein",
+   "authors": [
+    "Mary Shelley"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-dracula",
+   "title": "Dracula",
+   "authors": [
+    "Bram Stoker"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-moby-dick",
+   "title": "Moby-Dick",
+   "authors": [
+    "Herman Melville"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-jane-eyre",
+   "title": "Jane Eyre",
+   "authors": [
+    "Charlotte Brontë"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-wuthering",
+   "title": "Wuthering Heights",
+   "authors": [
+    "Emily Brontë"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-dorian-gray",
+   "title": "The Picture of Dorian Gray",
+   "authors": [
+    "Oscar Wilde"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-of-mice-and-men",
+   "title": "Of Mice and Men",
+   "authors": [
+    "John Steinbeck"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-grapes-of-wrath",
+   "title": "The Grapes of Wrath",
+   "authors": [
+    "John Steinbeck"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-brief-history",
+   "title": "A Brief History of Time",
+   "authors": [
+    "Stephen Hawking"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-sapiens",
+   "title": "Sapiens",
+   "authors": [
+    "Yuval Noah Harari"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-name-of-the-rose",
+   "title": "The Name of the Rose",
+   "authors": [
+    "Umberto Eco"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-hundred-years",
+   "title": "One Hundred Years of Solitude",
+   "authors": [
+    "Gabriel García Márquez"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-unbearable",
+   "title": "The Unbearable Lightness of Being",
+   "authors": [
+    "Milan Kundera"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-good-soldier-svejk",
+   "title": "The Good Soldier Švejk",
+   "authors": [
+    "Jaroslav Hašek"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-thinking-fast",
+   "title": "Thinking, Fast and Slow",
+   "authors": [
+    "Daniel Kahneman"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-hitchhiker",
+   "title": "The Hitchhiker's Guide to the Galaxy",
+   "authors": [
+    "Douglas Adams"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-neuromancer",
+   "title": "Neuromancer",
+   "authors": [
+    "William Gibson"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "en-foundation",
+   "title": "Foundation",
+   "authors": [
+    "Isaac Asimov"
+   ],
+   "lang": "en",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "de-steppenwolf",
+   "title": "Der Steppenwolf",
+   "authors": [
+    "Hermann Hesse"
+   ],
+   "lang": "de",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "de-siddhartha",
+   "title": "Siddhartha",
+   "authors": [
+    "Hermann Hesse"
+   ],
+   "lang": "de",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "de-verwandlung",
+   "title": "Die Verwandlung",
+   "authors": [
+    "Franz Kafka"
+   ],
+   "lang": "de",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "de-prozess",
+   "title": "Der Prozess",
+   "authors": [
+    "Franz Kafka"
+   ],
+   "lang": "de",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "de-im-westen",
+   "title": "Im Westen nichts Neues",
+   "authors": [
+    "Erich Maria Remarque"
+   ],
+   "lang": "de",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "de-parfum",
+   "title": "Das Parfum",
+   "authors": [
+    "Patrick Süskind"
+   ],
+   "lang": "de",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "de-vorleser",
+   "title": "Der Vorleser",
+   "authors": [
+    "Bernhard Schlink"
+   ],
+   "lang": "de",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "fr-petit-prince",
+   "title": "Le Petit Prince",
+   "authors": [
+    "Antoine de Saint-Exupéry"
+   ],
+   "lang": "fr",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "fr-etranger",
+   "title": "L'Étranger",
+   "authors": [
+    "Albert Camus"
+   ],
+   "lang": "fr",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "es-cien-anos",
+   "title": "Cien años de soledad",
+   "authors": [
+    "Gabriel García Márquez"
+   ],
+   "lang": "es",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "pl-solaris",
+   "title": "Solaris",
+   "authors": [
+    "Stanisław Lem"
+   ],
+   "lang": "pl",
+   "source": "synthetic-catalog"
+  },
+  {
+   "id": "real-stenog-zpravy-snemu-kral-ceskeho",
+   "title": "Stenog. zprávy sněmu král. českého",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-beilagen-haus-der-abgeordneten",
+   "title": "Beilagen Haus der Abgeordneten",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-guia-viajera-2010",
+   "title": "Guía Viajera 2010",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-shoninki-natori-masazumi",
+   "title": "Shōninki",
+   "authors": [
+    "Natori Masazumi"
+   ],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-obras-selectas-manuel-diaz-rodriguez",
+   "title": "Obras selectas",
+   "authors": [
+    "Manuel Díaz Rodríguez"
+   ],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-obras-selectas-ramon-diaz-sanchez",
+   "title": "Obras selectas",
+   "authors": [
+    "Ramón Díaz Sánchez"
+   ],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-la-segunda-guerra-mundial-winston-s-churchill",
+   "title": "La segunda guerra mundial",
+   "authors": [
+    "Winston S. Churchill"
+   ],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-il-cacciatore-del-buio-donato-carrisi",
+   "title": "Il cacciatore del buio",
+   "authors": [
+    "Donato Carrisi"
+   ],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-il-legato-romano",
+   "title": "Il legato romano",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-la-chimica-della-morte",
+   "title": "La chimica della morte",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-lettera-d-amore-a-una-ragazza-di-una-volta-enzo-biagi",
+   "title": "Lettera d'amore a una ragazza di una volta",
+   "authors": [
+    "Enzo Biagi"
+   ],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-il-potere-jacqueline-wilson",
+   "title": "Il potere",
+   "authors": [
+    "Jacqueline Wilson"
+   ],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-il-fiume-nero-dell-anima-dean-koontz",
+   "title": "Il fiume nero dell'anima",
+   "authors": [
+    "Dean Koontz"
+   ],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-a-force-upon-the-plain",
+   "title": "A Force Upon the Plain",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-the-knights-templar",
+   "title": "The Knights Templar",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-genesis-of-the-grail-kings-laurence-gardner",
+   "title": "Genesis of the Grail Kings",
+   "authors": [
+    "Laurence Gardner"
+   ],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-a-good-enough-parent",
+   "title": "A Good Enough Parent",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-girl-in-the-mirror",
+   "title": "Girl in the Mirror",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-feed-your-kids-well",
+   "title": "Feed Your Kids Well",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-divorce-poison",
+   "title": "Divorce Poison",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-the-good-son",
+   "title": "The Good Son",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-the-family-track",
+   "title": "The Family Track",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-the-growing-years",
+   "title": "The Growing Years",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-poezja-polska",
+   "title": "Poezja polska",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-portugalia",
+   "title": "Portugalia",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-ukraina",
+   "title": "Ukraina",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-korea",
+   "title": "Korea",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-hiszpania",
+   "title": "Hiszpania",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-czechy",
+   "title": "Czechy",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-bruno",
+   "title": "Bruno",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-die-fragmente-der-vorsokratiker",
+   "title": "Die Fragmente der Vorsokratiker",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-guide-to-getting-it-on",
+   "title": "Guide to Getting It On",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-vegetarian",
+   "title": "Vegetarian",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-world-vegetarian",
+   "title": "World Vegetarian",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-film-theory",
+   "title": "Film Theory",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-dangerous-drawings",
+   "title": "Dangerous Drawings",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-guia-visual-de-buenos-aires",
+   "title": "Guía Visual de Buenos Aires",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-guia-visual-de-mar-del-plata",
+   "title": "Guía Visual de Mar del Plata",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-guia-visual-de-cordoba",
+   "title": "Guía Visual de Córdoba",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  },
+  {
+   "id": "real-federico-b-kirbus",
+   "title": "Federico B. Kirbus",
+   "authors": [],
+   "lang": null,
+   "source": "real-photo-annotation"
+  }
+ ]
+}

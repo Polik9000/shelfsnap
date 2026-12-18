@@ -1,0 +1,1087 @@
+{
+ "image": "synth_test_035.jpg",
+ "width": 1600,
+ "height": 1200,
+ "seed": 2035,
+ "split": "test",
+ "conditions": [
+  "glare_warm"
+ ],
+ "n_rows": 1,
+ "rows": [
+  {
+   "y_top": 73,
+   "y_bottom": 1127
+  }
+ ],
+ "books": [
+  {
+   "idx": 0,
+   "polygon": [
+    [
+     124.7,
+     410.8
+    ],
+    [
+     155.7,
+     411.3
+    ],
+    [
+     144.0,
+     1127.3
+    ],
+    [
+     113.0,
+     1126.7
+    ]
+   ],
+   "bbox": [
+    113.0,
+    410.8,
+    155.7,
+    1127.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "de-parfum",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Das Parfum",
+   "author_text": "Patrick Süskind",
+   "legibility": "ok",
+   "occluded_text_fraction": 1.0,
+   "layout": "inline",
+   "font": "Carlito-Bold.ttf",
+   "tilt_deg": 0.93,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 1,
+   "polygon": [
+    [
+     144.3,
+     357.1
+    ],
+    [
+     191.3,
+     357.0
+    ],
+    [
+     193.0,
+     1126.9
+    ],
+    [
+     146.0,
+     1127.1
+    ]
+   ],
+   "bbox": [
+    144.3,
+    357.0,
+    193.0,
+    1127.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-mor",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Mor",
+   "author_text": "Albert Camus",
+   "legibility": "ok",
+   "occluded_text_fraction": 1.0,
+   "layout": "two_line",
+   "font": "Caladea-Bold.ttf",
+   "tilt_deg": -0.12,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 2,
+   "polygon": [
+    [
+     188.6,
+     470.2
+    ],
+    [
+     245.6,
+     469.8
+    ],
+    [
+     250.0,
+     1126.8
+    ],
+    [
+     193.0,
+     1127.2
+    ]
+   ],
+   "bbox": [
+    188.6,
+    469.8,
+    250.0,
+    1127.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-sto-roku-samoty",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Sto roků samoty",
+   "author_text": "Gabriel García Márquez",
+   "legibility": "low_contrast",
+   "occluded_text_fraction": 1.0,
+   "layout": "inline",
+   "font": "FreeSerifBold.ttf",
+   "tilt_deg": -0.38,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 3,
+   "polygon": [
+    [
+     244.6,
+     490.5
+    ],
+    [
+     315.6,
+     489.6
+    ],
+    [
+     323.0,
+     1126.6
+    ],
+    [
+     252.0,
+     1127.4
+    ]
+   ],
+   "bbox": [
+    244.6,
+    489.6,
+    323.0,
+    1127.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-dasenka",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Dášeňka čili Život štěněte",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 1.0,
+   "layout": "two_line",
+   "font": "Inter-Black.otf",
+   "tilt_deg": -0.66,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 4,
+   "polygon": [
+    [
+     331.7,
+     507.7
+    ],
+    [
+     393.7,
+     508.4
+    ],
+    [
+     387.0,
+     1127.3
+    ],
+    [
+     325.0,
+     1126.7
+    ]
+   ],
+   "bbox": [
+    325.0,
+    507.7,
+    393.7,
+    1127.3
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 0.62,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 5,
+   "polygon": [
+    [
+     382.5,
+     428.3
+    ],
+    [
+     440.5,
+     427.8
+    ],
+    [
+     446.0,
+     1126.8
+    ],
+    [
+     388.0,
+     1127.2
+    ]
+   ],
+   "bbox": [
+    382.5,
+    427.8,
+    446.0,
+    1127.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-hrabe-monte-christo",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Hrabě Monte Christo",
+   "author_text": "Alexandre Dumas",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Regular.ttf",
+   "tilt_deg": -0.45,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 6,
+   "polygon": [
+    [
+     435.6,
+     254.5
+    ],
+    [
+     502.6,
+     253.7
+    ],
+    [
+     513.0,
+     1126.6
+    ],
+    [
+     446.0,
+     1127.4
+    ]
+   ],
+   "bbox": [
+    435.6,
+    253.7,
+    513.0,
+    1127.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "en-frankenstein",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Frankenstein",
+   "author_text": "Mary Shelley",
+   "legibility": "low_contrast",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": -0.68,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 7,
+   "polygon": [
+    [
+     500.4,
+     502.7
+    ],
+    [
+     553.4,
+     501.6
+    ],
+    [
+     566.0,
+     1126.5
+    ],
+    [
+     513.0,
+     1127.5
+    ]
+   ],
+   "bbox": [
+    500.4,
+    501.6,
+    566.0,
+    1127.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-povidky-z-jedne-kapsy",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Povídky z jedné kapsy",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "two_line",
+   "font": "DejaVuSans.ttf",
+   "tilt_deg": -1.15,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 8,
+   "polygon": [
+    [
+     554.9,
+     499.4
+    ],
+    [
+     593.9,
+     498.8
+    ],
+    [
+     605.0,
+     1126.7
+    ],
+    [
+     566.0,
+     1127.3
+    ]
+   ],
+   "bbox": [
+    554.9,
+    498.8,
+    605.0,
+    1127.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "off-lolita",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Lolita",
+   "author_text": "Vladimir Nabokov",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSerif-Bold.ttf",
+   "tilt_deg": -1.01,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 9,
+   "polygon": [
+    [
+     607.3,
+     495.9
+    ],
+    [
+     657.3,
+     496.1
+    ],
+    [
+     656.0,
+     1127.1
+    ],
+    [
+     606.0,
+     1126.9
+    ]
+   ],
+   "bbox": [
+    606.0,
+    495.9,
+    657.3,
+    1127.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-smrt-krasnych-srncu",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Smrt krásných srnců",
+   "author_text": "Ota Pavel",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSerif-Bold.ttf",
+   "tilt_deg": 0.12,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 10,
+   "polygon": [
+    [
+     668.2,
+     360.8
+    ],
+    [
+     702.2,
+     361.3
+    ],
+    [
+     691.0,
+     1127.2
+    ],
+    [
+     657.0,
+     1126.8
+    ]
+   ],
+   "bbox": [
+    657.0,
+    360.8,
+    702.2,
+    1127.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-povidky-z-jedne-kapsy",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Povídky z jedné kapsy",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": 0.84,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 11,
+   "polygon": [
+    [
+     689.7,
+     237.2
+    ],
+    [
+     759.7,
+     236.8
+    ],
+    [
+     764.0,
+     1126.8
+    ],
+    [
+     694.0,
+     1127.2
+    ]
+   ],
+   "bbox": [
+    689.7,
+    236.8,
+    764.0,
+    1127.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-emma",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Emma",
+   "author_text": "Jane Austen",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSerif-Regular.ttf",
+   "tilt_deg": -0.28,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 12,
+   "polygon": [
+    [
+     775.6,
+     505.5
+    ],
+    [
+     858.6,
+     504.5
+    ],
+    [
+     866.0,
+     1126.5
+    ],
+    [
+     783.0,
+     1127.5
+    ]
+   ],
+   "bbox": [
+    775.6,
+    504.5,
+    866.0,
+    1127.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-vrazda-v-orient",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Vražda v Orient expresu",
+   "author_text": "Agatha Christie",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-Black.otf",
+   "tilt_deg": -0.68,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 13,
+   "polygon": [
+    [
+     880.1,
+     237.8
+    ],
+    [
+     925.1,
+     238.4
+    ],
+    [
+     914.0,
+     1127.3
+    ],
+    [
+     869.0,
+     1126.7
+    ]
+   ],
+   "bbox": [
+    869.0,
+    237.8,
+    925.1,
+    1127.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-babicka",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Babička",
+   "author_text": "Božena Němcová",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": 0.72,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 14,
+   "polygon": [
+    [
+     907.5,
+     398.5
+    ],
+    [
+     989.5,
+     397.6
+    ],
+    [
+     998.0,
+     1126.5
+    ],
+    [
+     916.0,
+     1127.5
+    ]
+   ],
+   "bbox": [
+    907.5,
+    397.6,
+    998.0,
+    1127.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "off-faust",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Faust",
+   "author_text": "Johann Wolfgang von Goethe",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Regular.ttf",
+   "tilt_deg": -0.67,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 15,
+   "polygon": [
+    [
+     1000.7,
+     371.0
+    ],
+    [
+     1054.7,
+     371.0
+    ],
+    [
+     1054.0,
+     1127.0
+    ],
+    [
+     1000.0,
+     1127.0
+    ]
+   ],
+   "bbox": [
+    1000.0,
+    371.0,
+    1054.7,
+    1127.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-na-zapadni-fronte",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Na západní frontě klid",
+   "author_text": "Erich Maria Remarque",
+   "legibility": "low_contrast",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-Light.otf",
+   "tilt_deg": 0.05,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 16,
+   "polygon": [
+    [
+     1070.8,
+     217.7
+    ],
+    [
+     1129.8,
+     218.6
+    ],
+    [
+     1116.0,
+     1127.4
+    ],
+    [
+     1057.0,
+     1126.6
+    ]
+   ],
+   "bbox": [
+    1057.0,
+    217.7,
+    1129.8,
+    1127.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-kniha-smichu",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Kniha smíchu a zapomnění",
+   "author_text": "Milan Kundera",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "InterDisplay-ExtraBold.otf",
+   "tilt_deg": 0.87,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 17,
+   "polygon": [
+    [
+     1109.7,
+     435.2
+    ],
+    [
+     1139.7,
+     434.9
+    ],
+    [
+     1148.0,
+     1126.8
+    ],
+    [
+     1118.0,
+     1127.2
+    ]
+   ],
+   "bbox": [
+    1109.7,
+    434.9,
+    1148.0,
+    1127.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-devatero-pohadek",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Devatero pohádek",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "DejaVuSerif.ttf",
+   "tilt_deg": -0.69,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 18,
+   "polygon": [
+    [
+     1133.8,
+     219.5
+    ],
+    [
+     1166.8,
+     218.9
+    ],
+    [
+     1184.0,
+     1126.7
+    ],
+    [
+     1151.0,
+     1127.3
+    ]
+   ],
+   "bbox": [
+    1133.8,
+    218.9,
+    1184.0,
+    1127.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-catch-22",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Catch-22",
+   "author_text": "Joseph Heller",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": -1.09,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 19,
+   "polygon": [
+    [
+     1175.9,
+     314.5
+    ],
+    [
+     1246.9,
+     313.6
+    ],
+    [
+     1257.0,
+     1126.6
+    ],
+    [
+     1186.0,
+     1127.4
+    ]
+   ],
+   "bbox": [
+    1175.9,
+    313.6,
+    1257.0,
+    1127.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-vychova-divek",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Výchova dívek v Čechách",
+   "author_text": "Michal Viewegh",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "DejaVuSerif.ttf",
+   "tilt_deg": -0.71,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 20,
+   "polygon": [
+    [
+     1243.8,
+     195.2
+    ],
+    [
+     1265.8,
+     194.9
+    ],
+    [
+     1279.0,
+     1126.8
+    ],
+    [
+     1257.0,
+     1127.2
+    ]
+   ],
+   "bbox": [
+    1243.8,
+    194.9,
+    1279.0,
+    1127.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-hordubal",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Hordubal",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Carlito-Bold.ttf",
+   "tilt_deg": -0.81,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 21,
+   "polygon": [
+    [
+     1289.7,
+     422.9
+    ],
+    [
+     1313.7,
+     423.2
+    ],
+    [
+     1304.0,
+     1127.2
+    ],
+    [
+     1280.0,
+     1126.8
+    ]
+   ],
+   "bbox": [
+    1280.0,
+    422.9,
+    1313.7,
+    1127.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-the-trial",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "The Trial",
+   "author_text": "Franz Kafka",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Bold.ttf",
+   "tilt_deg": 0.79,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 22,
+   "polygon": [
+    [
+     1305.1,
+     428.0
+    ],
+    [
+     1330.1,
+     428.0
+    ],
+    [
+     1330.0,
+     1127.0
+    ],
+    [
+     1305.0,
+     1127.0
+    ]
+   ],
+   "bbox": [
+    1305.0,
+    428.0,
+    1330.1,
+    1127.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-maly-bobes",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Malý Bobeš",
+   "author_text": "Josef Václav Pleva",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerifBold.ttf",
+   "tilt_deg": 0.01,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 23,
+   "polygon": [
+    [
+     1325.4,
+     424.2
+    ],
+    [
+     1366.4,
+     423.9
+    ],
+    [
+     1372.0,
+     1126.8
+    ],
+    [
+     1331.0,
+     1127.2
+    ]
+   ],
+   "bbox": [
+    1325.4,
+    423.9,
+    1372.0,
+    1127.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-maly-bobes",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Malý Bobeš",
+   "author_text": "Josef Václav Pleva",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": -0.46,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 24,
+   "polygon": [
+    [
+     1380.3,
+     380.7
+    ],
+    [
+     1467.3,
+     381.4
+    ],
+    [
+     1461.0,
+     1127.4
+    ],
+    [
+     1374.0,
+     1126.6
+    ]
+   ],
+   "bbox": [
+    1374.0,
+    380.7,
+    1467.3,
+    1127.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-kytice",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Kytice",
+   "author_text": "Karel Jaromír Erben",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerifBold.ttf",
+   "tilt_deg": 0.48,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 25,
+   "polygon": [
+    [
+     1472.0,
+     473.8
+    ],
+    [
+     1511.0,
+     474.4
+    ],
+    [
+     1500.0,
+     1127.3
+    ],
+    [
+     1461.0,
+     1126.7
+    ]
+   ],
+   "bbox": [
+    1461.0,
+    473.8,
+    1511.0,
+    1127.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-saturnin",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Saturnin",
+   "author_text": "Zdeněk Jirotka",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": 0.97,
+   "duplicate_of_previous": false
+  }
+ ],
+ "generator": "research/datagen/synth.py",
+ "jpeg_quality": 86
+}

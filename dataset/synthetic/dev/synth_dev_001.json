@@ -1,0 +1,1169 @@
+{
+ "image": "synth_dev_001.jpg",
+ "width": 1600,
+ "height": 1200,
+ "seed": 1001,
+ "split": "dev",
+ "conditions": [
+  "dim"
+ ],
+ "n_rows": 1,
+ "rows": [
+  {
+   "y_top": 58,
+   "y_bottom": 1130
+  }
+ ],
+ "books": [
+  {
+   "idx": 0,
+   "polygon": [
+    [
+     56.0,
+     495.8
+    ],
+    [
+     90.0,
+     496.5
+    ],
+    [
+     77.0,
+     1130.3
+    ],
+    [
+     43.0,
+     1129.7
+    ]
+   ],
+   "bbox": [
+    43.0,
+    495.8,
+    90.0,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 1.17,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 1,
+   "polygon": [
+    [
+     68.7,
+     228.2
+    ],
+    [
+     89.7,
+     227.9
+    ],
+    [
+     99.0,
+     1129.9
+    ],
+    [
+     78.0,
+     1130.1
+    ]
+   ],
+   "bbox": [
+    68.7,
+    227.9,
+    99.0,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-hp3",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Harry Potter a vězeň z Azkabanu",
+   "author_text": "J. K. Rowlingová",
+   "legibility": "small",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerif.ttf",
+   "tilt_deg": -0.59,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 2,
+   "polygon": [
+    [
+     133.4,
+     145.4
+    ],
+    [
+     217.4,
+     146.9
+    ],
+    [
+     200.0,
+     1130.7
+    ],
+    [
+     116.0,
+     1129.3
+    ]
+   ],
+   "bbox": [
+    116.0,
+    145.4,
+    217.4,
+    1130.7
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-hundred-years",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "One Hundred Years of Solitude",
+   "author_text": "Gabriel García Márquez",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-Black.otf",
+   "tilt_deg": 1.01,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 3,
+   "polygon": [
+    [
+     206.0,
+     214.9
+    ],
+    [
+     263.0,
+     215.2
+    ],
+    [
+     258.0,
+     1130.2
+    ],
+    [
+     201.0,
+     1129.8
+    ]
+   ],
+   "bbox": [
+    201.0,
+    214.9,
+    263.0,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-ulysses",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Ulysses",
+   "author_text": "James Joyce",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Carlito-Bold.ttf",
+   "tilt_deg": 0.31,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 4,
+   "polygon": [
+    [
+     246.8,
+     388.5
+    ],
+    [
+     298.8,
+     387.7
+    ],
+    [
+     311.0,
+     1129.6
+    ],
+    [
+     259.0,
+     1130.4
+    ]
+   ],
+   "bbox": [
+    246.8,
+    387.7,
+    311.0,
+    1130.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-hitchhiker",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Hitchhiker's Guide to the Galaxy",
+   "author_text": "Douglas Adams",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "two_line",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": -0.94,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 5,
+   "polygon": [
+    [
+     294.8,
+     182.7
+    ],
+    [
+     349.8,
+     181.6
+    ],
+    [
+     368.0,
+     1129.5
+    ],
+    [
+     313.0,
+     1130.5
+    ]
+   ],
+   "bbox": [
+    294.8,
+    181.6,
+    368.0,
+    1130.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-jana-eyrova",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Jana Eyrová",
+   "author_text": "Charlotte Brontëová",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": -1.1,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 6,
+   "polygon": [
+    [
+     376.7,
+     439.8
+    ],
+    [
+     431.7,
+     440.2
+    ],
+    [
+     426.0,
+     1130.2
+    ],
+    [
+     371.0,
+     1129.8
+    ]
+   ],
+   "bbox": [
+    371.0,
+    439.8,
+    431.7,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-smrt-krasnych-srncu",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Smrt krásných srnců",
+   "author_text": "Ota Pavel",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.454,
+   "layout": "two_line",
+   "font": "InterDisplay-ExtraBold.otf",
+   "tilt_deg": 0.47,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 7,
+   "polygon": [
+    [
+     437.1,
+     451.5
+    ],
+    [
+     515.1,
+     452.7
+    ],
+    [
+     504.0,
+     1130.6
+    ],
+    [
+     426.0,
+     1129.4
+    ]
+   ],
+   "bbox": [
+    426.0,
+    451.5,
+    515.1,
+    1130.6
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-grapes-of-wrath",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Grapes of Wrath",
+   "author_text": "John Steinbeck",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.676,
+   "layout": "segments",
+   "font": "Inter-Black.otf",
+   "tilt_deg": 0.94,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 8,
+   "polygon": [
+    [
+     516.1,
+     479.4
+    ],
+    [
+     605.0,
+     480.7
+    ],
+    [
+     596.0,
+     1130.6
+    ],
+    [
+     507.0,
+     1129.4
+    ]
+   ],
+   "bbox": [
+    507.0,
+    479.4,
+    605.0,
+    1130.6
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-zamek",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Zámek",
+   "author_text": "Franz Kafka",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Caladea-Bold.ttf",
+   "tilt_deg": 0.8,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 9,
+   "polygon": [
+    [
+     608.3,
+     450.8
+    ],
+    [
+     639.3,
+     451.4
+    ],
+    [
+     627.0,
+     1130.3
+    ],
+    [
+     596.0,
+     1129.7
+    ]
+   ],
+   "bbox": [
+    596.0,
+    450.8,
+    639.3,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-stoparuv-pruvodce",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Stopařův průvodce po Galaxii",
+   "author_text": "Douglas Adams",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-Black.otf",
+   "tilt_deg": 1.04,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 10,
+   "polygon": [
+    [
+     622.5,
+     426.2
+    ],
+    [
+     659.5,
+     425.9
+    ],
+    [
+     666.0,
+     1129.8
+    ],
+    [
+     629.0,
+     1130.2
+    ]
+   ],
+   "bbox": [
+    622.5,
+    425.9,
+    666.0,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-stoparuv-pruvodce",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Stopařův průvodce po Galaxii",
+   "author_text": "Douglas Adams",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Bold.ttf",
+   "tilt_deg": -0.53,
+   "duplicate_of_previous": true
+  },
+  {
+   "idx": 11,
+   "polygon": [
+    [
+     663.4,
+     171.3
+    ],
+    [
+     752.4,
+     170.8
+    ],
+    [
+     758.0,
+     1129.7
+    ],
+    [
+     669.0,
+     1130.3
+    ]
+   ],
+   "bbox": [
+    663.4,
+    170.8,
+    758.0,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-muzi-kteri-nenavidi",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Muži, kteří nenávidí ženy",
+   "author_text": "Stieg Larsson",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSans-Bold.ttf",
+   "tilt_deg": -0.34,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 12,
+   "polygon": [
+    [
+     758.2,
+     458.0
+    ],
+    [
+     781.2,
+     458.0
+    ],
+    [
+     782.0,
+     1130.0
+    ],
+    [
+     759.0,
+     1130.0
+    ]
+   ],
+   "bbox": [
+    758.2,
+    458.0,
+    782.0,
+    1130.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-mesias-duny",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Mesiáš Duny",
+   "author_text": "Frank Herbert",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSerif.ttf",
+   "tilt_deg": -0.07,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 13,
+   "polygon": [
+    [
+     795.9,
+     398.8
+    ],
+    [
+     829.9,
+     399.4
+    ],
+    [
+     818.0,
+     1130.3
+    ],
+    [
+     784.0,
+     1129.7
+    ]
+   ],
+   "bbox": [
+    784.0,
+    398.8,
+    829.9,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 0.93,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 14,
+   "polygon": [
+    [
+     820.8,
+     369.0
+    ],
+    [
+     871.8,
+     369.0
+    ],
+    [
+     871.0,
+     1130.0
+    ],
+    [
+     820.0,
+     1130.0
+    ]
+   ],
+   "bbox": [
+    820.0,
+    369.0,
+    871.8,
+    1130.0
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 0.06,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 15,
+   "polygon": [
+    [
+     862.6,
+     402.2
+    ],
+    [
+     896.6,
+     401.9
+    ],
+    [
+     905.0,
+     1129.8
+    ],
+    [
+     871.0,
+     1130.2
+    ]
+   ],
+   "bbox": [
+    862.6,
+    401.9,
+    905.0,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-hp2",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Harry Potter a Tajemná komnata",
+   "author_text": "J. K. Rowlingová",
+   "legibility": "ok",
+   "occluded_text_fraction": 1.0,
+   "layout": "segments",
+   "font": "Carlito-Bold.ttf",
+   "tilt_deg": -0.66,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 16,
+   "polygon": [
+    [
+     912.2,
+     476.9
+    ],
+    [
+     937.2,
+     477.1
+    ],
+    [
+     932.0,
+     1130.1
+    ],
+    [
+     907.0,
+     1129.9
+    ]
+   ],
+   "bbox": [
+    907.0,
+    476.9,
+    937.2,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-farma-zvirat",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Farma zvířat",
+   "author_text": "George Orwell",
+   "legibility": "ok",
+   "occluded_text_fraction": 1.0,
+   "layout": "segments",
+   "font": "DejaVuSans-Bold.ttf",
+   "tilt_deg": 0.46,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 17,
+   "polygon": [
+    [
+     945.8,
+     390.4
+    ],
+    [
+     1019.8,
+     391.8
+    ],
+    [
+     1006.0,
+     1130.7
+    ],
+    [
+     932.0,
+     1129.3
+    ]
+   ],
+   "bbox": [
+    932.0,
+    390.4,
+    1019.8,
+    1130.7
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 1.07,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 18,
+   "polygon": [
+    [
+     1008.3,
+     453.9
+    ],
+    [
+     1060.3,
+     454.1
+    ],
+    [
+     1058.0,
+     1130.1
+    ],
+    [
+     1006.0,
+     1129.9
+    ]
+   ],
+   "bbox": [
+    1006.0,
+    453.9,
+    1060.3,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-tri-musketyri",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Tři mušketýři",
+   "author_text": "Alexandre Dumas",
+   "legibility": "ok",
+   "occluded_text_fraction": 1.0,
+   "layout": "segments",
+   "font": "LiberationSans-Regular.ttf",
+   "tilt_deg": 0.2,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 19,
+   "polygon": [
+    [
+     1072.0,
+     503.6
+    ],
+    [
+     1130.0,
+     504.7
+    ],
+    [
+     1118.0,
+     1130.6
+    ],
+    [
+     1060.0,
+     1129.4
+    ]
+   ],
+   "bbox": [
+    1060.0,
+    503.6,
+    1130.0,
+    1130.6
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-zert",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Žert",
+   "author_text": "Milan Kundera",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.676,
+   "layout": "inline",
+   "font": "LiberationSerif-Bold.ttf",
+   "tilt_deg": 1.1,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 20,
+   "polygon": [
+    [
+     1163.3,
+     346.8
+    ],
+    [
+     1209.3,
+     347.3
+    ],
+    [
+     1200.0,
+     1130.3
+    ],
+    [
+     1154.0,
+     1129.7
+    ]
+   ],
+   "bbox": [
+    1154.0,
+    346.8,
+    1209.3,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-norske-drevo",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Norské dřevo",
+   "author_text": "Haruki Murakami",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Caladea-Bold.ttf",
+   "tilt_deg": 0.68,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 21,
+   "polygon": [
+    [
+     1196.8,
+     444.1
+    ],
+    [
+     1233.8,
+     443.9
+    ],
+    [
+     1238.0,
+     1129.9
+    ],
+    [
+     1201.0,
+     1130.1
+    ]
+   ],
+   "bbox": [
+    1196.8,
+    443.9,
+    1238.0,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "es-cien-anos",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Cien años de soledad",
+   "author_text": "Gabriel García Márquez",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": -0.35,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 22,
+   "polygon": [
+    [
+     1240.6,
+     167.0
+    ],
+    [
+     1277.6,
+     167.0
+    ],
+    [
+     1277.0,
+     1130.0
+    ],
+    [
+     1240.0,
+     1130.0
+    ]
+   ],
+   "bbox": [
+    1240.0,
+    167.0,
+    1277.6,
+    1130.0
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 0.03,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 23,
+   "polygon": [
+    [
+     1274.3,
+     153.2
+    ],
+    [
+     1321.3,
+     152.9
+    ],
+    [
+     1327.0,
+     1129.9
+    ],
+    [
+     1280.0,
+     1130.1
+    ]
+   ],
+   "bbox": [
+    1274.3,
+    152.9,
+    1327.0,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-unbearable",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Unbearable Lightness of Being",
+   "author_text": "Milan Kundera",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-Black.otf",
+   "tilt_deg": -0.34,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 24,
+   "polygon": [
+    [
+     1336.0,
+     201.6
+    ],
+    [
+     1424.0,
+     202.5
+    ],
+    [
+     1415.0,
+     1130.4
+    ],
+    [
+     1327.0,
+     1129.6
+    ]
+   ],
+   "bbox": [
+    1327.0,
+    201.6,
+    1424.0,
+    1130.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-tri-musketyri",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Tři mušketýři",
+   "author_text": "Alexandre Dumas",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Carlito-Bold.ttf",
+   "tilt_deg": 0.56,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 25,
+   "polygon": [
+    [
+     1411.6,
+     331.1
+    ],
+    [
+     1443.6,
+     330.9
+    ],
+    [
+     1449.0,
+     1129.9
+    ],
+    [
+     1417.0,
+     1130.1
+    ]
+   ],
+   "bbox": [
+    1411.6,
+    330.9,
+    1449.0,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": -0.38,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 26,
+   "polygon": [
+    [
+     1438.2,
+     387.3
+    ],
+    [
+     1460.2,
+     386.9
+    ],
+    [
+     1472.0,
+     1129.8
+    ],
+    [
+     1450.0,
+     1130.2
+    ]
+   ],
+   "bbox": [
+    1438.2,
+    386.9,
+    1472.0,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-maly-princ",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Malý princ",
+   "author_text": "Antoine de Saint-Exupéry",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerif.ttf",
+   "tilt_deg": -0.91,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 27,
+   "polygon": [
+    [
+     1465.8,
+     401.4
+    ],
+    [
+     1515.8,
+     400.7
+    ],
+    [
+     1525.0,
+     1129.7
+    ],
+    [
+     1475.0,
+     1130.3
+    ]
+   ],
+   "bbox": [
+    1465.8,
+    400.7,
+    1525.0,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "fr-petit-prince",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Le Petit Prince",
+   "author_text": "Antoine de Saint-Exupéry",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-Black.otf",
+   "tilt_deg": -0.73,
+   "duplicate_of_previous": false
+  }
+ ],
+ "generator": "research/datagen/synth.py",
+ "jpeg_quality": 75
+}

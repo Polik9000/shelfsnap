@@ -1,0 +1,1128 @@
+{
+ "image": "synth_test_018.jpg",
+ "width": 1600,
+ "height": 1200,
+ "seed": 2018,
+ "split": "test",
+ "conditions": [
+  "good"
+ ],
+ "n_rows": 1,
+ "rows": [
+  {
+   "y_top": 50,
+   "y_bottom": 1130
+  }
+ ],
+ "books": [
+  {
+   "idx": 0,
+   "polygon": [
+    [
+     0.3,
+     472.1
+    ],
+    [
+     25.3,
+     471.9
+    ],
+    [
+     30.0,
+     1129.9
+    ],
+    [
+     5.0,
+     1130.1
+    ]
+   ],
+   "bbox": [
+    0.3,
+    471.9,
+    30.0,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-sto-roku-samoty",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Sto roků samoty",
+   "author_text": "Gabriel García Márquez",
+   "legibility": "low_contrast",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSans.ttf",
+   "tilt_deg": -0.41,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 1,
+   "polygon": [
+    [
+     25.0,
+     384.1
+    ],
+    [
+     45.0,
+     383.9
+    ],
+    [
+     51.0,
+     1129.9
+    ],
+    [
+     31.0,
+     1130.1
+    ]
+   ],
+   "bbox": [
+    25.0,
+    383.9,
+    51.0,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-dekameron",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Dekameron",
+   "author_text": "Giovanni Boccaccio",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": -0.46,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 2,
+   "polygon": [
+    [
+     69.2,
+     244.9
+    ],
+    [
+     97.2,
+     245.5
+    ],
+    [
+     79.0,
+     1130.3
+    ],
+    [
+     51.0,
+     1129.7
+    ]
+   ],
+   "bbox": [
+    51.0,
+    244.9,
+    97.2,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 1.18,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 3,
+   "polygon": [
+    [
+     77.7,
+     353.1
+    ],
+    [
+     112.7,
+     352.9
+    ],
+    [
+     117.0,
+     1129.9
+    ],
+    [
+     82.0,
+     1130.1
+    ]
+   ],
+   "bbox": [
+    77.7,
+    352.9,
+    117.0,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "de-prozess",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Der Prozess",
+   "author_text": "Franz Kafka",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "InterDisplay-ExtraBold.otf",
+   "tilt_deg": -0.32,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 4,
+   "polygon": [
+    [
+     121.5,
+     122.0
+    ],
+    [
+     148.5,
+     122.1
+    ],
+    [
+     145.0,
+     1130.0
+    ],
+    [
+     118.0,
+     1130.0
+    ]
+   ],
+   "bbox": [
+    118.0,
+    122.0,
+    148.5,
+    1130.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-emma",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Emma",
+   "author_text": "Jane Austen",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Regular.ttf",
+   "tilt_deg": 0.2,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 5,
+   "polygon": [
+    [
+     158.5,
+     473.9
+    ],
+    [
+     185.5,
+     474.3
+    ],
+    [
+     174.0,
+     1130.2
+    ],
+    [
+     147.0,
+     1129.8
+    ]
+   ],
+   "bbox": [
+    147.0,
+    473.9,
+    185.5,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-kafka-na-pobrezi",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Kafka na pobřeží",
+   "author_text": "Haruki Murakami",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": 1.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 6,
+   "polygon": [
+    [
+     201.0,
+     1091.0
+    ],
+    [
+     872.0,
+     1091.0
+    ],
+    [
+     872.0,
+     1130.0
+    ],
+    [
+     201.0,
+     1130.0
+    ]
+   ],
+   "bbox": [
+    201.0,
+    1091.0,
+    872.0,
+    1130.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "en-name-of-the-rose",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Name of the Rose",
+   "author_text": "Umberto Eco",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "FreeSerifBold.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 7,
+   "polygon": [
+    [
+     188.0,
+     1047.0
+    ],
+    [
+     884.0,
+     1047.0
+    ],
+    [
+     884.0,
+     1091.0
+    ],
+    [
+     188.0,
+     1091.0
+    ]
+   ],
+   "bbox": [
+    188.0,
+    1047.0,
+    884.0,
+    1091.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "en-dorian-gray",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Picture of Dorian Gray",
+   "author_text": "Oscar Wilde",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSans-Bold.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 8,
+   "polygon": [
+    [
+     208.0,
+     1020.0
+    ],
+    [
+     864.0,
+     1020.0
+    ],
+    [
+     864.0,
+     1047.0
+    ],
+    [
+     208.0,
+     1047.0
+    ]
+   ],
+   "bbox": [
+    208.0,
+    1020.0,
+    864.0,
+    1047.0
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "cz-dasenka",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Dášeňka čili Život štěněte",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "InterDisplay-ExtraBold.otf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 9,
+   "polygon": [
+    [
+     895.1,
+     321.3
+    ],
+    [
+     939.1,
+     320.8
+    ],
+    [
+     947.0,
+     1129.8
+    ],
+    [
+     903.0,
+     1130.2
+    ]
+   ],
+   "bbox": [
+    895.1,
+    320.8,
+    947.0,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": -0.56,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 10,
+   "polygon": [
+    [
+     952.7,
+     330.8
+    ],
+    [
+     1018.7,
+     331.3
+    ],
+    [
+     1013.0,
+     1130.2
+    ],
+    [
+     947.0,
+     1129.8
+    ]
+   ],
+   "bbox": [
+    947.0,
+    330.8,
+    1018.7,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-zlocin-a-trest",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Zločin a trest",
+   "author_text": "Fjodor Michajlovič Dostojevskij",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "two_line",
+   "font": "LiberationSans-Bold.ttf",
+   "tilt_deg": 0.41,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 11,
+   "polygon": [
+    [
+     1001.8,
+     295.4
+    ],
+    [
+     1048.8,
+     294.8
+    ],
+    [
+     1060.0,
+     1129.7
+    ],
+    [
+     1013.0,
+     1130.3
+    ]
+   ],
+   "bbox": [
+    1001.8,
+    294.8,
+    1060.0,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-fimfarum",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Fimfárum",
+   "author_text": "Jan Werich",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Bold.ttf",
+   "tilt_deg": -0.77,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 12,
+   "polygon": [
+    [
+     1067.0,
+     142.9
+    ],
+    [
+     1143.0,
+     143.2
+    ],
+    [
+     1139.0,
+     1130.2
+    ],
+    [
+     1063.0,
+     1129.8
+    ]
+   ],
+   "bbox": [
+    1063.0,
+    142.9,
+    1143.0,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-povidky-z-jedne-kapsy",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Povídky z jedné kapsy",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": 0.23,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 13,
+   "polygon": [
+    [
+     1121.7,
+     151.4
+    ],
+    [
+     1151.7,
+     150.9
+    ],
+    [
+     1169.0,
+     1129.7
+    ],
+    [
+     1139.0,
+     1130.3
+    ]
+   ],
+   "bbox": [
+    1121.7,
+    150.9,
+    1169.0,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-mesias-duny",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Mesiáš Duny",
+   "author_text": "Frank Herbert",
+   "legibility": "low_contrast",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSans-Regular.ttf",
+   "tilt_deg": -1.01,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 14,
+   "polygon": [
+    [
+     1177.6,
+     382.9
+    ],
+    [
+     1201.6,
+     383.1
+    ],
+    [
+     1196.0,
+     1130.1
+    ],
+    [
+     1172.0,
+     1129.9
+    ]
+   ],
+   "bbox": [
+    1172.0,
+    382.9,
+    1201.6,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-faust",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Faust",
+   "author_text": "Johann Wolfgang von Goethe",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "DejaVuSerif.ttf",
+   "tilt_deg": 0.43,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 15,
+   "polygon": [
+    [
+     1196.4,
+     311.0
+    ],
+    [
+     1218.4,
+     311.0
+    ],
+    [
+     1220.0,
+     1130.0
+    ],
+    [
+     1198.0,
+     1130.0
+    ]
+   ],
+   "bbox": [
+    1196.4,
+    311.0,
+    1220.0,
+    1130.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "en-catcher",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Catcher in the Rye",
+   "author_text": "J. D. Salinger",
+   "legibility": "small",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSerif-Bold.ttf",
+   "tilt_deg": -0.11,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 16,
+   "polygon": [
+    [
+     1202.5,
+     120.5
+    ],
+    [
+     1229.5,
+     119.9
+    ],
+    [
+     1250.0,
+     1129.7
+    ],
+    [
+     1223.0,
+     1130.3
+    ]
+   ],
+   "bbox": [
+    1202.5,
+    119.9,
+    1250.0,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-vojna-a-mir",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Vojna a mír",
+   "author_text": "Lev Nikolajevič Tolstoj",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": -1.16,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 17,
+   "polygon": [
+    [
+     1255.9,
+     199.0
+    ],
+    [
+     1289.9,
+     199.1
+    ],
+    [
+     1287.0,
+     1130.1
+    ],
+    [
+     1253.0,
+     1129.9
+    ]
+   ],
+   "bbox": [
+    1253.0,
+    199.0,
+    1289.9,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 0.18,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 18,
+   "polygon": [
+    [
+     1275.6,
+     306.6
+    ],
+    [
+     1325.6,
+     305.7
+    ],
+    [
+     1340.0,
+     1129.6
+    ],
+    [
+     1290.0,
+     1130.4
+    ]
+   ],
+   "bbox": [
+    1275.6,
+    305.7,
+    1340.0,
+    1130.4
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": -1.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 19,
+   "polygon": [
+    [
+     1344.5,
+     409.0
+    ],
+    [
+     1366.5,
+     409.0
+    ],
+    [
+     1365.0,
+     1130.0
+    ],
+    [
+     1343.0,
+     1130.0
+    ]
+   ],
+   "bbox": [
+    1343.0,
+    409.0,
+    1366.5,
+    1130.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-animal-farm",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Animal Farm",
+   "author_text": "George Orwell",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerif.ttf",
+   "tilt_deg": 0.12,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 20,
+   "polygon": [
+    [
+     1375.6,
+     275.9
+    ],
+    [
+     1406.6,
+     276.2
+    ],
+    [
+     1397.0,
+     1130.2
+    ],
+    [
+     1366.0,
+     1129.8
+    ]
+   ],
+   "bbox": [
+    1366.0,
+    275.9,
+    1406.6,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-hp1",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Harry Potter a Kámen mudrců",
+   "author_text": "J. K. Rowlingová",
+   "legibility": "low_contrast",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerif.ttf",
+   "tilt_deg": 0.64,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 21,
+   "polygon": [
+    [
+     1384.8,
+     238.3
+    ],
+    [
+     1422.8,
+     237.8
+    ],
+    [
+     1435.0,
+     1129.7
+    ],
+    [
+     1397.0,
+     1130.3
+    ]
+   ],
+   "bbox": [
+    1384.8,
+    237.8,
+    1435.0,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-dekameron",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Dekameron",
+   "author_text": "Giovanni Boccaccio",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Carlito-Bold.ttf",
+   "tilt_deg": -0.79,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 22,
+   "polygon": [
+    [
+     1423.5,
+     411.4
+    ],
+    [
+     1452.5,
+     410.9
+    ],
+    [
+     1465.0,
+     1129.7
+    ],
+    [
+     1436.0,
+     1130.3
+    ]
+   ],
+   "bbox": [
+    1423.5,
+    410.9,
+    1465.0,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-ostrov-pokladu",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Ostrov pokladů",
+   "author_text": "Robert Louis Stevenson",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "InterDisplay-ExtraBold.otf",
+   "tilt_deg": -0.99,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 23,
+   "polygon": [
+    [
+     1481.2,
+     213.9
+    ],
+    [
+     1511.2,
+     214.3
+    ],
+    [
+     1498.0,
+     1130.2
+    ],
+    [
+     1468.0,
+     1129.8
+    ]
+   ],
+   "bbox": [
+    1468.0,
+    213.9,
+    1511.2,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-velky-gatsby",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Velký Gatsby",
+   "author_text": "F. Scott Fitzgerald",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Caladea-Bold.ttf",
+   "tilt_deg": 0.82,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 24,
+   "polygon": [
+    [
+     1504.2,
+     277.0
+    ],
+    [
+     1525.2,
+     277.1
+    ],
+    [
+     1520.0,
+     1130.1
+    ],
+    [
+     1499.0,
+     1129.9
+    ]
+   ],
+   "bbox": [
+    1499.0,
+    277.0,
+    1525.2,
+    1130.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-bylo-nas-pet",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Bylo nás pět",
+   "author_text": "Karel Poláček",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSerif-Bold.ttf",
+   "tilt_deg": 0.35,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 25,
+   "polygon": [
+    [
+     1504.1,
+     245.4
+    ],
+    [
+     1533.1,
+     244.9
+    ],
+    [
+     1549.0,
+     1129.7
+    ],
+    [
+     1520.0,
+     1130.3
+    ]
+   ],
+   "bbox": [
+    1504.1,
+    244.9,
+    1549.0,
+    1130.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-promena",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Proměna",
+   "author_text": "Franz Kafka",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Bold.ttf",
+   "tilt_deg": -1.03,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 26,
+   "polygon": [
+    [
+     1555.3,
+     372.8
+    ],
+    [
+     1602.3,
+     373.2
+    ],
+    [
+     1596.0,
+     1130.2
+    ],
+    [
+     1549.0,
+     1129.8
+    ]
+   ],
+   "bbox": [
+    1549.0,
+    372.8,
+    1602.3,
+    1130.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-name-of-the-rose",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Name of the Rose",
+   "author_text": "Umberto Eco",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-Black.otf",
+   "tilt_deg": 0.48,
+   "duplicate_of_previous": false
+  }
+ ],
+ "generator": "research/datagen/synth.py",
+ "jpeg_quality": 85
+}

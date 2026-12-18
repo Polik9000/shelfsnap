@@ -1,0 +1,1046 @@
+{
+ "image": "synth_dev_010.jpg",
+ "width": 1600,
+ "height": 1200,
+ "seed": 1010,
+ "split": "dev",
+ "conditions": [
+  "perspective"
+ ],
+ "n_rows": 1,
+ "rows": [
+  {
+   "y_top": 88,
+   "y_bottom": 1136
+  }
+ ],
+ "books": [
+  {
+   "idx": 0,
+   "polygon": [
+    [
+     61.7,
+     421.8
+    ],
+    [
+     90.0,
+     421.3
+    ],
+    [
+     89.9,
+     1180.0
+    ],
+    [
+     62.1,
+     1180.9
+    ]
+   ],
+   "bbox": [
+    61.7,
+    421.3,
+    90.0,
+    1180.9
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-quo-vadis",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Quo vadis",
+   "author_text": "Henryk Sienkiewicz",
+   "legibility": "low_contrast",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Bold.ttf",
+   "tilt_deg": 0.99,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 1,
+   "polygon": [
+    [
+     67.0,
+     329.5
+    ],
+    [
+     104.1,
+     328.1
+    ],
+    [
+     126.2,
+     1177.9
+    ],
+    [
+     89.9,
+     1179.9
+    ]
+   ],
+   "bbox": [
+    67.0,
+    328.1,
+    126.2,
+    1179.9
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-bila-nemoc",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Bílá nemoc",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Regular.ttf",
+   "tilt_deg": -0.43,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 2,
+   "polygon": [
+    [
+     107.3,
+     284.5
+    ],
+    [
+     149.8,
+     283.0
+    ],
+    [
+     170.0,
+     1175.9
+    ],
+    [
+     128.4,
+     1178.0
+    ]
+   ],
+   "bbox": [
+    107.3,
+    283.0,
+    170.0,
+    1178.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-krakatit",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Krakatit",
+   "author_text": "Karel Čapek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSans-Bold.ttf",
+   "tilt_deg": -0.3,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 3,
+   "polygon": [
+    [
+     174.3,
+     443.3
+    ],
+    [
+     204.6,
+     442.7
+    ],
+    [
+     203.1,
+     1174.6
+    ],
+    [
+     173.2,
+     1175.6
+    ]
+   ],
+   "bbox": [
+    173.2,
+    442.7,
+    204.6,
+    1175.6
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-postriziny",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Postřižiny",
+   "author_text": "Bohumil Hrabal",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "InterDisplay-ExtraBold.otf",
+   "tilt_deg": 0.95,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 4,
+   "polygon": [
+    [
+     204.8,
+     451.4
+    ],
+    [
+     231.9,
+     450.8
+    ],
+    [
+     231.8,
+     1173.2
+    ],
+    [
+     205.2,
+     1174.1
+    ]
+   ],
+   "bbox": [
+    204.8,
+    450.8,
+    231.9,
+    1174.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-zert",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Žert",
+   "author_text": "Milan Kundera",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSans-Bold.ttf",
+   "tilt_deg": 0.82,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 5,
+   "polygon": [
+    [
+     208.8,
+     207.3
+    ],
+    [
+     250.1,
+     205.8
+    ],
+    [
+     272.2,
+     1171.0
+    ],
+    [
+     231.8,
+     1173.2
+    ]
+   ],
+   "bbox": [
+    208.8,
+    205.8,
+    272.2,
+    1173.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-krysar",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Krysař",
+   "author_text": "Viktor Dyk",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSans-Regular.ttf",
+   "tilt_deg": -0.44,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 6,
+   "polygon": [
+    [
+     270.1,
+     525.6
+    ],
+    [
+     301.3,
+     524.7
+    ],
+    [
+     304.1,
+     1169.8
+    ],
+    [
+     273.3,
+     1171.0
+    ]
+   ],
+   "bbox": [
+    270.1,
+    524.7,
+    304.1,
+    1171.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-petrolejove-lampy",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Petrolejové lampy",
+   "author_text": "Jaroslav Havlíček",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": 0.5,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 7,
+   "polygon": [
+    [
+     311.0,
+     1132.3
+    ],
+    [
+     997.3,
+     1100.3
+    ],
+    [
+     997.2,
+     1136.9
+    ],
+    [
+     311.5,
+     1169.3
+    ]
+   ],
+   "bbox": [
+    311.0,
+    1100.3,
+    997.3,
+    1169.3
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "en-moby-dick",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Moby-Dick",
+   "author_text": "Herman Melville",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerif.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 8,
+   "polygon": [
+    [
+     320.2,
+     1106.5
+    ],
+    [
+     988.0,
+     1075.7
+    ],
+    [
+     987.9,
+     1100.8
+    ],
+    [
+     320.5,
+     1131.8
+    ]
+   ],
+   "bbox": [
+    320.2,
+    1075.7,
+    988.0,
+    1131.8
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "en-thinking-fast",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Thinking, Fast and Slow",
+   "author_text": "Daniel Kahneman",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "InterDisplay-ExtraBold.otf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 9,
+   "polygon": [
+    [
+     307.2,
+     1085.6
+    ],
+    [
+     999.4,
+     1054.0
+    ],
+    [
+     999.4,
+     1075.2
+    ],
+    [
+     307.4,
+     1107.1
+    ]
+   ],
+   "bbox": [
+    307.2,
+    1054.0,
+    999.4,
+    1107.1
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "cz-bajecna-leta",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Báječná léta pod psa",
+   "author_text": "Michal Viewegh",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "FreeSerifBold.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 10,
+   "polygon": [
+    [
+     331.1,
+     1050.3
+    ],
+    [
+     976.7,
+     1021.2
+    ],
+    [
+     976.7,
+     1055.0
+    ],
+    [
+     331.6,
+     1084.5
+    ]
+   ],
+   "bbox": [
+    331.1,
+    1021.2,
+    976.7,
+    1084.5
+   ],
+   "orientation": "horizontal",
+   "text_direction": "ltr",
+   "row": 0,
+   "book_id": "cz-bajecna-leta",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Báječná léta pod psa",
+   "author_text": "Michal Viewegh",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": 0.0,
+   "duplicate_of_previous": true
+  },
+  {
+   "idx": 11,
+   "polygon": [
+    [
+     998.3,
+     387.6
+    ],
+    [
+     1051.9,
+     385.1
+    ],
+    [
+     1061.1,
+     1133.5
+    ],
+    [
+     1008.5,
+     1136.7
+    ]
+   ],
+   "bbox": [
+    998.3,
+    385.1,
+    1061.1,
+    1136.7
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": -0.87,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 12,
+   "polygon": [
+    [
+     1069.9,
+     382.8
+    ],
+    [
+     1090.9,
+     382.2
+    ],
+    [
+     1082.8,
+     1132.9
+    ],
+    [
+     1062.2,
+     1133.7
+    ]
+   ],
+   "bbox": [
+    1062.2,
+    382.2,
+    1090.9,
+    1133.7
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "off-rok-dabla",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Rok ďábla",
+   "author_text": "Michal Viewegh",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSerif-Bold.ttf",
+   "tilt_deg": 0.34,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 13,
+   "polygon": [
+    [
+     1082.5,
+     346.7
+    ],
+    [
+     1103.4,
+     345.9
+    ],
+    [
+     1103.4,
+     1131.8
+    ],
+    [
+     1082.8,
+     1132.9
+    ]
+   ],
+   "bbox": [
+    1082.5,
+    345.9,
+    1103.4,
+    1132.9
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-kmotr",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Kmotr",
+   "author_text": "Mario Puzo",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": -0.26,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 14,
+   "polygon": [
+    [
+     1095.0,
+     361.6
+    ],
+    [
+     1153.6,
+     358.9
+    ],
+    [
+     1160.9,
+     1128.7
+    ],
+    [
+     1103.4,
+     1132.2
+    ]
+   ],
+   "bbox": [
+    1095.0,
+    358.9,
+    1160.9,
+    1132.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "en-unbearable",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Unbearable Lightness of Being",
+   "author_text": "Milan Kundera",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "DejaVuSerif-Bold.ttf",
+   "tilt_deg": -0.84,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 15,
+   "polygon": [
+    [
+     1171.3,
+     409.2
+    ],
+    [
+     1206.7,
+     408.1
+    ],
+    [
+     1198.9,
+     1127.4
+    ],
+    [
+     1164.0,
+     1128.9
+    ]
+   ],
+   "bbox": [
+    1164.0,
+    408.1,
+    1206.7,
+    1128.9
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-na-vetrne-hurce",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Na Větrné hůrce",
+   "author_text": "Emily Brontëová",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "DejaVuSans.ttf",
+   "tilt_deg": 0.2,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 16,
+   "polygon": [
+    [
+     1194.6,
+     342.3
+    ],
+    [
+     1219.7,
+     341.2
+    ],
+    [
+     1224.5,
+     1126.0
+    ],
+    [
+     1199.9,
+     1127.4
+    ]
+   ],
+   "bbox": [
+    1194.6,
+    341.2,
+    1224.5,
+    1127.4
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": -0.74,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 17,
+   "polygon": [
+    [
+     1233.1,
+     304.1
+    ],
+    [
+     1289.4,
+     302.3
+    ],
+    [
+     1282.8,
+     1123.3
+    ],
+    [
+     1227.5,
+     1126.0
+    ]
+   ],
+   "bbox": [
+    1227.5,
+    302.3,
+    1289.4,
+    1126.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-broucci",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Broučci",
+   "author_text": "Jan Karafiát",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSans-Bold.ttf",
+   "tilt_deg": -0.05,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 18,
+   "polygon": [
+    [
+     1314.6,
+     270.3
+    ],
+    [
+     1347.9,
+     268.6
+    ],
+    [
+     1356.2,
+     1119.6
+    ],
+    [
+     1323.6,
+     1121.7
+    ]
+   ],
+   "bbox": [
+    1314.6,
+    268.6,
+    1356.2,
+    1121.7
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-quo-vadis",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Quo vadis",
+   "author_text": "Henryk Sienkiewicz",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": -1.11,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 19,
+   "polygon": [
+    [
+     1386.4,
+     218.9
+    ],
+    [
+     1405.1,
+     218.7
+    ],
+    [
+     1377.6,
+     1119.0
+    ],
+    [
+     1359.3,
+     1119.6
+    ]
+   ],
+   "bbox": [
+    1359.3,
+    218.7,
+    1405.1,
+    1119.6
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 1.04,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 20,
+   "polygon": [
+    [
+     1377.1,
+     346.5
+    ],
+    [
+     1421.6,
+     344.4
+    ],
+    [
+     1424.4,
+     1116.4
+    ],
+    [
+     1380.7,
+     1119.0
+    ]
+   ],
+   "bbox": [
+    1377.1,
+    344.4,
+    1424.4,
+    1119.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-maj",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Máj",
+   "author_text": "Karel Hynek Mácha",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSans-Bold.ttf",
+   "tilt_deg": -0.86,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 21,
+   "polygon": [
+    [
+     1452.0,
+     160.1
+    ],
+    [
+     1504.9,
+     159.2
+    ],
+    [
+     1478.2,
+     1114.5
+    ],
+    [
+     1426.4,
+     1116.2
+    ]
+   ],
+   "bbox": [
+    1426.4,
+    159.2,
+    1504.9,
+    1116.2
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-wuthering",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Wuthering Heights",
+   "author_text": "Emily Brontë",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "two_line",
+   "font": "DejaVuSerif-Bold.ttf",
+   "tilt_deg": 0.77,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 22,
+   "polygon": [
+    [
+     1508.0,
+     281.3
+    ],
+    [
+     1560.5,
+     280.7
+    ],
+    [
+     1530.8,
+     1112.1
+    ],
+    [
+     1479.2,
+     1113.6
+    ]
+   ],
+   "bbox": [
+    1479.2,
+    280.7,
+    1560.5,
+    1113.6
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "off-rok-dabla",
+   "in_catalog": false,
+   "has_title": true,
+   "title_text": "Rok ďábla",
+   "author_text": "Michal Viewegh",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "two_line",
+   "font": "FreeSerif.ttf",
+   "tilt_deg": 1.13,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 23,
+   "polygon": [
+    [
+     1541.8,
+     493.0
+    ],
+    [
+     1578.7,
+     491.7
+    ],
+    [
+     1569.3,
+     1109.8
+    ],
+    [
+     1532.9,
+     1111.5
+    ]
+   ],
+   "bbox": [
+    1532.9,
+    491.7,
+    1578.7,
+    1111.5
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": -0.02,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 24,
+   "polygon": [
+    [
+     1593.9,
+     446.0
+    ],
+    [
+     1624.6,
+     445.5
+    ],
+    [
+     1599.6,
+     1108.7
+    ],
+    [
+     1569.3,
+     1109.5
+    ]
+   ],
+   "bbox": [
+    1569.3,
+    445.5,
+    1624.6,
+    1109.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "en-lord-of-the-flies",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Lord of the Flies",
+   "author_text": "William Golding",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSerif-Regular.ttf",
+   "tilt_deg": 1.16,
+   "duplicate_of_previous": false
+  }
+ ],
+ "generator": "research/datagen/synth.py",
+ "jpeg_quality": 82
+}

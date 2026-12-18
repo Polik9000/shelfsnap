@@ -1,0 +1,1251 @@
+{
+ "image": "synth_test_028.jpg",
+ "width": 1600,
+ "height": 1200,
+ "seed": 2028,
+ "split": "test",
+ "conditions": [
+  "perspective"
+ ],
+ "n_rows": 1,
+ "rows": [
+  {
+   "y_top": 36,
+   "y_bottom": 1136
+  }
+ ],
+ "books": [
+  {
+   "idx": 0,
+   "polygon": [
+    [
+     44.3,
+     179.7
+    ],
+    [
+     71.5,
+     178.5
+    ],
+    [
+     43.2,
+     1132.9
+    ],
+    [
+     16.5,
+     1132.4
+    ]
+   ],
+   "bbox": [
+    16.5,
+    178.5,
+    71.5,
+    1132.9
+   ],
+   "orientation": "vertical",
+   "text_direction": null,
+   "row": 0,
+   "book_id": null,
+   "in_catalog": false,
+   "has_title": false,
+   "title_text": null,
+   "author_text": null,
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "blank",
+   "font": null,
+   "tilt_deg": 0.18,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 1,
+   "polygon": [
+    [
+     66.9,
+     322.8
+    ],
+    [
+     137.4,
+     320.2
+    ],
+    [
+     113.5,
+     1133.9
+    ],
+    [
+     44.1,
+     1132.8
+    ]
+   ],
+   "bbox": [
+    44.1,
+    320.2,
+    137.4,
+    1133.9
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-saturnin-se-vraci",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Saturnin se vrací",
+   "author_text": "Miroslav Macek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "two_line",
+   "font": "Caladea-Bold.ttf",
+   "tilt_deg": 0.09,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 2,
+   "polygon": [
+    [
+     151.0,
+     351.7
+    ],
+    [
+     225.1,
+     350.3
+    ],
+    [
+     189.1,
+     1135.5
+    ],
+    [
+     116.3,
+     1133.2
+    ]
+   ],
+   "bbox": [
+    116.3,
+    350.3,
+    225.1,
+    1135.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-duna",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Duna",
+   "author_text": "Frank Herbert",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-Black.otf",
+   "tilt_deg": 0.97,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 3,
+   "polygon": [
+    [
+     215.0,
+     342.0
+    ],
+    [
+     258.1,
+     340.4
+    ],
+    [
+     234.3,
+     1135.5
+    ],
+    [
+     191.9,
+     1134.9
+    ]
+   ],
+   "bbox": [
+    191.9,
+    340.4,
+    258.1,
+    1135.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-the-road",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Road",
+   "author_text": "Cormac McCarthy",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Caladea-Bold.ttf",
+   "tilt_deg": -0.02,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 4,
+   "polygon": [
+    [
+     258.6,
+     300.5
+    ],
+    [
+     318.4,
+     298.1
+    ],
+    [
+     293.0,
+     1136.3
+    ],
+    [
+     234.3,
+     1135.5
+    ]
+   ],
+   "bbox": [
+    234.3,
+    298.1,
+    318.4,
+    1136.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-tajemstvi-velkeho-vonta",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Tajemství Velkého Vonta",
+   "author_text": "Jaroslav Foglar",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.001,
+   "layout": "inline",
+   "font": "Inter-Black.otf",
+   "tilt_deg": -0.06,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 5,
+   "polygon": [
+    [
+     318.5,
+     427.8
+    ],
+    [
+     400.0,
+     425.7
+    ],
+    [
+     373.3,
+     1137.7
+    ],
+    [
+     293.0,
+     1136.2
+    ]
+   ],
+   "bbox": [
+    293.0,
+    425.7,
+    400.0,
+    1137.7
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-kmotr",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Kmotr",
+   "author_text": "Mario Puzo",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.441,
+   "layout": "segments",
+   "font": "Inter-Light.otf",
+   "tilt_deg": 0.27,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 6,
+   "polygon": [
+    [
+     399.2,
+     90.1
+    ],
+    [
+     433.6,
+     87.9
+    ],
+    [
+     408.9,
+     1137.8
+    ],
+    [
+     375.2,
+     1137.7
+    ]
+   ],
+   "bbox": [
+    375.2,
+    87.9,
+    433.6,
+    1137.8
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-gatsby",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Great Gatsby",
+   "author_text": "F. Scott Fitzgerald",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSans-Regular.ttf",
+   "tilt_deg": -0.58,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 7,
+   "polygon": [
+    [
+     432.8,
+     175.7
+    ],
+    [
+     484.1,
+     172.7
+    ],
+    [
+     461.2,
+     1138.4
+    ],
+    [
+     410.8,
+     1138.3
+    ]
+   ],
+   "bbox": [
+    410.8,
+    172.7,
+    484.1,
+    1138.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-robinson",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Robinson Crusoe",
+   "author_text": "Daniel Defoe",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": -0.62,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 8,
+   "polygon": [
+    [
+     507.1,
+     152.3
+    ],
+    [
+     559.9,
+     150.3
+    ],
+    [
+     515.8,
+     1139.7
+    ],
+    [
+     464.1,
+     1138.5
+    ]
+   ],
+   "bbox": [
+    464.1,
+    150.3,
+    559.9,
+    1139.7
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "en-brief-history",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "A Brief History of Time",
+   "author_text": "Stephen Hawking",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerif.ttf",
+   "tilt_deg": 0.52,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 9,
+   "polygon": [
+    [
+     552.4,
+     327.3
+    ],
+    [
+     606.3,
+     325.8
+    ],
+    [
+     569.8,
+     1140.5
+    ],
+    [
+     516.8,
+     1139.3
+    ]
+   ],
+   "bbox": [
+    516.8,
+    325.8,
+    606.3,
+    1140.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-ferda-mravenec",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Ferda Mravenec",
+   "author_text": "Ondřej Sekora",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "DejaVuSerif-Bold.ttf",
+   "tilt_deg": 0.48,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 10,
+   "polygon": [
+    [
+     588.6,
+     134.9
+    ],
+    [
+     634.9,
+     131.7
+    ],
+    [
+     616.2,
+     1140.5
+    ],
+    [
+     570.8,
+     1140.7
+    ]
+   ],
+   "bbox": [
+    570.8,
+    131.7,
+    634.9,
+    1140.7
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-hp4",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Harry Potter a Ohnivý pohár",
+   "author_text": "J. K. Rowlingová",
+   "legibility": "low_contrast",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-SemiBold.otf",
+   "tilt_deg": -1.08,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 11,
+   "polygon": [
+    [
+     654.0,
+     492.5
+    ],
+    [
+     709.5,
+     491.9
+    ],
+    [
+     673.8,
+     1142.1
+    ],
+    [
+     619.2,
+     1140.5
+    ]
+   ],
+   "bbox": [
+    619.2,
+    491.9,
+    709.5,
+    1142.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-saturnin-se-vraci",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Saturnin se vrací",
+   "author_text": "Miroslav Macek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "LiberationSans-Regular.ttf",
+   "tilt_deg": 0.93,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 12,
+   "polygon": [
+    [
+     698.8,
+     292.6
+    ],
+    [
+     735.4,
+     290.8
+    ],
+    [
+     712.9,
+     1142.0
+    ],
+    [
+     676.9,
+     1142.0
+    ]
+   ],
+   "bbox": [
+    676.9,
+    290.8,
+    735.4,
+    1142.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-hp3",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Harry Potter a vězeň z Azkabanu",
+   "author_text": "J. K. Rowlingová",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "DejaVuSans.ttf",
+   "tilt_deg": -0.72,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 13,
+   "polygon": [
+    [
+     735.3,
+     169.8
+    ],
+    [
+     769.1,
+     167.7
+    ],
+    [
+     746.0,
+     1142.5
+    ],
+    [
+     712.9,
+     1142.5
+    ]
+   ],
+   "bbox": [
+    712.9,
+    167.7,
+    769.1,
+    1142.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-robinson",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Robinson Crusoe",
+   "author_text": "Daniel Defoe",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-Light.otf",
+   "tilt_deg": -0.92,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 14,
+   "polygon": [
+    [
+     775.5,
+     124.3
+    ],
+    [
+     797.1,
+     122.9
+    ],
+    [
+     769.2,
+     1142.9
+    ],
+    [
+     748.0,
+     1142.9
+    ]
+   ],
+   "bbox": [
+    748.0,
+    122.9,
+    797.1,
+    1142.9
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-maj",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Máj",
+   "author_text": "Karel Hynek Mácha",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "InterDisplay-ExtraBold.otf",
+   "tilt_deg": -0.73,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 15,
+   "polygon": [
+    [
+     803.2,
+     410.7
+    ],
+    [
+     881.5,
+     408.7
+    ],
+    [
+     846.3,
+     1144.4
+    ],
+    [
+     769.2,
+     1142.8
+    ]
+   ],
+   "bbox": [
+    769.2,
+    408.7,
+    881.5,
+    1144.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-brave-new-world",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Brave New World",
+   "author_text": "Aldous Huxley",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerifBold.ttf",
+   "tilt_deg": 0.35,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 16,
+   "polygon": [
+    [
+     891.4,
+     280.4
+    ],
+    [
+     963.4,
+     278.3
+    ],
+    [
+     918.0,
+     1145.5
+    ],
+    [
+     847.4,
+     1143.8
+    ]
+   ],
+   "bbox": [
+    847.4,
+    278.3,
+    963.4,
+    1145.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-kmotr",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Kmotr",
+   "author_text": "Mario Puzo",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "DejaVuSans.ttf",
+   "tilt_deg": 0.53,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 17,
+   "polygon": [
+    [
+     940.4,
+     362.3
+    ],
+    [
+     971.8,
+     360.8
+    ],
+    [
+     950.0,
+     1145.4
+    ],
+    [
+     919.0,
+     1145.4
+    ]
+   ],
+   "bbox": [
+    919.0,
+    360.8,
+    971.8,
+    1145.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-vrazda-v-orient",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Vražda v Orient expresu",
+   "author_text": "Agatha Christie",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "DejaVuSans.ttf",
+   "tilt_deg": -0.88,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 18,
+   "polygon": [
+    [
+     1013.9,
+     96.4
+    ],
+    [
+     1052.0,
+     95.0
+    ],
+    [
+     990.3,
+     1146.4
+    ],
+    [
+     953.1,
+     1145.4
+    ]
+   ],
+   "bbox": [
+    953.1,
+    95.0,
+    1052.0,
+    1146.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-saturnin",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Saturnin",
+   "author_text": "Zdeněk Jirotka",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Inter-Black.otf",
+   "tilt_deg": 0.8,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 19,
+   "polygon": [
+    [
+     1008.1,
+     371.9
+    ],
+    [
+     1062.0,
+     369.0
+    ],
+    [
+     1043.4,
+     1146.4
+    ],
+    [
+     990.3,
+     1146.7
+    ]
+   ],
+   "bbox": [
+    990.3,
+    369.0,
+    1062.0,
+    1146.7
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-1q84",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "1Q84",
+   "author_text": "Haruki Murakami",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "DejaVuSerif.ttf",
+   "tilt_deg": -1.19,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 20,
+   "polygon": [
+    [
+     1080.3,
+     108.6
+    ],
+    [
+     1168.3,
+     103.3
+    ],
+    [
+     1131.6,
+     1147.7
+    ],
+    [
+     1045.5,
+     1147.4
+    ]
+   ],
+   "bbox": [
+    1045.5,
+    103.3,
+    1168.3,
+    1147.7
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-pan-prstenu-1",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Pán prstenů: Společenstvo Prstenu",
+   "author_text": "J. R. R. Tolkien",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.242,
+   "layout": "two_line",
+   "font": "Caladea-Bold.ttf",
+   "tilt_deg": -0.66,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 21,
+   "polygon": [
+    [
+     1169.4,
+     186.5
+    ],
+    [
+     1208.3,
+     184.5
+    ],
+    [
+     1171.8,
+     1148.5
+    ],
+    [
+     1133.7,
+     1148.4
+    ]
+   ],
+   "bbox": [
+    1133.7,
+    184.5,
+    1208.3,
+    1148.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-good-soldier-svejk",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Good Soldier Švejk",
+   "author_text": "Jaroslav Hašek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": -0.55,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 22,
+   "polygon": [
+    [
+     1223.2,
+     371.3
+    ],
+    [
+     1249.1,
+     370.8
+    ],
+    [
+     1200.5,
+     1149.3
+    ],
+    [
+     1175.0,
+     1148.6
+    ]
+   ],
+   "bbox": [
+    1175.0,
+    370.8,
+    1249.1,
+    1149.3
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-good-soldier-svejk",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Good Soldier Švejk",
+   "author_text": "Jaroslav Hašek",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.7,
+   "layout": "segments",
+   "font": "FreeSansBold.ttf",
+   "tilt_deg": 0.78,
+   "duplicate_of_previous": true
+  },
+  {
+   "idx": 23,
+   "polygon": [
+    [
+     1275.2,
+     429.9
+    ],
+    [
+     1304.6,
+     429.1
+    ],
+    [
+     1266.7,
+     1150.1
+    ],
+    [
+     1237.8,
+     1149.6
+    ]
+   ],
+   "bbox": [
+    1237.8,
+    429.1,
+    1304.6,
+    1150.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-robinson",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Robinson Crusoe",
+   "author_text": "Daniel Defoe",
+   "legibility": "low_contrast",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Caladea-Regular.ttf",
+   "tilt_deg": 0.16,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 24,
+   "polygon": [
+    [
+     1307.5,
+     413.1
+    ],
+    [
+     1338.1,
+     412.2
+    ],
+    [
+     1300.1,
+     1150.5
+    ],
+    [
+     1270.0,
+     1150.1
+    ]
+   ],
+   "bbox": [
+    1270.0,
+    412.2,
+    1338.1,
+    1150.5
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "tr-stoparuv-pruvodce",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Stopařův průvodce po Galaxii",
+   "author_text": "Douglas Adams",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "segments",
+   "font": "Inter-Black.otf",
+   "tilt_deg": 0.07,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 25,
+   "polygon": [
+    [
+     1334.5,
+     218.9
+    ],
+    [
+     1364.2,
+     217.2
+    ],
+    [
+     1332.5,
+     1150.7
+    ],
+    [
+     1303.3,
+     1150.8
+    ]
+   ],
+   "bbox": [
+    1303.3,
+    217.2,
+    1364.2,
+    1150.8
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "en-the-road",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "The Road",
+   "author_text": "Cormac McCarthy",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSans-Regular.ttf",
+   "tilt_deg": -0.92,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 26,
+   "polygon": [
+    [
+     1366.5,
+     204.9
+    ],
+    [
+     1424.0,
+     201.6
+    ],
+    [
+     1390.0,
+     1151.4
+    ],
+    [
+     1333.5,
+     1151.4
+    ]
+   ],
+   "bbox": [
+    1333.5,
+    201.6,
+    1424.0,
+    1151.4
+   ],
+   "orientation": "vertical",
+   "text_direction": "btt",
+   "row": 0,
+   "book_id": "cz-smrt-krasnych-srncu",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Smrt krásných srnců",
+   "author_text": "Ota Pavel",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "two_line",
+   "font": "Caladea-Bold.ttf",
+   "tilt_deg": -0.87,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 27,
+   "polygon": [
+    [
+     1466.3,
+     123.3
+    ],
+    [
+     1521.1,
+     121.7
+    ],
+    [
+     1445.7,
+     1153.1
+    ],
+    [
+     1392.2,
+     1151.3
+    ]
+   ],
+   "bbox": [
+    1392.2,
+    121.7,
+    1521.1,
+    1153.1
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "tr-mor",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Mor",
+   "author_text": "Albert Camus",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "FreeSerifBold.ttf",
+   "tilt_deg": 1.1,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 28,
+   "polygon": [
+    [
+     1496.3,
+     337.6
+    ],
+    [
+     1520.9,
+     336.9
+    ],
+    [
+     1472.0,
+     1153.0
+    ],
+    [
+     1447.9,
+     1152.5
+    ]
+   ],
+   "bbox": [
+    1447.9,
+    336.9,
+    1520.9,
+    1153.0
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "cz-hosi-od-bobri-reky",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Hoši od Bobří řeky",
+   "author_text": "Jaroslav Foglar",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "Carlito-Bold.ttf",
+   "tilt_deg": 0.35,
+   "duplicate_of_previous": false
+  },
+  {
+   "idx": 29,
+   "polygon": [
+    [
+     1534.3,
+     59.6
+    ],
+    [
+     1578.3,
+     57.4
+    ],
+    [
+     1518.4,
+     1153.6
+    ],
+    [
+     1475.3,
+     1153.0
+    ]
+   ],
+   "bbox": [
+    1475.3,
+    57.4,
+    1578.3,
+    1153.6
+   ],
+   "orientation": "vertical",
+   "text_direction": "ttb",
+   "row": 0,
+   "book_id": "en-dune",
+   "in_catalog": true,
+   "has_title": true,
+   "title_text": "Dune",
+   "author_text": "Frank Herbert",
+   "legibility": "ok",
+   "occluded_text_fraction": 0.0,
+   "layout": "inline",
+   "font": "LiberationSerif-Bold.ttf",
+   "tilt_deg": 0.03,
+   "duplicate_of_previous": false
+  }
+ ],
+ "generator": "research/datagen/synth.py",
+ "jpeg_quality": 76
+}
