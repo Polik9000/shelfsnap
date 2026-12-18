@@ -4,13 +4,15 @@ import { addCopy, copiesOfBook, deleteBook, deleteCopy, getBook, getPhoto, listL
 import { getDB } from '../../db/db';
 import { loadSettings } from '../../services/settings';
 import { Cover, Empty, Modal, Section, authorsText } from '../components/common';
-import { PhotoOverlay } from '../components/PhotoOverlay';
+import { PhotoOverlay, ZoomedOverlay } from '../components/PhotoOverlay';
 import { go, invalidate, toast, useData } from '../hooks';
 import { BookForm } from './BookPicker';
 import { PricesPanel } from './Prices';
 
+const SOURCE_NAMES: Record<string, string> = { local: 'můj katalog', manual: 'ručně zadáno', googlebooks: 'Google Books', openlibrary: 'Open Library', ctuapp: 'databáze ČtuApp' };
+
 function CopyLocation({ copy, shelves, libs }: { copy: Copy; shelves: Shelf[]; libs: Map<string, string> }) {
-  const { data } = useData(async () => {
+  const { data } = useData(async (): Promise<{ photo: Photo; det?: Detection } | null> => {
     if (!copy.photoId || copy.movedFromShelfId) return null;
     const photo = await getPhoto(copy.photoId);
     const det = copy.detectionId ? await (await getDB()).get('detections', copy.detectionId) : undefined;
@@ -27,13 +29,15 @@ function CopyLocation({ copy, shelves, libs }: { copy: Copy; shelves: Shelf[]; l
         {copy.position !== undefined && !copy.movedFromShelfId && <span class="muted">, {copy.position + 1}. zleva</span>}
         {copy.movedFromShelfId && <span class="badge">přesunuto {copy.movedAt ? new Date(copy.movedAt).toLocaleDateString('cs-CZ') : ''}</span>}
       </div>
-      {data && (data as { photo: Photo; det?: Detection }).photo && (
-        <PhotoOverlay
-          blob={(data as { photo: Photo }).photo.blob}
-          width={(data as { photo: Photo }).photo.width}
-          height={(data as { photo: Photo }).photo.height}
-          shapes={(data as { det?: Detection }).det ? [{ id: 'h', polygon: (data as { det: Detection }).det.polygon, tone: 'highlight' }] : []}
-        />
+      {data?.photo && (
+        <>
+          {data.det && <ZoomedOverlay blob={data.photo.blob} width={data.photo.width} height={data.photo.height} polygon={data.det.polygon} />}
+          <details>
+            <summary>Celá fotka police</summary>
+            <PhotoOverlay blob={data.photo.blob} width={data.photo.width} height={data.photo.height}
+              shapes={data.det ? [{ id: 'h', polygon: data.det.polygon, tone: 'highlight' }] : []} />
+          </details>
+        </>
       )}
       {copy.note && <p class="muted">Poznámka: {copy.note}</p>}
       <div class="row-actions">
@@ -101,7 +105,7 @@ export function BookDetailScreen({ id }: { id: string }) {
             {b.language && <><dt>Jazyk</dt><dd>{b.language}</dd></>}
             {b.pages && <><dt>Stran</dt><dd>{b.pages}</dd></>}
             <dt>Zdroj údajů</dt>
-            <dd>{b.sourceUrl ? <a href={b.sourceUrl} target="_blank" rel="noopener noreferrer">{b.source}</a> : b.source}</dd>
+            <dd>{b.sourceUrl ? <a href={b.sourceUrl} target="_blank" rel="noopener noreferrer">{SOURCE_NAMES[b.source] ?? b.source}</a> : SOURCE_NAMES[b.source] ?? b.source}</dd>
           </dl>
         </div>
         {b.description && <p class="desc">{b.description.length > 600 ? b.description.slice(0, 600) + '…' : b.description}</p>}

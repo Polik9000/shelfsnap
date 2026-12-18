@@ -156,7 +156,9 @@ export async function acceptDetection(detId: string, cand: CandidateRef): Promis
     };
   }
   await db.put('copies', copy);
-  await db.put('detections', { ...det, status: 'accepted', copyId: copy.id });
+  // the chosen book becomes the first candidate so the review list shows what was accepted
+  const others = det.candidates.filter((c) => !(c.title === cand.title && c.source === cand.source && c.sourceId === cand.sourceId));
+  await db.put('detections', { ...det, status: 'accepted', copyId: copy.id, candidates: [{ ...cand, bookId: book.id }, ...others].slice(0, 6) });
   return copy;
 }
 

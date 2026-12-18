@@ -46,6 +46,8 @@ describe('catalogue', () => {
     expect(await copiesOfBook(c1.bookId)).toHaveLength(2);
     const dets = await listDetections(photo.id);
     expect(dets.filter((d) => d.status === 'accepted')).toHaveLength(2);
+    // the accepted book is shown first in the review list
+    expect(dets.find((d) => d.id === 'd1')!.candidates[0]).toMatchObject({ title: 'Babička', bookId: c1.bookId });
   });
 
   it('merges by title+author when no ISBN is known (manual entry of an existing book)', async () => {

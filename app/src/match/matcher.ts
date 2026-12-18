@@ -212,7 +212,21 @@ export function scoreRecord(
     prec = precisionOf(toks, ref);
     score *= 0.75 + 0.25 * prec;
   }
+  // A title that is just a person's name (biographies, collected works) is matched
+  // perfectly whenever only the author's name was read: weak evidence.
+  const titleSet = new Set(tw.map(([t]) => t).filter((t) => !STOPWORDS.has(t)));
+  if (titleSet.size >= 2 && looksLikeName(titleSet, authors)) score *= 0.7;
   return { score, title_cov: tcov, author_cov: acov, precision: prec };
+}
+
+function looksLikeName(titleSet: Set<string>, authors: string[]): boolean {
+  for (const a of authors) {
+    const at = new Set(tokenize(a));
+    const titleInAuthor = [...titleSet].every((t) => at.has(t));
+    const authorInTitle = at.size >= 2 && [...at].every((t) => titleSet.has(t));
+    if (titleInAuthor || authorInTitle) return true;
+  }
+  return false;
 }
 
 const round4 = (x: number) => Math.round(x * 10000) / 10000;
@@ -253,16 +267,28 @@ export function match<R extends MatchableRecord>(ocrText: string, records: R[], 
   };
 }
 
-/** Build a compact query for online catalogues from noisy OCR text. */
+/**
+ * Build a compact query for online catalogues from noisy OCR text. Words keep
+ * their diacritics (Open Library does not fold accents); noise, publisher names
+ * and stop words are dropped.
+ */
 export function queryFromOcr(ocrText: string, maxTokens = 6): string {
-  const toks = tokenize(ocrText).filter((t) => t.length >= 3 && !PUBLISHER_TOKENS.has(t) && !STOPWORDS.has(t));
   const seen = new Set<string>();
   const out: string[] = [];
-  for (const t of toks) {
-    if (seen.has(t)) continue;
-    seen.add(t);
-    out.push(t);
+  for (const w of (ocrText ?? '').toLowerCase().split(/[^\p{L}\p{N}_]+/u)) {
+    const n = normalize(w).replace(/ /g, '');
+    if (n.length < 3 || PUBLISHER_TOKENS.has(n) || STOPWORDS.has(n) || seen.has(n) || !/^[a-z0-9]+$/.test(n)) continue;
+    seen.add(n);
+    out.push(w);
     if (out.length >= maxTokens) break;
   }
   return out.join(' ');
+}
+
+/** Second, looser query when the first one found nothing: the longest words only. */
+export function fallbackQuery(query: string, keep = 3): string {
+  const words = query.split(' ').filter(Boolean);
+  if (words.length <= 2) return '';
+  const longest = new Set(words.slice().sort((a, b) => b.length - a.length).slice(0, keep));
+  return words.filter((w) => longest.has(w)).join(' ');
 }

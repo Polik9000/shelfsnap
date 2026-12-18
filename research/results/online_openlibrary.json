@@ -1,0 +1,510 @@
+{
+ "summary": {
+  "source": "openlibrary",
+  "requests_sent": 49,
+  "cache_hits": 36,
+  "n": 60,
+  "t0.5": {
+   "accepted": 25,
+   "correct": 19,
+   "wrong": 6
+  },
+  "t0.75": {
+   "accepted": 20,
+   "correct": 17,
+   "wrong": 3
+  },
+  "synthetic-in-catalog": {
+   "n": 40,
+   "correct_at_0_75": 13,
+   "wrong_at_0_75": 2
+  },
+  "synthetic-off-catalog": {
+   "n": 20,
+   "correct_at_0_75": 4,
+   "wrong_at_0_75": 1
+  }
+ },
+ "results": [
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "oliver twist",
+   "gt": "Oliver Twist / Charles Dickens",
+   "best": "Oliver Twist / ['Charles Dickens']",
+   "conf": 0.44,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "norské dřevo haruki murarami",
+   "gt": "Norské dřevo / Haruki Murakami",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "haruki murakami kafka pobřeží",
+   "gt": "Kafka na pobřeží / Haruki Murakami",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "rozmarné léto vladislavvancura",
+   "gt": "Rozmarné léto / Vladislav Vančura",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "haruki murakam",
+   "gt": "Kafka na pobřeží / Haruki Murakami",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "dislav vandura rozmarné léto",
+   "gt": "Rozmarné léto / Vladislav Vančura",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "lolita viadimie nabokaw",
+   "gt": "Lolita / Vladimir Nabokov",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "trial franzkafka",
+   "gt": "The Trial / Franz Kafka",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "emma jane austen",
+   "gt": "Emma / Jane Austen",
+   "best": "Emma / ['Jane Austen']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "kafka pobrezi",
+   "gt": "Kafka na pobřeží / Haruki Murakami",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "lolita",
+   "gt": "Lolita / Vladimir Nabokov",
+   "best": "Lolita / ['Vladimir Nabokov']",
+   "conf": 0.8,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "franz kafka trial findon",
+   "gt": "The Trial / Franz Kafka",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "vladimir nabokov olita",
+   "gt": "Lolita / Vladimir Nabokov",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "rozmarné léto viadislav vandura",
+   "gt": "Rozmarné léto / Vladislav Vančura",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "michal viewegh rok ábla",
+   "gt": "Rok ďábla / Michal Viewegh",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "vladimir nabokov lolita",
+   "gt": "Lolita / Vladimir Nabokov",
+   "best": "Lolita / ['Vladimir Nabokov']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "oliver twist charles dickens",
+   "gt": "Oliver Twist / Charles Dickens",
+   "best": "Oliver Twist / ['Charles Dickens']",
+   "conf": 0.85,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "franz kafka trial",
+   "gt": "The Trial / Franz Kafka",
+   "best": "The Trial / ['Franz Kafka']",
+   "conf": 0.675,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "michal viewegh rok ábla",
+   "gt": "Rok ďábla / Michal Viewegh",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "johann wolfgang goethe",
+   "gt": "Faust / Johann Wolfgang von Goethe",
+   "best": "Johann Wolfgang Goethe / ['Kurt Rothmann']",
+   "conf": 0.753,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "karel čapek povídky jedné kapsy",
+   "gt": "Povídky z jedné kapsy / Karel Čapek",
+   "best": "Povídky z jedne kapsy / ['Karel Čapek']",
+   "conf": 0.9848,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "mice men john steinbeck",
+   "gt": "Of Mice and Men / John Steinbeck",
+   "best": "Of Mice and Men / ['John Steinbeck']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "frank herbert mesiáš duny",
+   "gt": "Mesiáš Duny / Frank Herbert",
+   "best": "Mesias de Dune / ['Frank Herbert']",
+   "conf": 0.8285,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "salinger kdo chytáv žitè",
+   "gt": "Kdo chytá v žitě / J. D. Salinger",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "farma zvírat george orwell",
+   "gt": "Farma zvířat / George Orwell",
+   "best": "Farma zvířat / ['George Orwell']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "pan prbte",
+   "gt": "Pán prstenů: Dvě věže / J. R. R. Tolkien",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "franz kafka prozess",
+   "gt": "Der Prozess / Franz Kafka",
+   "best": "Der Proceß / ['Franz Kafka']",
+   "conf": 0.8362,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "milan kundera nesnesitelná lehkost byti",
+   "gt": "Nesnesitelná lehkost bytí / Milan Kundera",
+   "best": "Nesnesitelná lehkost bytí / ['Milan Kundera']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "pavet jar jsem potikal hiyey kmotr",
+   "gt": "Jak jsem potkal ryby / Ota Pavel",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "emily brontê wuthering heights",
+   "gt": "Wuthering Heights / Emily Brontë",
+   "best": "Wuthering Heights / ['Emily Brontë']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "michal mewragh vychova dívek čechách",
+   "gt": "Výchova dívek v Čechách / Michal Viewegh",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "hobit cesta tam zase zpátky tolkien",
+   "gt": "Hobit aneb Cesta tam a zase zpátky / J. R. R. Tolkien",
+   "best": "The Hobbit / ['J.R.R. Tolkien']",
+   "conf": 0.6401,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "audience václav havel",
+   "gt": "Audience / Václav Havel",
+   "best": "Audience / ['Václav Havel']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "emily bronteova vétrné hürce",
+   "gt": "Na Větrné hůrce / Emily Brontëová",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "cesta tam zase zpátky",
+   "gt": "Hobit aneb Cesta tam a zase zpátky / J. R. R. Tolkien",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "audie",
+   "gt": "Audience / Václav Havel",
+   "best": "Audi, filia / ['Saint John of Avila']",
+   "conf": 0.243,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "chealotte bsonteora jana eyrová",
+   "gt": "Jana Eyrová / Charlotte Brontëová",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "alois jirásek psohlavci",
+   "gt": "Psohlavci / Alois Jirásek",
+   "best": "Psohlavci / ['Alois Jirásek']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "válka mloky karel čapek",
+   "gt": "Válka s mloky / Karel Čapek",
+   "best": "Válka s mloky / ['Karel Čapek']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "ech mer západnífront klid",
+   "gt": "Na západní frontě klid / Erich Maria Remarque",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "smrt krásných srncü ota pavel",
+   "gt": "Smrt krásných srnců / Ota Pavel",
+   "best": "Smrt krasnych srncu / ['Ota Pavel']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "sifra misti",
+   "gt": "Šifra mistra Leonarda / Dan Brown",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "rowlingona harry potter kámen mudrcú",
+   "gt": "Harry Potter a Kámen mudrců / J. K. Rowlingová",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "dune frank herbert",
+   "gt": "Dune / Frank Herbert",
+   "best": "Dune / ['Frank Herbert']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "farma zviřat george orwell",
+   "gt": "Farma zvířat / George Orwell",
+   "best": "Farma zvířat / ['George Orwell']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "neuromancer william gib",
+   "gt": "Neuromancer / William Gibson",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "daniel defoe robinson crusoe",
+   "gt": "Robinson Crusoe / Daniel Defoe",
+   "best": "Robinson Crusoe / ['Daniel Defoe']",
+   "conf": 0.55,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "zločin trest",
+   "gt": "Zločin a trest / Fjodor Michajlovič Dostojevskij",
+   "best": "Zločin a trest / ['Фёдор Михайлович Достоевский']",
+   "conf": 0.44,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "jan werich",
+   "gt": "Fimfárum / Jan Werich",
+   "best": "Jan Werich / []",
+   "conf": 0.7,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "ode juolon huek",
+   "gt": "Osudy dobrého vojáka Švejka za světové války / Jaroslav Hašek",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "vorleser",
+   "gt": "Der Vorleser / Bernhard Schlink",
+   "best": "Der Vorleser / []",
+   "conf": 0.7,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "rowlingová harry potte",
+   "gt": "Harry Potter a Ohnivý pohár / J. K. Rowlingová",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "thinklng fast slow danel kahneman",
+   "gt": "Thinking, Fast and Slow / Daniel Kahneman",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "mesiáš duny frank herbert",
+   "gt": "Mesiáš Duny / Frank Herbert",
+   "best": "Mesias de Dune / ['Frank Herbert']",
+   "conf": 0.8285,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "bie rako samaty",
+   "gt": "Sto roků samoty / Gabriel García Márquez",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "karel jaromír erben kytice",
+   "gt": "Kytice / Karel Jaromír Erben",
+   "best": "Kytice / ['Karel Jaromír Erben']",
+   "conf": 1.0,
+   "correct_any_conf": true
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "karel jaromír erben",
+   "gt": "Kytice / Karel Jaromír Erben",
+   "best": "Karel Jaromír Erben / ['Antonín Grund']",
+   "conf": 0.44,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "větrné hurce",
+   "gt": "Na Větrné hůrce / Emily Brontëová",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "frank herbert mesiál duny",
+   "gt": "Mesiáš Duny / Frank Herbert",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "pan prstenó navrat krale tolkien",
+   "gt": "Pán prstenů: Návrat krále / J. R. R. Tolkien",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false
+  }
+ ]
+}

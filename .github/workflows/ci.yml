@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  app:
+    name: App – typecheck, unit tests, build, browser E2E
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - name: Install Playwright + Chromium (test-only, not an app dependency)
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: End-to-end user flow (offline, no external requests)
+        run: node e2e/run-e2e.mjs
+      - name: In-browser OCR smoke benchmark (3 test images)
+        run: node e2e/bench-browser.mjs --split test --limit 3
+
+  research:
+    name: Research code – unit tests and TS/Python matcher parity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy opencv-python-headless pillow onnxruntime rapidfuzz pytest
+      - run: python -m pytest -q research/tests
+      - name: Matcher fixture is up to date (Python reference == committed fixture)
+        run: |
+          python research/bench/make_matcher_fixture.py
+          git diff --exit-code app/tests/fixtures/matcher_cases.json

@@ -1,0 +1,54 @@
+# Manually started check of online identification through Google Books.
+#
+# Cost / quota safety:
+#  * runs ONLY when started by hand (workflow_dispatch), never on push or schedule
+#  * at most 100 requests per run (hard cap in the script, input is clamped)
+#  * one run at a time (concurrency), results cached between steps
+#  * the project quota is 1000 requests/day; the Books API has no paid tier –
+#    when the quota is exhausted Google answers HTTP 429, nothing is billed
+#  * the key comes from the repository secret GOOGLE_BOOKS_API and is never printed
+name: Google Books check (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_requests:
+        description: 'Maximum Google Books requests for this run (1–100)'
+        required: true
+        default: '60'
+      samples:
+        description: 'Number of spines to look up'
+        required: true
+        default: '60'
+
+concurrency:
+  group: google-books-check
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy opencv-python-headless pillow rapidfuzz
+      - name: Run check (hard cap 100 requests)
+        env:
+          GOOGLE_BOOKS_API: ${{ secrets.GOOGLE_BOOKS_API }}
+          MAX_REQ: ${{ github.event.inputs.max_requests }}
+          SAMPLES: ${{ github.event.inputs.samples }}
+        run: |
+          case "$MAX_REQ" in ''|*[!0-9]*) MAX_REQ=60;; esac
+          case "$SAMPLES" in ''|*[!0-9]*) SAMPLES=60;; esac
+          [ "$MAX_REQ" -gt 100 ] && MAX_REQ=100
+          python research/bench/online_check.py --source googlebooks --max-requests "$MAX_REQ" --samples "$SAMPLES"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: online-googlebooks
+          path: research/results/online_googlebooks.json

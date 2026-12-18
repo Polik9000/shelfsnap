@@ -1,7 +1,7 @@
 import type { Book, CandidateRef, Detection } from '../db/types';
 import { uid } from '../db/db';
 import { getPhoto, listBooks, listDetections, saveDetections, updateDetection, updatePhoto } from '../db/repo';
-import { match, queryFromOcr, type MatchResult } from '../match/matcher';
+import { fallbackQuery, match, queryFromOcr, type MatchResult } from '../match/matcher';
 import { minAreaRect, rectPoints, type Pt } from '../pipeline/geometry';
 import { orderTL } from '../pipeline/segment';
 import type { PipelineResult, SpineResult } from '../pipeline/pipeline';
@@ -208,11 +208,15 @@ export async function lookupOnline(
     for (const src of sources) {
       if (disabled.has(src.id)) continue;
       try {
-        const found = await src.search(q, { signal: opts.signal });
+        let found = await src.search(q, { signal: opts.signal });
+        const fq = fallbackQuery(q);
+        if (!found.length && fq) found = await src.search(fq, { signal: opts.signal }); // at most one extra request
         const recs = found.map((c, i) => ({ ...c, id: `${c.source}:${c.sourceId ?? i}` }));
         const m = match(d.ocrText, recs);
-        if (m.candidates.length && m.confidence > best.conf) {
-          best = { conf: m.confidence, cands: m.candidates.map((c) => ({ ...(c.record as CandidateRef), score: c.score })) };
+        // an online record without author cannot be confirmed from the title alone
+        const conf = m.candidates[0] && !m.candidates[0].record.authors?.length ? Math.min(m.confidence, 0.7) : m.confidence;
+        if (m.candidates.length && conf > best.conf) {
+          best = { conf, cands: m.candidates.map((c) => ({ ...(c.record as CandidateRef), score: c.score })) };
         }
         if (best.conf >= AUTO_ACCEPT) break;
       } catch (e) {

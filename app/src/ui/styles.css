@@ -158,3 +158,5 @@ legend { font-weight: 600; padding: 0 0.3rem; }
 .toasts { position: fixed; bottom: 80px; left: 50%; transform: translateX(-50%); display: grid; gap: 0.4rem; z-index: 30; width: min(560px, 92vw); }
 .toast { background: var(--ink); color: var(--bg); padding: 0.7rem 0.9rem; border-radius: 12px; box-shadow: var(--shadow); font-size: 0.9rem; }
 .toast.error { background: var(--low); color: #fff; }
+.zoomed { position: relative; width: 100%; overflow: hidden; border-radius: 10px; background: #000; }
+details > summary { cursor: pointer; color: var(--brand-2); margin: 0.3rem 0; }

@@ -111,10 +111,12 @@ try {
   await page.getByRole('link', { name: /Hledat/ }).click();
   await page.getByLabel('Hledat').fill(query);
   await page.locator('.book-list li').filter({ hasText: firstAccepted }).first().click();
+  await page.getByText(/Umístění \(/).waitFor();
+  const before = await page.locator('.copy').count(); // the same book can stand on the photo several times
   await page.getByRole('button', { name: '+ Další exemplář' }).click();
   await page.locator('.modal .pick-list button', { hasText: 'Ložnice' }).click();
-  await page.getByText(/Umístění \(2 exempláře\)/).waitFor();
-  await page.locator('.copy').nth(1).getByRole('button', { name: 'Přesunout' }).click();
+  await page.waitForFunction((n) => document.querySelectorAll('.copy').length === n + 1, before);
+  await page.locator('.copy', { hasText: 'Ložnice' }).getByRole('button', { name: 'Přesunout' }).click();
   await page.locator('.modal .pick-list button', { hasText: 'Knihovna vlevo' }).click();
   await page.getByText(/Přesunuto na/).waitFor();
 
@@ -126,7 +128,7 @@ try {
   assert.ok(csv.split('\n').length > nHigh, 'CSV has a row per copy');
   const [jsonDl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Export JSON' }).click()]);
   const exported = JSON.parse(readFileSync(await jsonDl.path(), 'utf8'));
-  assert.ok(exported.copies.length >= nHigh + 2);
+  assert.ok(exported.copies.length >= nHigh + 2, 'JSON export contains all copies');
   const [bkDl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Záloha s fotkami' }).click()]);
   const bk = JSON.parse(readFileSync(await bkDl.path(), 'utf8'));
   assert.equal(bk.stores.photos.length, 1);

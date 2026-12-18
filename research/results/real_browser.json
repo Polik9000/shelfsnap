@@ -1,0 +1,326 @@
+{
+ "total": {
+  "titles": 50,
+  "read": 21,
+  "identified": 17,
+  "unverified": 0
+ },
+ "images": [
+  {
+   "image": "images/catch22.jpg",
+   "spines": 1,
+   "books": [
+    {
+     "title": "Catch-22",
+     "copies": 1,
+     "read": 1,
+     "identified": 0
+    }
+   ],
+   "unverified": [],
+   "seconds": 1.82
+  },
+  {
+   "image": "images/parl.jpg",
+   "spines": 53,
+   "books": [
+    {
+     "title": "Stenog. zprávy sněmu král. českého",
+     "copies": 1,
+     "read": 1,
+     "identified": 1
+    },
+    {
+     "title": "Beilagen Haus der Abgeordneten",
+     "copies": 5,
+     "read": 3,
+     "identified": 5
+    },
+    {
+     "title": "Beilagen Haus der Abgeordneten",
+     "copies": 3,
+     "read": 0,
+     "identified": 2
+    }
+   ],
+   "unverified": [],
+   "seconds": 12.26
+  },
+  {
+   "image": "images/libros.jpg",
+   "spines": 14,
+   "books": [
+    {
+     "title": "Guía Viajera 2010",
+     "copies": 1,
+     "read": 1,
+     "identified": 1
+    },
+    {
+     "title": "Shōninki",
+     "copies": 1,
+     "read": 1,
+     "identified": 1
+    },
+    {
+     "title": "Obras selectas",
+     "copies": 1,
+     "read": 1,
+     "identified": 0
+    },
+    {
+     "title": "Obras selectas",
+     "copies": 1,
+     "read": 1,
+     "identified": 0
+    },
+    {
+     "title": "La segunda guerra mundial",
+     "copies": 2,
+     "read": 0,
+     "identified": 0
+    }
+   ],
+   "unverified": [],
+   "seconds": 2.93
+  },
+  {
+   "image": "images/heaps.jpg",
+   "spines": 6,
+   "books": [
+    {
+     "title": "Il cacciatore del buio",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "Il legato romano",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "La chimica della morte",
+     "copies": 1,
+     "read": 1,
+     "identified": 1
+    },
+    {
+     "title": "Lettera d'amore a una ragazza di una volta",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "Il potere",
+     "copies": 1,
+     "read": 1,
+     "identified": 1
+    },
+    {
+     "title": "Il fiume nero dell'anima",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    }
+   ],
+   "unverified": [],
+   "seconds": 2.96
+  },
+  {
+   "image": "images/chamblin.jpg",
+   "spines": 5,
+   "books": [
+    {
+     "title": "A Force Upon the Plain",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "The Knights Templar",
+     "copies": 1,
+     "read": 1,
+     "identified": 0
+    },
+    {
+     "title": "Genesis of the Grail Kings",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "A Good Enough Parent",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "Girl in the Mirror",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "Feed Your Kids Well",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "Divorce Poison",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "The Good Son",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "The Family Track",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "The Growing Years",
+     "copies": 1,
+     "read": 1,
+     "identified": 0
+    }
+   ],
+   "unverified": [],
+   "seconds": 2.25
+  },
+  {
+   "image": "images/nowicki.jpg",
+   "spines": 23,
+   "books": [
+    {
+     "title": "Poezja polska",
+     "copies": 1,
+     "read": 1,
+     "identified": 1
+    },
+    {
+     "title": "Portugalia",
+     "copies": 1,
+     "read": 1,
+     "identified": 1
+    },
+    {
+     "title": "Ukraina",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "Korea",
+     "copies": 1,
+     "read": 1,
+     "identified": 0
+    },
+    {
+     "title": "Hiszpania",
+     "copies": 1,
+     "read": 1,
+     "identified": 1
+    },
+    {
+     "title": "Czechy",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "Bruno",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "Die Fragmente der Vorsokratiker",
+     "copies": 2,
+     "read": 0,
+     "identified": 0
+    }
+   ],
+   "unverified": [],
+   "seconds": 5.52
+  },
+  {
+   "image": "images/disorganised.jpg",
+   "spines": 4,
+   "books": [
+    {
+     "title": "Guide to Getting It On",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "Vegetarian",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "World Vegetarian",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "Film Theory",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    },
+    {
+     "title": "Dangerous Drawings",
+     "copies": 1,
+     "read": 0,
+     "identified": 0
+    }
+   ],
+   "unverified": [],
+   "seconds": 1.48
+  },
+  {
+   "image": "images/pila.jpg",
+   "spines": 14,
+   "books": [
+    {
+     "title": "Guía Visual de Buenos Aires",
+     "copies": 1,
+     "read": 1,
+     "identified": 1
+    },
+    {
+     "title": "Guía Visual de Mar del Plata",
+     "copies": 1,
+     "read": 1,
+     "identified": 0
+    },
+    {
+     "title": "Guía Visual de Córdoba",
+     "copies": 1,
+     "read": 1,
+     "identified": 0
+    },
+    {
+     "title": "Federico B. Kirbus",
+     "copies": 1,
+     "read": 1,
+     "identified": 1
+    }
+   ],
+   "unverified": [],
+   "seconds": 4.01
+  }
+ ]
+}

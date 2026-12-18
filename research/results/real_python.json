@@ -18,7 +18,7 @@
     }
    ],
    "unverified": [],
-   "seconds": 0.58
+   "seconds": 0.65
   },
   {
    "image": "images/parl.jpg",
@@ -44,7 +44,7 @@
     }
    ],
    "unverified": [],
-   "seconds": 3.5
+   "seconds": 3.64
   },
   {
    "image": "images/libros.jpg",
@@ -82,7 +82,7 @@
     }
    ],
    "unverified": [],
-   "seconds": 0.67
+   "seconds": 0.68
   },
   {
    "image": "images/heaps.jpg",
@@ -126,7 +126,7 @@
     }
    ],
    "unverified": [],
-   "seconds": 0.64
+   "seconds": 0.67
   },
   {
    "image": "images/chamblin.jpg",
@@ -194,7 +194,7 @@
     }
    ],
    "unverified": [],
-   "seconds": 0.44
+   "seconds": 0.47
   },
   {
    "image": "images/nowicki.jpg",
@@ -250,7 +250,7 @@
     }
    ],
    "unverified": [],
-   "seconds": 1.11
+   "seconds": 1.14
   },
   {
    "image": "images/disorganised.jpg",
@@ -288,7 +288,7 @@
     }
    ],
    "unverified": [],
-   "seconds": 0.2
+   "seconds": 0.22
   },
   {
    "image": "images/pila.jpg",
@@ -320,7 +320,7 @@
     }
    ],
    "unverified": [],
-   "seconds": 0.86
+   "seconds": 1.01
   }
  ]
 }

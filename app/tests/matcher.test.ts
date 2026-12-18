@@ -21,7 +21,7 @@ describe('normalisation', () => {
     expect(similarity('', '')).toBe(1);
   });
   it('builds a compact online query without publisher noise', () => {
-    expect(queryFromOcr('Babička Božena Němcová Argo')).toBe('babicka bozena nemcova');
+    expect(queryFromOcr('Babička Božena Němcová Argo')).toBe('babička božena němcová');
   });
 });
 

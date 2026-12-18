@@ -176,7 +176,21 @@ def score_record(ocr_text: str, title: str, authors: list[str], cands: list[str]
         ref = [t for t, _ in tw] + [t for a in (authors or []) for t in tokenize(a)]
         prec = precision(ocr_tokens, ref)
         score *= 0.75 + 0.25 * prec
+    # A title that is just a person's name (biographies, collected works) is matched
+    # perfectly whenever only the author's name was read: weak evidence.
+    title_set = {t for t, _ in tw if t not in STOPWORDS}
+    if len(title_set) >= 2 and looks_like_name(title_set, authors):
+        score *= 0.7
     return dict(score=score, title_cov=tcov, author_cov=acov, precision=prec)
+
+
+def looks_like_name(title_set: set, authors: list[str]) -> bool:
+    """True when the title consists of the author's name (or the other way round)."""
+    for a in authors or []:
+        at = set(tokenize(a))
+        if title_set <= at or (len(at) >= 2 and at <= title_set):
+            return True
+    return False
 
 
 def match(ocr_text: str, records: list[dict], top_k: int = 5) -> dict:
@@ -206,3 +220,29 @@ def match(ocr_text: str, records: list[dict], top_k: int = 5) -> dict:
         candidates=[dict(record=r, score=round(sc, 4), **{k: round(v, 4) for k, v in d.items() if k != "score"})
                     for sc, r, d in scored[:top_k]],
         confidence=round(confidence, 4), margin=round(margin, 4))
+
+
+def query_from_ocr(ocr_text: str, max_tokens: int = 6) -> str:
+    """Compact query for online catalogues (same as queryFromOcr in the app).
+
+    Words keep their diacritics (Open Library does not fold accents); noise,
+    publisher names and stop words are dropped."""
+    out, seen = [], set()
+    for w in re.split(r"[^\w]+", (ocr_text or "").lower()):
+        n = normalize(w).replace(" ", "")
+        if len(n) < 3 or n in PUBLISHER_TOKENS or n in STOPWORDS or n in seen or not n.isalnum():
+            continue
+        seen.add(n)
+        out.append(w)
+        if len(out) >= max_tokens:
+            break
+    return " ".join(out)
+
+
+def fallback_query(query: str, keep: int = 3) -> str:
+    """Second, looser query when the first one found nothing: the longest words only."""
+    words = query.split()
+    if len(words) <= 2:
+        return ""
+    longest = sorted(words, key=len, reverse=True)[:keep]
+    return " ".join(w for w in words if w in longest)

@@ -108,13 +108,13 @@ describe('online lookup order and request economy', () => {
     const photo = await addPhoto(sh.id, new Blob([new Uint8Array(4)]), 10, 10);
     const det = (id: string, text: string): Detection => ({ id, photoId: photo.id, polygon: [[0, 0], [1, 0], [1, 1], [0, 1]], orientation: 'vertical', row: 0, position: 0, ocrText: text, ocrConf: 0.9, candidates: [], confidence: 0, status: 'pending' });
     await saveDetections(photo.id, [det('a', 'Hordubal Karel Čapek'), det('b', 'Xy'), det('c', 'Rozmarné léto Vančura')]);
-    const ctu = fakeSource('ctuapp', { 'hordubal karel capek': [cand('Hordubal', ['Karel Čapek'], 'ctuapp')] });
-    const gb = fakeSource('googlebooks', { 'rozmarne leto vancura': [cand('Rozmarné léto', ['Vladislav Vančura'], 'googlebooks')] });
+    const ctu = fakeSource('ctuapp', { 'hordubal karel čapek': [cand('Hordubal', ['Karel Čapek'], 'ctuapp')] });
+    const gb = fakeSource('googlebooks', { 'rozmarné léto vančura': [cand('Rozmarné léto', ['Vladislav Vančura'], 'googlebooks')] });
     const ol = fakeSource('openlibrary', {});
     const rep = await lookupOnline(photo.id, [ctu, gb, ol]);
     expect(rep.looked).toBe(2); // "Xy" is not worth a request
     expect(rep.improved).toBe(2);
-    expect(gb.calls).toEqual(['rozmarne leto vancura']); // Hordubal was resolved by ČtuApp already
+    expect(gb.calls).toEqual(['rozmarné léto vančura']); // Hordubal was resolved by ČtuApp already
     expect(ol.calls).toEqual([]);
     const dets = await listDetections(photo.id);
     expect(dets.find((d) => d.id === 'a')!.candidates[0].title).toBe('Hordubal');

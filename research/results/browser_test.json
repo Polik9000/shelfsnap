@@ -1,0 +1,213 @@
+{
+ "browser": {
+  "detection": {
+   "gt": 1707,
+   "pred": 1747,
+   "tp_iou": 1169,
+   "tp_center": 1377,
+   "recall_iou50": 0.6848271821909784,
+   "precision_iou50": 0.6691471093302804,
+   "recall_center": 0.8066783831282952,
+   "precision_center": 0.7882083571837436
+  },
+  "identification": {
+   "0.5": {
+    "correct": 1030,
+    "wrong": 4,
+    "unrecognized": 320,
+    "n": 1354,
+    "fp_offcat": 3,
+    "n_offcat": 353,
+    "spurious": 34,
+    "correct_rate": 0.7607090103397341,
+    "wrong_rate": 0.0029542097488921715,
+    "unrecognized_rate": 0.2363367799113737,
+    "offcatalog_false_rate": 0.0084985835694051
+   },
+   "0.65": {
+    "correct": 1008,
+    "wrong": 4,
+    "unrecognized": 342,
+    "n": 1354,
+    "fp_offcat": 1,
+    "n_offcat": 353,
+    "spurious": 32,
+    "correct_rate": 0.7444608567208272,
+    "wrong_rate": 0.0029542097488921715,
+    "unrecognized_rate": 0.25258493353028066,
+    "offcatalog_false_rate": 0.0028328611898017
+   },
+   "0.75": {
+    "correct": 954,
+    "wrong": 3,
+    "unrecognized": 397,
+    "n": 1354,
+    "fp_offcat": 1,
+    "n_offcat": 353,
+    "spurious": 27,
+    "correct_rate": 0.7045790251107829,
+    "wrong_rate": 0.0022156573116691287,
+    "unrecognized_rate": 0.29320531757754803,
+    "offcatalog_false_rate": 0.0028328611898017
+   },
+   "0.85": {
+    "correct": 755,
+    "wrong": 2,
+    "unrecognized": 597,
+    "n": 1354,
+    "fp_offcat": 0,
+    "n_offcat": 353,
+    "spurious": 7,
+    "correct_rate": 0.5576070901033974,
+    "wrong_rate": 0.0014771048744460858,
+    "unrecognized_rate": 0.44091580502215655,
+    "offcatalog_false_rate": 0.0
+   }
+  },
+  "by_condition_at_0_75": {
+   "layout:inline": {
+    "correct": 485,
+    "wrong": 0,
+    "unrecognized": 164,
+    "n": 649,
+    "correct_rate": 0.7473035439137135,
+    "wrong_rate": 0.0
+   },
+   "layout:segments": {
+    "correct": 425,
+    "wrong": 3,
+    "unrecognized": 200,
+    "n": 628,
+    "correct_rate": 0.6767515923566879,
+    "wrong_rate": 0.004777070063694267
+   },
+   "layout:stacked": {
+    "correct": 0,
+    "wrong": 0,
+    "unrecognized": 15,
+    "n": 15,
+    "correct_rate": 0.0,
+    "wrong_rate": 0.0
+   },
+   "layout:two_line": {
+    "correct": 44,
+    "wrong": 0,
+    "unrecognized": 18,
+    "n": 62,
+    "correct_rate": 0.7096774193548387,
+    "wrong_rate": 0.0
+   },
+   "legibility:low_contrast": {
+    "correct": 8,
+    "wrong": 1,
+    "unrecognized": 93,
+    "n": 102,
+    "correct_rate": 0.0784313725490196,
+    "wrong_rate": 0.00980392156862745
+   },
+   "legibility:ok": {
+    "correct": 900,
+    "wrong": 2,
+    "unrecognized": 215,
+    "n": 1117,
+    "correct_rate": 0.8057296329453895,
+    "wrong_rate": 0.0017905102954341987
+   },
+   "legibility:small": {
+    "correct": 46,
+    "wrong": 0,
+    "unrecognized": 89,
+    "n": 135,
+    "correct_rate": 0.34074074074074073,
+    "wrong_rate": 0.0
+   },
+   "occluded>30%": {
+    "correct": 0,
+    "wrong": 0,
+    "unrecognized": 55,
+    "n": 55,
+    "correct_rate": 0.0,
+    "wrong_rate": 0.0
+   },
+   "orientation:horizontal": {
+    "correct": 132,
+    "wrong": 0,
+    "unrecognized": 49,
+    "n": 181,
+    "correct_rate": 0.7292817679558011,
+    "wrong_rate": 0.0
+   },
+   "orientation:vertical": {
+    "correct": 822,
+    "wrong": 3,
+    "unrecognized": 348,
+    "n": 1173,
+    "correct_rate": 0.7007672634271099,
+    "wrong_rate": 0.0025575447570332483
+   },
+   "profile:blur": {
+    "correct": 93,
+    "wrong": 1,
+    "unrecognized": 124,
+    "n": 218,
+    "correct_rate": 0.42660550458715596,
+    "wrong_rate": 0.0045871559633027525
+   },
+   "profile:dim": {
+    "correct": 141,
+    "wrong": 0,
+    "unrecognized": 39,
+    "n": 180,
+    "correct_rate": 0.7833333333333333,
+    "wrong_rate": 0.0
+   },
+   "profile:glare_warm": {
+    "correct": 165,
+    "wrong": 0,
+    "unrecognized": 53,
+    "n": 218,
+    "correct_rate": 0.7568807339449541,
+    "wrong_rate": 0.0
+   },
+   "profile:good": {
+    "correct": 167,
+    "wrong": 1,
+    "unrecognized": 49,
+    "n": 217,
+    "correct_rate": 0.7695852534562212,
+    "wrong_rate": 0.004608294930875576
+   },
+   "profile:perspective": {
+    "correct": 214,
+    "wrong": 1,
+    "unrecognized": 62,
+    "n": 277,
+    "correct_rate": 0.7725631768953068,
+    "wrong_rate": 0.0036101083032490976
+   },
+   "profile:sidelight": {
+    "correct": 174,
+    "wrong": 0,
+    "unrecognized": 70,
+    "n": 244,
+    "correct_rate": 0.7131147540983607,
+    "wrong_rate": 0.0
+   }
+  },
+  "seg_time_ms": null
+ },
+ "browser_time_ms": {
+  "det": 1476.70555555554,
+  "rec": 7119.316666666664,
+  "seg": 419.6777777777752,
+  "total": 9016.166666666653,
+  "match": 191.38888888887595,
+  "p90_total": 11854.05000000028
+ },
+ "config": {
+  "split": "test",
+  "images": 36,
+  "books": 1707,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.88 Safari/537.36"
+ }
+}

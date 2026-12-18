@@ -60,7 +60,7 @@ describe('catalogue-driven merging of split spines', () => {
     // three horizontal lines stacked on one standing volume (normalised coords, 1000x1000 image)
     const line = (y: number, text: string): SpineResult => ({ polygon: rect(0.45, y, 0.55, y + 0.03), orientation: 'horizontal', text, ocrConf: 0.9, hasText: true, lines: [] });
     const other: SpineResult = { polygon: rect(0.8, 0.1, 0.83, 0.6), orientation: 'vertical', text: 'Something else entirely', ocrConf: 0.9, hasText: true, lines: [] };
-    const res = mergeByMatch([line(0.40, 'BEICAGEN'), line(0.44, 'Haus der'), line(0.48, 'Abgeordneten'), other], 1000, 1000, (t) => match(t, books as never));
+    const res = mergeByMatch([line(0.40, 'BEICAGEN'), line(0.44, 'Haus der'), line(0.48, 'Abgeordneten'), other], 1000, 1000, (t) => match(t, books as never) as never);
     expect(res.spines).toHaveLength(2);
     const merged = res.spines.find((s) => s.text.includes('Haus'))!;
     expect(merged.text).toBe('BEICAGEN Haus der Abgeordneten');
