@@ -2,6 +2,7 @@
 # Note: GitHub Pages for a *private* repository needs a paid GitHub plan; the
 # build in app/dist is a plain static site and can be hosted on any free static
 # hosting (Cloudflare Pages, Netlify, …) as well. No secrets are used or embedded.
+# Before the first run: Settings → Pages → Source: GitHub Actions.
 name: Deploy app to GitHub Pages (manual)
 
 on:

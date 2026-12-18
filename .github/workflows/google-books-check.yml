@@ -7,6 +7,9 @@
 #  * the project quota is 1000 requests/day; the Books API has no paid tier –
 #    when the quota is exhausted Google answers HTTP 429, nothing is billed
 #  * the key comes from the repository secret GOOGLE_BOOKS_API and is never printed
+#
+# Start: Actions → "Google Books check (manual)" → Run workflow (or the REST API
+# workflow_dispatch endpoint). Results: job summary + artifact online-googlebooks.
 name: Google Books check (manual)
 
 on:
