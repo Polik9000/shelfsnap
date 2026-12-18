@@ -98,6 +98,7 @@ Reference = ručně přepsané čitelné tituly (přepis provedl AI asistent, za
 
 | zdroj | dotazů odesláno | z mezipaměti | vzorek hřbetů | přijato (≥ 0,75) | z toho správně | z toho chybně |
 |---|---|---|---|---|---|---|
-| openlibrary | 49 | 36 | 60 | 20 | 17 | 3 |
+| openlibrary | 0 | 85 | 60 | 19 | 17 | 2 |
+| googlebooks | 60 | 2 | 58 | 26 | 26 | 0 |
 
 Vzorek: náhodné hřbety z testovací sady (2/3 knihy z katalogu, 1/3 mimo katalog) – měří, zda online zdroj dokáže knihu najít i bez místního katalogu.

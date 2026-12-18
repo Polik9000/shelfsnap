@@ -1,0 +1,3935 @@
+{
+ "summary": {
+  "source": "googlebooks",
+  "requests_sent": 60,
+  "cache_hits": 2,
+  "n": 58,
+  "t0.5": {
+   "accepted": 41,
+   "correct": 33,
+   "wrong": 8
+  },
+  "t0.75": {
+   "accepted": 26,
+   "correct": 26,
+   "wrong": 0
+  },
+  "synthetic-in-catalog": {
+   "n": 38,
+   "correct_at_0_75": 15,
+   "wrong_at_0_75": 0
+  },
+  "synthetic-off-catalog": {
+   "n": 20,
+   "correct_at_0_75": 11,
+   "wrong_at_0_75": 0
+  }
+ },
+ "results": [
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "oliver twist",
+   "gt": "Oliver Twist / Charles Dickens",
+   "best": "Oliver Twist / []",
+   "conf": 0.7,
+   "correct_any_conf": false,
+   "ocr": "Oliver Twist Plus",
+   "gt_title": "Oliver Twist",
+   "gt_author": "Charles Dickens",
+   "candidates": [
+    {
+     "title": "Oliver Twist (Illustrated)",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist (Illustrated Edition)",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist",
+     "authors": [
+      "Charles Dickens",
+      "Editora Mundial"
+     ]
+    },
+    {
+     "title": "Oliver Twist (Annotated)",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Mudfog and Other Sketches",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist Illustrated",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist Illustrated",
+     "authors": [
+      "Dickens Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "norské dřevo haruki murarami",
+   "gt": "Norské dřevo / Haruki Murakami",
+   "best": "Norské dřevo / ['Haruki Murakami']",
+   "conf": 0.9704,
+   "correct_any_conf": true,
+   "ocr": "Norské dřevo HARUKI MURARAMI",
+   "gt_title": "Norské dřevo",
+   "gt_author": "Haruki Murakami",
+   "candidates": [
+    {
+     "title": "Norské dřevo",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Norwegian Wood",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Norwegian Wood",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Norwegian Wood",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Underground",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "She and Her Cat",
+     "authors": [
+      "Makoto Shinkai"
+     ]
+    },
+    {
+     "title": "世界文学としての村上春樹",
+     "authors": [
+      "柴田勝二",
+      "加藤雄二"
+     ]
+    },
+    {
+     "title": "Samurai",
+     "authors": [
+      "Mitsuo Kure"
+     ]
+    },
+    {
+     "title": "Labyrint",
+     "authors": []
+    },
+    {
+     "title": "世界は村上春樹をどう読むか",
+     "authors": [
+      "柴田元幸"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "haruki murakami kafka pobřeží",
+   "gt": "Kafka na pobřeží / Haruki Murakami",
+   "best": "Kafka na pobřeží / ['Haruki Murakami']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Haruki Murakami Kafka na pobřeží",
+   "gt_title": "Kafka na pobřeží",
+   "gt_author": "Haruki Murakami",
+   "candidates": [
+    {
+     "title": "Kafka on the Shore",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Norwegian Wood",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Izanagiovský motiv v románech Haruki Murakamiho",
+     "authors": [
+      "Tomáš Jurkovič"
+     ]
+    },
+    {
+     "title": "Kafka på stranden",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Kafka na pobřeží",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Kafka a la platja",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Než jsi mě našla",
+     "authors": [
+      "Michael Robotham"
+     ]
+    },
+    {
+     "title": "Dívka č. 37",
+     "authors": [
+      "Gálvez Christian"
+     ]
+    },
+    {
+     "title": "Saudade – Na kole a v kajaku kolem světa",
+     "authors": [
+      "Matěj Balga"
+     ]
+    },
+    {
+     "title": "Příchuť krve",
+     "authors": [
+      "Cate Contessa"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "rozmarné léto vladislavvancura",
+   "gt": "Rozmarné léto / Vladislav Vančura",
+   "best": "Rozmarné léto / ['Vladislav Vančura']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Rozmarné léto VLADISLAVVANCURA",
+   "gt_title": "Rozmarné léto",
+   "gt_author": "Vladislav Vančura",
+   "candidates": [
+    {
+     "title": "Rozmarné léto",
+     "authors": [
+      "Vladislav Vančura"
+     ]
+    },
+    {
+     "title": "Rozmarné léto",
+     "authors": [
+      "Vladislav Vančura"
+     ]
+    },
+    {
+     "title": "Rozmarné léto",
+     "authors": [
+      "Evžen Sokolovský"
+     ]
+    },
+    {
+     "title": "Rozmarné léto",
+     "authors": [
+      "Vladislav Vančura"
+     ]
+    },
+    {
+     "title": "Rozmarne Leto",
+     "authors": [
+      "Vladislav Vancura"
+     ]
+    },
+    {
+     "title": "Rozmarné léto",
+     "authors": []
+    },
+    {
+     "title": "Rozmarné léto",
+     "authors": [
+      "Vladislav Vančura"
+     ]
+    },
+    {
+     "title": "Transfigured Night",
+     "authors": [
+      "Libuše Moníková"
+     ]
+    },
+    {
+     "title": "Vladislav Vančura",
+     "authors": [
+      "Milan Blahynka"
+     ]
+    },
+    {
+     "title": "Rozmarné léto. sv. 9. Útěk do budīna. sv. 14. Tři řeky",
+     "authors": [
+      "Vladislav Vančura"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "haruki murakam",
+   "gt": "Kafka na pobřeží / Haruki Murakami",
+   "best": "Haruki Murakami Manga Stories 3 / ['Haruki Murakami']",
+   "conf": 0.3248,
+   "correct_any_conf": false,
+   "ocr": "HARUKI MURAKAM",
+   "gt_title": "Kafka na pobřeží",
+   "gt_author": "Haruki Murakami",
+   "candidates": [
+    {
+     "title": "Underground",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Abandoning a Cat",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "After Dark",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Norwegian Wood",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Wind/Pinball",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "South of the Border, West of the Sun",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Killing Commendatore",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Dance Dance Dance",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Haruki Murakami Manga Stories 3",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    },
+    {
+     "title": "Kafka on the Shore",
+     "authors": [
+      "Haruki Murakami"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "dislav vandura rozmarné léto",
+   "gt": "Rozmarné léto / Vladislav Vančura",
+   "best": "Rozmarné léto / ['Vladislav Vančura']",
+   "conf": 0.9516,
+   "correct_any_conf": true,
+   "ocr": "dislav Vandura Rozmarné léto Folio",
+   "gt_title": "Rozmarné léto",
+   "gt_author": "Vladislav Vančura",
+   "candidates": [
+    {
+     "title": "The National union catalog, 1968-1972",
+     "authors": []
+    },
+    {
+     "title": "Dictionary Catalog of the Slavonic Collection",
+     "authors": [
+      "New York Public Library. Slavonic Division",
+      "New York Public Library. Research Libraries"
+     ]
+    },
+    {
+     "title": "Dictionary Catalog of the Research Libraries of the New York Public Library, 1911-1971",
+     "authors": [
+      "New York Public Library. Research Libraries"
+     ]
+    },
+    {
+     "title": "Rozmarné léto",
+     "authors": [
+      "Vladislav Vančura"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "lolita viadimie nabokaw",
+   "gt": "Lolita / Vladimir Nabokov",
+   "best": "Lolita / ['Vladimir Nabokov']",
+   "conf": 0.8999,
+   "correct_any_conf": true,
+   "ocr": "LOLITA Viadimie Nabokaw",
+   "gt_title": "Lolita",
+   "gt_author": "Vladimir Nabokov",
+   "candidates": [
+    {
+     "title": "Lolita: Vladimir Nabokov's",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "The Annotated Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita: A Screenplay",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Vladimirovich Nabokov"
+     ]
+    },
+    {
+     "title": "Pnin",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Владимир Владимирович Набоков"
+     ]
+    },
+    {
+     "title": "Vladimir Nabokov's Lolita",
+     "authors": [
+      "Ellen Pifer"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "trial franzkafka",
+   "gt": "The Trial / Franz Kafka",
+   "best": "The Trial / ['Franz Kafka']",
+   "conf": 0.55,
+   "correct_any_conf": true,
+   "ocr": "The Trial FRANZKAFKA",
+   "gt_title": "The Trial",
+   "gt_author": "Franz Kafka",
+   "candidates": [
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "THE TRIAL",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial (Legend Classics)",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial (審判)",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Kafka Franz"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial by Franz Kafka",
+     "authors": [
+      "Franz Kafka"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "emma jane austen",
+   "gt": "Emma / Jane Austen",
+   "best": "Emma / ['Jane Austen']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Emma Jane Austen",
+   "gt_title": "Emma",
+   "gt_author": "Jane Austen",
+   "candidates": [
+    {
+     "title": "Emma",
+     "authors": [
+      "Jane Austen"
+     ]
+    },
+    {
+     "title": "Emma",
+     "authors": [
+      "Jane Austen"
+     ]
+    },
+    {
+     "title": "Jane Austen's Emma",
+     "authors": [
+      "Katy Birchall",
+      "Jane Austen"
+     ]
+    },
+    {
+     "title": "Jane Austen's Emma",
+     "authors": [
+      "J. F. Burrows"
+     ]
+    },
+    {
+     "title": "Emma",
+     "authors": [
+      "Jane Austen"
+     ]
+    },
+    {
+     "title": "Emma",
+     "authors": [
+      "Jane Jane Austen"
+     ]
+    },
+    {
+     "title": "Emma",
+     "authors": [
+      "Jane Austen"
+     ]
+    },
+    {
+     "title": "Emma - Jane Austen",
+     "authors": [
+      "Jane Austen"
+     ]
+    },
+    {
+     "title": "Emma by Jane Austen",
+     "authors": [
+      "Jane Austen"
+     ]
+    },
+    {
+     "title": "Emma (Annotated)",
+     "authors": [
+      "Jane Austen"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "kafka pobrezi",
+   "gt": "Kafka na pobřeží / Haruki Murakami",
+   "best": "The Stories of Kafka / ['Franz Kafka']",
+   "conf": 0.1916,
+   "correct_any_conf": false,
+   "ocr": "Kafka na pobrezi",
+   "gt_title": "Kafka na pobřeží",
+   "gt_author": "Haruki Murakami",
+   "candidates": [
+    {
+     "title": "Altísima pobreza",
+     "authors": [
+      "Giorgio Agamben"
+     ]
+    },
+    {
+     "title": "De la pobreza al florecimiento humano",
+     "authors": [
+      "Julio Boltvinik"
+     ]
+    },
+    {
+     "title": "Sátira, amor, pobreza e anatomia da alusão",
+     "authors": [
+      "Arturo Gouveia"
+     ]
+    },
+    {
+     "title": "Babel",
+     "authors": []
+    },
+    {
+     "title": "Amor, pobreza y guerra",
+     "authors": [
+      "Christopher Hitchens"
+     ]
+    },
+    {
+     "title": "The Stories of Kafka",
+     "authors": [
+      "Franz Kafka",
+      "Lotte Lenya"
+     ]
+    },
+    {
+     "title": "De la pobreza al florecimiento humano 2",
+     "authors": [
+      "Julio Boltvinik"
+     ]
+    },
+    {
+     "title": "The Trial (Legend Classics)",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "El tiempo, la dimensión olvidada en los estudios de pobreza.",
+     "authors": [
+      "Araceli Damián"
+     ]
+    },
+    {
+     "title": "De jardines ajenos",
+     "authors": [
+      "Adolfo Bioy Casares"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "lolita",
+   "gt": "Lolita / Vladimir Nabokov",
+   "best": "Lolita / ['Stephen Schiff']",
+   "conf": 0.44,
+   "correct_any_conf": false,
+   "ocr": "LOLITA",
+   "gt_title": "Lolita",
+   "gt_author": "Vladimir Nabokov",
+   "candidates": [
+    {
+     "title": "Lolita",
+     "authors": [
+      "Stephen Schiff"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita by Vladimir Nabokov (Book Analysis)",
+     "authors": [
+      "Bright Summaries"
+     ]
+    },
+    {
+     "title": "Lolita: A Screenplay",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "I Who Have Never Known Men",
+     "authors": [
+      "Jacqueline Harpman"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nobokov"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "franz kafka trial findon",
+   "gt": "The Trial / Franz Kafka",
+   "best": "The Trial / ['Franz Kafka']",
+   "conf": 0.9324,
+   "correct_any_conf": true,
+   "ocr": "Franz Kafka The Trial Findon:",
+   "gt_title": "The Trial",
+   "gt_author": "Franz Kafka",
+   "candidates": [
+    {
+     "title": "The Trial by Franz Kafka",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "Trial by Franz Kafka",
+     "authors": []
+    },
+    {
+     "title": "The Trial [Der Prozess] by Franz Kafka",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial (審判)",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial (Annotated)",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "vladimir nabokov olita",
+   "gt": "Lolita / Vladimir Nabokov",
+   "best": "Lolita / ['Vladimir Nabokov']",
+   "conf": 0.8247,
+   "correct_any_conf": true,
+   "ocr": "Vladimir Nabokov OLITA",
+   "gt_title": "Lolita",
+   "gt_author": "Vladimir Nabokov",
+   "candidates": [
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "The Annotated Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita: A Screenplay",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Vladimirovich Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Vladimirovich Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov",
+      "Josep Daurella"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "rozmarné léto viadislav vandura",
+   "gt": "Rozmarné léto / Vladislav Vančura",
+   "best": "Rozmarné léto / ['Vladislav Vančura']",
+   "conf": 0.956,
+   "correct_any_conf": true,
+   "ocr": "Rozmarné léto Viadislav Vandura",
+   "gt_title": "Rozmarné léto",
+   "gt_author": "Vladislav Vančura",
+   "candidates": [
+    {
+     "title": "Rozmarné léto",
+     "authors": [
+      "Vladislav Vančura"
+     ]
+    },
+    {
+     "title": "Rozmarné léto",
+     "authors": [
+      "Vladislav Vančura"
+     ]
+    },
+    {
+     "title": "Rozmarné léto",
+     "authors": [
+      "Evžen Sokolovský"
+     ]
+    },
+    {
+     "title": "Rozmarné léto",
+     "authors": [
+      "Vladislav Vančura"
+     ]
+    },
+    {
+     "title": "Rozmarne Leto",
+     "authors": [
+      "Vladislav Vancura"
+     ]
+    },
+    {
+     "title": "Rozmarné léto",
+     "authors": [
+      "Vladislav Vančura"
+     ]
+    },
+    {
+     "title": "Rozmarné léto",
+     "authors": []
+    },
+    {
+     "title": "Židovské varhany, Opožděné slasti",
+     "authors": [
+      "Ludwig Winder"
+     ]
+    },
+    {
+     "title": "Duchovní traktáty I / Duchovní traktáty II",
+     "authors": [
+      "Jan Amos Komenský "
+     ]
+    },
+    {
+     "title": "Dimitrij I. Tschižewskij und seine Hallesche Privatbibliothek",
+     "authors": [
+      "André Augustin"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "michal viewegh rok ábla",
+   "gt": "Rok ďábla / Michal Viewegh",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false,
+   "ocr": "Michal Viewegh Rok d'ábla",
+   "gt_title": "Rok ďábla",
+   "gt_author": "Michal Viewegh",
+   "candidates": [
+    {
+     "title": "Three Philosophical Poets",
+     "authors": [
+      "George Santayana"
+     ]
+    },
+    {
+     "title": "Der abenteuerliche Simplicissimus",
+     "authors": [
+      "Hans Jakob Christoph von Grimmelshausen"
+     ]
+    },
+    {
+     "title": "The Etruscan",
+     "authors": [
+      "Mika Waltari"
+     ]
+    },
+    {
+     "title": "The Return Journey",
+     "authors": [
+      "Maeve Binchy"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "vladimir nabokov lolita",
+   "gt": "Lolita / Vladimir Nabokov",
+   "best": "Lolita / ['Vladimir Nabokov']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "VLADIMIR NABOKOV Lolita",
+   "gt_title": "Lolita",
+   "gt_author": "Vladimir Nabokov",
+   "candidates": [
+    {
+     "title": "Lolita: Vladimir Nabokov's",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Vladimir Nabokov",
+     "authors": [
+      "John Lennard"
+     ]
+    },
+    {
+     "title": "The Annotated Lolita",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Go Ask Alice",
+     "authors": [
+      "Anonymous"
+     ]
+    },
+    {
+     "title": "Lolita",
+     "authors": [
+      "Vladimir Vladimirovich Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita: A Screenplay",
+     "authors": [
+      "Vladimir Nabokov"
+     ]
+    },
+    {
+     "title": "Lolita by Vladimir Nabokov (Book Analysis)",
+     "authors": [
+      "Bright Summaries"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "oliver twist charles dickens",
+   "gt": "Oliver Twist / Charles Dickens",
+   "best": "Oliver Twist / ['Charles Dickens']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Oliver Twist Charles Dickens",
+   "gt_title": "Oliver Twist",
+   "gt_author": "Charles Dickens",
+   "candidates": [
+    {
+     "title": "Oliver Twist",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist by Charles Dickens",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist Illustrated",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist: Charles Dickens (Literature, Claasics) [Annotated]",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist by Charles Dickens",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist (Illustrated, complete and with the original illustrations)",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "Oliver Twist (Illustrated Edition)",
+     "authors": [
+      "Charles Dickens"
+     ]
+    },
+    {
+     "title": "The Adventures of Oliver Twist",
+     "authors": [
+      "Charles Dickens"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "franz kafka trial",
+   "gt": "The Trial / Franz Kafka",
+   "best": "THE TRIAL / ['Franz Kafka']",
+   "conf": 0.55,
+   "correct_any_conf": true,
+   "ocr": "Franz Kafka The Trial",
+   "gt_title": "The Trial",
+   "gt_author": "Franz Kafka",
+   "candidates": [
+    {
+     "title": "THE TRIAL",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial (Legend Classics)",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial (審判)",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial by Franz Kafka",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "David Wyllie",
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial (Annotated)",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "michal viewegh rok ábla",
+   "gt": "Rok ďábla / Michal Viewegh",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false,
+   "ocr": "Michal Viewegh Rok d'ábla Fischer",
+   "gt_title": "Rok ďábla",
+   "gt_author": "Michal Viewegh",
+   "candidates": [
+    {
+     "title": "Three Philosophical Poets",
+     "authors": [
+      "George Santayana"
+     ]
+    },
+    {
+     "title": "Der abenteuerliche Simplicissimus",
+     "authors": [
+      "Hans Jakob Christoph von Grimmelshausen"
+     ]
+    },
+    {
+     "title": "The Etruscan",
+     "authors": [
+      "Mika Waltari"
+     ]
+    },
+    {
+     "title": "The Return Journey",
+     "authors": [
+      "Maeve Binchy"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-off-catalog",
+   "query": "johann wolfgang goethe",
+   "gt": "Faust / Johann Wolfgang von Goethe",
+   "best": "Johann Wolfgang von Goethe / ['Jeremy Adler']",
+   "conf": 0.5026,
+   "correct_any_conf": false,
+   "ocr": "Johann Wolfgang von Goethe",
+   "gt_title": "Faust",
+   "gt_author": "Johann Wolfgang von Goethe",
+   "candidates": [
+    {
+     "title": "Johann Wolfgang Von Goethe",
+     "authors": [
+      "Johann Wolfgang Von Goethe"
+     ]
+    },
+    {
+     "title": "Life of Johann Wolfgang Goethe",
+     "authors": [
+      "James Sime",
+      "John Parker Anderson"
+     ]
+    },
+    {
+     "title": "Life of Johann Wolfgang Goethe",
+     "authors": [
+      "James Sime"
+     ]
+    },
+    {
+     "title": "Johann Wolfgang von Goethe",
+     "authors": [
+      "Jeremy Adler"
+     ]
+    },
+    {
+     "title": "Sketchy, Doubtful, Incomplete Jottings",
+     "authors": [
+      "Johann Wolfgang von Goethe"
+     ]
+    },
+    {
+     "title": "The Autobiography of Johann Wolfgang Von Goethe",
+     "authors": [
+      "Johann Wolfgang Von Goethe"
+     ]
+    },
+    {
+     "title": "The Works of Johann Wolfgang Von Goethe",
+     "authors": [
+      "Johann Wolfgang von Goethe"
+     ]
+    },
+    {
+     "title": "The Works of Johann Wolfgang Von Goethe",
+     "authors": [
+      "Johann Wolfgang Goethe"
+     ]
+    },
+    {
+     "title": "Johann Wolfgang Goethe",
+     "authors": [
+      "Henry Gibson Atkins"
+     ]
+    },
+    {
+     "title": "Life of Johann Wolfgang Goethe (Classic Reprint)",
+     "authors": [
+      "James Sime"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "karel čapek povídky jedné kapsy",
+   "gt": "Povídky z jedné kapsy / Karel Čapek",
+   "best": "Povídky z jedné kapsy / ['Karel Čapek']",
+   "conf": 0.6603,
+   "correct_any_conf": true,
+   "ocr": "KAREL ČAPEK POVÍDKY Z JEDNÉ KAPSY Vintage",
+   "gt_title": "Povídky z jedné kapsy",
+   "gt_author": "Karel Čapek",
+   "candidates": [
+    {
+     "title": "Povídky z jedné kapsy ; Povídky z druhé kapsy",
+     "authors": [
+      "Karel Čapek"
+     ]
+    },
+    {
+     "title": "Povídky z jedné a z druhé kapsy",
+     "authors": [
+      "Karel Čapek"
+     ]
+    },
+    {
+     "title": "Povídky z jedné kapsy",
+     "authors": [
+      "Karel Čapek"
+     ]
+    },
+    {
+     "title": "Povídky z kapsy",
+     "authors": [
+      "Karel Čapek"
+     ]
+    },
+    {
+     "title": "Чешский с Карелом Чапеком. Рассказы из одного кармана / Karel Capek. Povidky z jedne kapsy",
+     "authors": [
+      "Карел Чапек"
+     ]
+    },
+    {
+     "title": "Povídky z druhé kapsy",
+     "authors": [
+      "Karel Čapek"
+     ]
+    },
+    {
+     "title": "Tennis",
+     "authors": [
+      "Lance Tingay"
+     ]
+    },
+    {
+     "title": "Tales from Two Pockets",
+     "authors": [
+      "Karel Čapek"
+     ]
+    },
+    {
+     "title": "Talks with T.G. Masaryk",
+     "authors": [
+      "Tomáš Garrigue Masaryk",
+      "Karel Čapek"
+     ]
+    },
+    {
+     "title": "Výbor z díla Karla Čapka: Povídky z jedné kapsy. Povídky z druhé kapsy",
+     "authors": [
+      "Karel Čapek"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "mice men john steinbeck",
+   "gt": "Of Mice and Men / John Steinbeck",
+   "best": "Of Mice and Men / ['John Steinbeck']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Of Mice and Men John Steinbeck",
+   "gt_title": "Of Mice and Men",
+   "gt_author": "John Steinbeck",
+   "candidates": [
+    {
+     "title": "Of Mice and Men",
+     "authors": [
+      "John Steinbeck"
+     ]
+    },
+    {
+     "title": "Of Mice and Men",
+     "authors": [
+      "John Steinbeck"
+     ]
+    },
+    {
+     "title": "Of Mice and Men",
+     "authors": [
+      "John Steinbeck"
+     ]
+    },
+    {
+     "title": "Of Mice and Men and The Moon Is Down",
+     "authors": [
+      "John Steinbeck"
+     ]
+    },
+    {
+     "title": "Of Mice and Men - John Steinbeck",
+     "authors": [
+      "Harold Bloom"
+     ]
+    },
+    {
+     "title": "Of Mice and Men Deluxe",
+     "authors": [
+      "John Steinbeck"
+     ]
+    },
+    {
+     "title": "Of Mice and Men",
+     "authors": [
+      "John Steinbeck"
+     ]
+    },
+    {
+     "title": "Of Mice and Men, John Steinbeck",
+     "authors": [
+      "John Steinbeck"
+     ]
+    },
+    {
+     "title": "Of Mice and Men",
+     "authors": [
+      "John John Steinbeck"
+     ]
+    },
+    {
+     "title": "John Steinbeck's Of Mice and Men",
+     "authors": [
+      "John Steinbeck",
+      "John Moore"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "frank herbert mesiáš duny",
+   "gt": "Mesiáš Duny / Frank Herbert",
+   "best": "Mesías de Dune / ['Frank Herbert']",
+   "conf": 0.564,
+   "correct_any_conf": false,
+   "ocr": "Frank Herbert MESIÁŠ DUNY",
+   "gt_title": "Mesiáš Duny",
+   "gt_author": "Frank Herbert",
+   "candidates": [
+    {
+     "title": "Dune Messiah",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "El Mesías de Dune",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Dune Messiah",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "El mesías de Dune / Dune Messiah",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "El Mesías de Dune",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Messias de Duna",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Mesías de Dune",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Dune Messiah (Movie Tie-In)",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Dune Messiah",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "El Mesías de Dune",
+     "authors": [
+      "Frank Herbert"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "salinger kdo chytáv žitè",
+   "gt": "Kdo chytá v žitě / J. D. Salinger",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false,
+   "ocr": "J. D. Salinger KDO CHYTÁV ŽITÈ Folio",
+   "gt_title": "Kdo chytá v žitě",
+   "gt_author": "J. D. Salinger",
+   "candidates": [
+    {
+     "title": "Stručný příběh románu",
+     "authors": [
+      "Russell Henry"
+     ]
+    },
+    {
+     "title": "Šťastný život mezi řádky",
+     "authors": [
+      "Michael Uras"
+     ]
+    },
+    {
+     "title": "Čítanka IV. k Literatuře v kostce pro SŠ",
+     "authors": [
+      "Pavel Kantorek",
+      "Marie Sochrová"
+     ]
+    },
+    {
+     "title": "Čtvrtá revoluce",
+     "authors": [
+      "Luciano Floridi"
+     ]
+    },
+    {
+     "title": "Můj rok 1951",
+     "authors": [
+      "Alena Breuerová"
+     ]
+    },
+    {
+     "title": "Užitečné sebeklamy",
+     "authors": [
+      "Bill Mesler"
+     ]
+    },
+    {
+     "title": "Umění překladu",
+     "authors": [
+      "Jiří Levý"
+     ]
+    },
+    {
+     "title": "Mutation",
+     "authors": [
+      "Robin Cook"
+     ]
+    },
+    {
+     "title": "Wisconsin Studies in Contemporary Literature",
+     "authors": []
+    },
+    {
+     "title": "Raise high the roof beam, carpenters and seymour",
+     "authors": [
+      "Jerome David Salinger"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "farma zvírat george orwell",
+   "gt": "Farma zvířat / George Orwell",
+   "best": "Animal Farm, George Orwell / []",
+   "conf": 0.536,
+   "correct_any_conf": false,
+   "ocr": "FARMA ZVÍRAT George Orwell",
+   "gt_title": "Farma zvířat",
+   "gt_author": "George Orwell",
+   "candidates": [
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm a Fairy Story",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm, George Orwell",
+     "authors": []
+    },
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George ORWELL"
+     ]
+    },
+    {
+     "title": "Animal Farm (Premium Edition)",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm / George Orwell",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George Orwell"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "pan prbte",
+   "gt": "Pán prstenů: Dvě věže / J. R. R. Tolkien",
+   "best": "Probate Confiscation / ['Mrs. J. W. Stow']",
+   "conf": 0.1814,
+   "correct_any_conf": false,
+   "ocr": "PAN PRBTE",
+   "gt_title": "Pán prstenů: Dvě věže",
+   "gt_author": "J. R. R. Tolkien",
+   "candidates": [
+    {
+     "title": "Probate Confiscation",
+     "authors": [
+      "Mrs. J. W. Stow"
+     ]
+    },
+    {
+     "title": "Probate Confiscation; Unjust Laws which Govern Woman",
+     "authors": [
+      "Mrs. J. W. Stow"
+     ]
+    },
+    {
+     "title": "The Probate Records of Essex County, Massachusetts: 1665-1674",
+     "authors": [
+      "Massachusetts. Probate Court (Essex County)"
+     ]
+    },
+    {
+     "title": "The Probate Records of Essex County, Massachusetts: 1675-1681",
+     "authors": [
+      "Massachusetts. Probate Court (Essex County)"
+     ]
+    },
+    {
+     "title": "Probate Inventories of French Immigrants in Early Modern London",
+     "authors": [
+      "Greig Parker"
+     ]
+    },
+    {
+     "title": "The Probate Records of Essex County, Massachusetts: 1635-1664",
+     "authors": [
+      "Massachusetts. Probate Court (Essex County)"
+     ]
+    },
+    {
+     "title": "New Probate Law and Practice, with Annotations and Forms",
+     "authors": [
+      "William Smithers Church"
+     ]
+    },
+    {
+     "title": "Cases on Wills, Descent and Distribution, Probate and Administration",
+     "authors": [
+      "Alison Reppy"
+     ]
+    },
+    {
+     "title": "A Treatise on Probate Law and Practice",
+     "authors": [
+      "Twyman Osmand Abbott"
+     ]
+    },
+    {
+     "title": "New Probate Law and Practice, with Annotations and Forms, for Use in Alaska, Arizona, California, Colorado, Idaho, Kansas, Montana, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Utah, Washington, and Wyoming",
+     "authors": [
+      "William Smithers Church"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "franz kafka prozess",
+   "gt": "Der Prozess / Franz Kafka",
+   "best": "Der Prozess / ['Franz Kafka']",
+   "conf": 0.85,
+   "correct_any_conf": true,
+   "ocr": "Franz Kafka Der Prozess",
+   "gt_title": "Der Prozess",
+   "gt_author": "Franz Kafka",
+   "candidates": [
+    {
+     "title": "The Trial [Der Prozess] by Franz Kafka",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "Franz Kafka, Der Prozess",
+     "authors": []
+    },
+    {
+     "title": "Franz Kafka",
+     "authors": [
+      "Hendrik Marsman",
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "Der Prozess",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "Der Prozess",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial Annotated",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "The Trial (Legend Classics)",
+     "authors": [
+      "Franz Kafka"
+     ]
+    },
+    {
+     "title": "Der Prozess",
+     "authors": [
+      "Franz Kafka"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "milan kundera nesnesitelná lehkost byti",
+   "gt": "Nesnesitelná lehkost bytí / Milan Kundera",
+   "best": "Nesnesitelná lehkost bytí / ['Milan Kundera']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Milan Kundera Nesnesitelná lehkost byti Odeon",
+   "gt_title": "Nesnesitelná lehkost bytí",
+   "gt_author": "Milan Kundera",
+   "candidates": [
+    {
+     "title": "Nesnesitelná lehkost bytí",
+     "authors": [
+      "Milan Kundera"
+     ]
+    },
+    {
+     "title": "The Unbearable Lightness of Being",
+     "authors": [
+      "Milan Kundera"
+     ]
+    },
+    {
+     "title": "Nesnesitelná lehkost bytí",
+     "authors": [
+      "Milan Kundera"
+     ]
+    },
+    {
+     "title": "Nesnesitelná lehkost bytí",
+     "authors": [
+      "Milan Kundera"
+     ]
+    },
+    {
+     "title": "The Unbearable Lightness of Being",
+     "authors": [
+      "Milan Kundera"
+     ]
+    },
+    {
+     "title": "Ignorance",
+     "authors": [
+      "Milan Kundera"
+     ]
+    },
+    {
+     "title": "Immortality",
+     "authors": [
+      "Milan Kundera"
+     ]
+    },
+    {
+     "title": "The Curtain",
+     "authors": [
+      "Milan Kundera"
+     ]
+    },
+    {
+     "title": "Night Shift",
+     "authors": [
+      "Robin Cook"
+     ]
+    },
+    {
+     "title": "Tři stálice moderní české prózy: Neruda, Čapek, Kundera",
+     "authors": [
+      "Aleš Haman"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "pavet jar jsem potikal hiyey kmotr",
+   "gt": "Jak jsem potkal ryby / Ota Pavel",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false,
+   "ocr": "AR PAVET JAR JSEM POTIKAL HIYEY Kmotr MARIO PUZO",
+   "gt_title": "Jak jsem potkal ryby",
+   "gt_author": "Ota Pavel",
+   "candidates": [
+    {
+     "title": "The Miracle Game",
+     "authors": [
+      "Josef Škvorecký"
+     ]
+    },
+    {
+     "title": "The History of Religions",
+     "authors": [
+      "Mircea Eliade",
+      "Joseph M. Kitagawa"
+     ]
+    },
+    {
+     "title": "Style and Meaning",
+     "authors": [
+      "John Gibbs",
+      "Douglas Pye"
+     ]
+    },
+    {
+     "title": "The Portable Conrad",
+     "authors": [
+      "Joseph Conrad"
+     ]
+    },
+    {
+     "title": "The Flash (2016-) #9",
+     "authors": [
+      "Joshua Williamson"
+     ]
+    },
+    {
+     "title": "The World is Round",
+     "authors": [
+      "Iva Pekárková"
+     ]
+    },
+    {
+     "title": "The Memorandum",
+     "authors": [
+      "Václav Havel"
+     ]
+    },
+    {
+     "title": "The Prison Sex Anal Preparation Schedule Planner & Notebook",
+     "authors": [
+      "Gotsum Love"
+     ]
+    },
+    {
+     "title": "Life with a Star",
+     "authors": [
+      "Jiří Weil",
+      "Rita Klímová"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "emily brontê wuthering heights",
+   "gt": "Wuthering Heights / Emily Brontë",
+   "best": "Wuthering Heights / ['Emily Brontë']",
+   "conf": 0.55,
+   "correct_any_conf": true,
+   "ocr": "EMILY BRONTÊ Wuthering Heights",
+   "gt_title": "Wuthering Heights",
+   "gt_author": "Emily Brontë",
+   "candidates": [
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights - Emily Bronte",
+     "authors": [
+      "Emily Bronte"
+     ]
+    },
+    {
+     "title": "Wuthering Heights in Plain and Simple English (Includes Study Guide, Complete Unabridged Book, Historical Context, Biography And",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights by Emily Bronte",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Emily Bronte"
+     ]
+    },
+    {
+     "title": "Wuthering Heights Emily Bront",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights (Annotated)",
+     "authors": [
+      "Emily Bronte"
+     ]
+    },
+    {
+     "title": "Wuthering Heights by Emily Brontë",
+     "authors": [
+      "Emily Brontë"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "michal mewragh vychova dívek čechách",
+   "gt": "Výchova dívek v Čechách / Michal Viewegh",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false,
+   "ocr": "Michal Mewragh VYCHOVA DÍVEK V ČECHÁCH",
+   "gt_title": "Výchova dívek v Čechách",
+   "gt_author": "Michal Viewegh",
+   "candidates": []
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "hobit cesta tam zase zpátky tolkien",
+   "gt": "Hobit aneb Cesta tam a zase zpátky / J. R. R. Tolkien",
+   "best": "Hobit, aneb, Cesta tam a zase zpátky / ['John Ronald Reuel Tolkien']",
+   "conf": 0.898,
+   "correct_any_conf": true,
+   "ocr": "Hobit aneb Cesta tam a zase zpátky Odeon J.R.R. Tolkien",
+   "gt_title": "Hobit aneb Cesta tam a zase zpátky",
+   "gt_author": "J. R. R. Tolkien",
+   "candidates": [
+    {
+     "title": "Hobit, aneb, Cesta tam a zase zpátky",
+     "authors": [
+      "John Ronald Reuel Tolkien",
+      "František Vrba"
+     ]
+    },
+    {
+     "title": "Hobit aneb Cesta tam a zase zpátky",
+     "authors": [
+      "John Ronald Reuel Tolkien"
+     ]
+    },
+    {
+     "title": "Hobit, aneb, Cesta tam a zase zpátky",
+     "authors": [
+      "John Ronald Reuel Tolkien"
+     ]
+    },
+    {
+     "title": "Hobit, aneb, Cesta tam a zase zpátky",
+     "authors": [
+      "John Ronald Reuel Tolkien",
+      "Alan Lee",
+      "František Vrba"
+     ]
+    },
+    {
+     "title": "Hobit, aneb, Cesta tam a zase zpátky",
+     "authors": [
+      "John Ronald Reuel Tolkien",
+      "Charles Dixon",
+      "Sean Deming"
+     ]
+    },
+    {
+     "title": "J.R.R. Tolkien in Central Europe",
+     "authors": [
+      "Janka Kascakova",
+      "David Levente Palatinus"
+     ]
+    },
+    {
+     "title": "Skutečná Středozemě",
+     "authors": [
+      "Krause Arnulf"
+     ]
+    },
+    {
+     "title": "Hobbit",
+     "authors": [
+      "J. R. R. Tolkien"
+     ]
+    },
+    {
+     "title": "The Wit & Wisdom of Tyrion Lannister",
+     "authors": [
+      "George R. R. Martin"
+     ]
+    },
+    {
+     "title": "Naučte (se) citovat",
+     "authors": [
+      "Martin Krčál",
+      "Zuzana Teplíková"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "audience václav havel",
+   "gt": "Audience / Václav Havel",
+   "best": "Vaclav Havel / ['James F. Pontuso']",
+   "conf": 0.3937,
+   "correct_any_conf": false,
+   "ocr": "Audience Václav Havel",
+   "gt_title": "Audience",
+   "gt_author": "Václav Havel",
+   "candidates": [
+    {
+     "title": "Vaclav Havel",
+     "authors": [
+      "James F. Pontuso"
+     ]
+    },
+    {
+     "title": "The Garden Party and Other Plays",
+     "authors": [
+      "Václav Havel"
+     ]
+    },
+    {
+     "title": "Audience et vernissage, pièce de Vaclav Havel",
+     "authors": []
+    },
+    {
+     "title": "The Dissident Politics in Václav Havel’s Vanek Plays",
+     "authors": [
+      "Carol Strong"
+     ]
+    },
+    {
+     "title": "The Power of the Powerless",
+     "authors": [
+      "Václav Havel"
+     ]
+    },
+    {
+     "title": "Disturbing the Peace",
+     "authors": [
+      "Václav Havel"
+     ]
+    },
+    {
+     "title": "To the Castle and Back",
+     "authors": [
+      "Vaclav Havel"
+     ]
+    },
+    {
+     "title": "The Memorandum",
+     "authors": [
+      "Václav Havel"
+     ]
+    },
+    {
+     "title": "The Memorandum",
+     "authors": [
+      "Václav Havel"
+     ]
+    },
+    {
+     "title": "Václav Havel",
+     "authors": [
+      "J. Paul Lomio"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "emily bronteova vétrné hürce",
+   "gt": "Na Větrné hůrce / Emily Brontëová",
+   "best": "Na Větrné hůrce / ['Emily Brontë']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "EMILY BRONTEOVA NA VÉTRNÉ HÜRCE",
+   "gt_title": "Na Větrné hůrce",
+   "gt_author": "Emily Brontëová",
+   "candidates": [
+    {
+     "title": "Na Větrné hůrce",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights - by Emily Bronte",
+     "authors": []
+    },
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Claire Jones",
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Patsy Stoneman"
+     ]
+    },
+    {
+     "title": "Wuthering Heights by Emily Brontë",
+     "authors": [
+      "Emily Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights - Emily Bronte",
+     "authors": [
+      "Emily Bronte"
+     ]
+    },
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Emily Bronte"
+     ]
+    },
+    {
+     "title": "Wuthering Heights, by Emily Brontë...",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights, by Emily Brontë ...",
+     "authors": [
+      "Emily Brontë"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "cesta tam zase zpátky",
+   "gt": "Hobit aneb Cesta tam a zase zpátky / J. R. R. Tolkien",
+   "best": "Cesta tam a zase zpátky / ['John Ronald Reuel Tolkien']",
+   "conf": 0.5059,
+   "correct_any_conf": true,
+   "ocr": "ANEB CESTA TAM A ZASE ZPÁTKY",
+   "gt_title": "Hobit aneb Cesta tam a zase zpátky",
+   "gt_author": "J. R. R. Tolkien",
+   "candidates": [
+    {
+     "title": "Cesta tam a zase zpátky",
+     "authors": [
+      "John Ronald Reuel Tolkien",
+      "František Vrba",
+      "David Wenzel"
+     ]
+    },
+    {
+     "title": "Hobit, aneb, Cesta tam a zase zpátky",
+     "authors": [
+      "John Ronald Reuel Tolkien",
+      "František Vrba"
+     ]
+    },
+    {
+     "title": "Hobit aneb Cesta tam a zase zpátky",
+     "authors": [
+      "John Ronald Reuel Tolkien"
+     ]
+    },
+    {
+     "title": "Hobit, aneb, Cesta tam a zase zpátky",
+     "authors": [
+      "John Ronald Reuel Tolkien"
+     ]
+    },
+    {
+     "title": "Hobit, aneb, Cesta tam a zase zpátky",
+     "authors": [
+      "John Ronald Reuel Tolkien",
+      "Alan Lee",
+      "František Vrba"
+     ]
+    },
+    {
+     "title": "Cesta",
+     "authors": []
+    },
+    {
+     "title": "Všichni jsme lobbisté",
+     "authors": [
+      "Nekvapil Václav"
+     ]
+    },
+    {
+     "title": "Od praxe k teorii ve vzdělávání učitelů",
+     "authors": [
+      "Klára Uličná"
+     ]
+    },
+    {
+     "title": "Šmicer Můj druhý život",
+     "authors": [
+      "Štěpán Filípek"
+     ]
+    },
+    {
+     "title": "Kronika konce světa",
+     "authors": [
+      "Shigor Birdman"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "audie",
+   "gt": "Audience / Václav Havel",
+   "best": "Audie Murphy / ['Joanne Mattern']",
+   "conf": 0.2,
+   "correct_any_conf": false,
+   "ocr": "AUDIE",
+   "gt_title": "Audience",
+   "gt_author": "Václav Havel",
+   "candidates": [
+    {
+     "title": "No Name on the Bullet",
+     "authors": [
+      "Don Graham"
+     ]
+    },
+    {
+     "title": "Hero",
+     "authors": [
+      "Charles Whiting"
+     ]
+    },
+    {
+     "title": "American Hero",
+     "authors": [
+      "Charles Whiting"
+     ]
+    },
+    {
+     "title": "Audie Murphy",
+     "authors": [
+      "Joanne Mattern"
+     ]
+    },
+    {
+     "title": "The Films of Audie Murphy",
+     "authors": [
+      "Bob Larkins",
+      "Boyd Magers"
+     ]
+    },
+    {
+     "title": "The Price of Valor",
+     "authors": [
+      "David A. Smith"
+     ]
+    },
+    {
+     "title": "Audie Murphy, American Soldier",
+     "authors": [
+      "Harold B. Simpson"
+     ]
+    },
+    {
+     "title": "[Must Read Personalities] A life Story of Audie Murphy",
+     "authors": [
+      "InRead Team"
+     ]
+    },
+    {
+     "title": "Audie Murphy",
+     "authors": [
+      "Judy Alter",
+      "Patrick Messersmith"
+     ]
+    },
+    {
+     "title": "A Myth in Action",
+     "authors": [
+      "Ann Levingston Joiner"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "chealotte bsonteora jana eyrová",
+   "gt": "Jana Eyrová / Charlotte Brontëová",
+   "best": "Charlotte Brontë / ['Amber K Regis']",
+   "conf": 0.5629,
+   "correct_any_conf": false,
+   "ocr": "Chealotte Bsonteora JANA EYROVÁ",
+   "gt_title": "Jana Eyrová",
+   "gt_author": "Charlotte Brontëová",
+   "candidates": [
+    {
+     "title": "Jane Eyre Illustrated",
+     "authors": [
+      "Charlotte Bronte"
+     ]
+    },
+    {
+     "title": "Charlotte Brontë",
+     "authors": [
+      "Amber K Regis",
+      "Deborah Wynne"
+     ]
+    },
+    {
+     "title": "Better Than Best Practice",
+     "authors": [
+      "Adam Lefstein",
+      "Julia Snell"
+     ]
+    },
+    {
+     "title": "Slovenská národná bibliografia",
+     "authors": []
+    },
+    {
+     "title": "Host Bibliographic Record for Boundwith Item Barcode 30112028619267 and Others",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "alois jirásek psohlavci",
+   "gt": "Psohlavci / Alois Jirásek",
+   "best": "Psohlavci / ['Alois Jirásek']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Alois Jirásek PSOHLAVCI",
+   "gt_title": "Psohlavci",
+   "gt_author": "Alois Jirásek",
+   "candidates": [
+    {
+     "title": "Psohlavci",
+     "authors": [
+      "Alois Jirásek"
+     ]
+    },
+    {
+     "title": "Psohlavci",
+     "authors": [
+      "Alois Jirásek"
+     ]
+    },
+    {
+     "title": "Alois Jirásek",
+     "authors": [
+      "Miloslav Hýsek"
+     ]
+    },
+    {
+     "title": "Psohlavci",
+     "authors": [
+      "Alois Jirásek"
+     ]
+    },
+    {
+     "title": "Spisy Aloise Jiráska",
+     "authors": [
+      "Alois Jirásek"
+     ]
+    },
+    {
+     "title": "Psohlavci",
+     "authors": [
+      "Alois Jirásek"
+     ]
+    },
+    {
+     "title": "Psohlavci",
+     "authors": [
+      "Alois Jirásek"
+     ]
+    },
+    {
+     "title": "Zprava vyrocni c.k. statni realky na Kral. Vinohradech",
+     "authors": []
+    },
+    {
+     "title": "Aloise Jiráska odkaz národu",
+     "authors": []
+    },
+    {
+     "title": "Alois Jirásek",
+     "authors": [
+      "František Sekanina"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "válka mloky karel čapek",
+   "gt": "Válka s mloky / Karel Čapek",
+   "best": "Valka S Mloky / ['Karel Capek']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Penguin VÁLKA S MLOKY Karel Čapek",
+   "gt_title": "Válka s mloky",
+   "gt_author": "Karel Čapek",
+   "candidates": [
+    {
+     "title": "Válka s mloky/ Karel Čapek",
+     "authors": [
+      "Karel Čapek"
+     ]
+    },
+    {
+     "title": "Karel Čapek, Válka s mloky",
+     "authors": [
+      "Ladislav Vacina"
+     ]
+    },
+    {
+     "title": "Valka S Mloky",
+     "authors": [
+      "Karel Capek"
+     ]
+    },
+    {
+     "title": "Cross Roads",
+     "authors": [
+      "Karel Čapek"
+     ]
+    },
+    {
+     "title": "Absolute at Large",
+     "authors": [
+      "Karel Capek"
+     ]
+    },
+    {
+     "title": "War with the Newts",
+     "authors": [
+      "Karel Capek",
+      "M. Weatherall",
+      "R. Weatherall"
+     ]
+    },
+    {
+     "title": "Tales from Two Pockets",
+     "authors": [
+      "Karel Čapek"
+     ]
+    },
+    {
+     "title": "Válka s Mloky",
+     "authors": [
+      "Karel Čapek"
+     ]
+    },
+    {
+     "title": "Karel Čapek",
+     "authors": [
+      "B. R. Bradbrook"
+     ]
+    },
+    {
+     "title": "The War with the Newts",
+     "authors": [
+      "Karel Capek"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "ech mer západnífront klid",
+   "gt": "Na západní frontě klid / Erich Maria Remarque",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false,
+   "ocr": "ECh MeR NA ZÁPADNÍFRONT KLID A",
+   "gt_title": "Na západní frontě klid",
+   "gt_author": "Erich Maria Remarque",
+   "candidates": [
+    {
+     "title": "Compass of the World",
+     "authors": [
+      "Hans Werner Weigert",
+      "Vilhjalmur Stefansson",
+      "Richard Edes Harrison"
+     ]
+    },
+    {
+     "title": "Velký přelom",
+     "authors": [
+      "Eduard Čejka"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "smrt krásných srncü ota pavel",
+   "gt": "Smrt krásných srnců / Ota Pavel",
+   "best": "Smrt krásných srnců / ['Ota Pavel']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Smrt krásných srncü OTA PAVEL",
+   "gt_title": "Smrt krásných srnců",
+   "gt_author": "Ota Pavel",
+   "candidates": [
+    {
+     "title": "Smrt krásných srnců",
+     "authors": [
+      "Ota Pavel"
+     ]
+    },
+    {
+     "title": "Okamžiky s Otou Pavlem",
+     "authors": [
+      "František Cinger",
+      "Arnošt Lustig"
+     ]
+    },
+    {
+     "title": "Handbook of Polish, Czech, and Slovak Holocaust Fiction",
+     "authors": [
+      "Elisa-Maria Hiemer",
+      "Jiří Holý",
+      "Agata Firlej"
+     ]
+    },
+    {
+     "title": "Český dekameron",
+     "authors": [
+      "Vladimír Křivánek"
+     ]
+    },
+    {
+     "title": "Czech feature film",
+     "authors": [
+      "Táňa Bretyšová",
+      "Ivana Tibitanzlová"
+     ]
+    },
+    {
+     "title": "Bliss was it in Bohemia",
+     "authors": [
+      "Michal Viewegh"
+     ]
+    },
+    {
+     "title": "Sprievodca klubovým filmom",
+     "authors": [
+      "Miro Ulman",
+      "Peter Ulman"
+     ]
+    },
+    {
+     "title": "Nationale Helden und jüdische Opfer",
+     "authors": [
+      "Peter Hallama"
+     ]
+    },
+    {
+     "title": "Potkat Otu Pavla",
+     "authors": [
+      "Otakar Brůna"
+     ]
+    },
+    {
+     "title": "Tsjechisch 3. Literatuur voor Nederlandstaligen",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "sifra misti",
+   "gt": "Šifra mistra Leonarda / Dan Brown",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false,
+   "ocr": "SIFRA MISTI",
+   "gt_title": "Šifra mistra Leonarda",
+   "gt_author": "Dan Brown",
+   "candidates": [
+    {
+     "title": "La storia di Dio e la mia. La Bibbia fonte di ispirazione per l'uomo",
+     "authors": [
+      "Fabio Ciardi"
+     ]
+    },
+    {
+     "title": "Logica delle benedizioni e delle norme agricole",
+     "authors": [
+      "Ben Da'at"
+     ]
+    },
+    {
+     "title": "Girl Online: On Tour",
+     "authors": [
+      "Zoe Sugg"
+     ]
+    },
+    {
+     "title": "Annuario",
+     "authors": [
+      "Confederazione generale dell'industria italiana"
+     ]
+    },
+    {
+     "title": "Vita Della Vergine Maria. In Sacro Poema Ridotta",
+     "authors": [
+      "Lucillo Martinenghi conte di Barco"
+     ]
+    },
+    {
+     "title": "Esdra e Neemia",
+     "authors": [
+      "Ben Da'at"
+     ]
+    },
+    {
+     "title": "Della vita di nostra santiss.ma Signora, la gloriosa Vergine Maria. In sacro poema ridotta: dell'illustre, et R.D. Lucillo Martinenghi ..",
+     "authors": [
+      "Lucillo Martinenghi"
+     ]
+    },
+    {
+     "title": "Giudei e giudaismo in Terra d'Otranto",
+     "authors": [
+      "Giovanna Rossella Schirone"
+     ]
+    },
+    {
+     "title": "Gazzetta di Milano",
+     "authors": []
+    },
+    {
+     "title": "Oriente, diccionario enciclopédico ilustrado ...",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "rowlingona harry potter kámen mudrcú",
+   "gt": "Harry Potter a Kámen mudrců / J. K. Rowlingová",
+   "best": "Harry Potter a Kámen mudrců / ['J.K. Rowling']",
+   "conf": 0.54,
+   "correct_any_conf": true,
+   "ocr": "J. R. ROWLINGONA Harry Potter a Kámen mudrcú Plus",
+   "gt_title": "Harry Potter a Kámen mudrců",
+   "gt_author": "J. K. Rowlingová",
+   "candidates": [
+    {
+     "title": "Harry Potter a Kámen mudrců",
+     "authors": [
+      "J.K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter a kámen mudrců",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter & kámen mudrců",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter a kamen mudrcov",
+     "authors": []
+    },
+    {
+     "title": "Harry Potter i kamen mudraca",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter a kameň mudrcov",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter and the Philosopher's Stone",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter and the Sorcerer's Stone",
+     "authors": [
+      "J.K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter and the Sorcerer's Stone",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter og viskusteinninn",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "dune frank herbert",
+   "gt": "Dune / Frank Herbert",
+   "best": "Dune / ['Frank Herbert']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Dune Frank Herbert",
+   "gt_title": "Dune",
+   "gt_author": "Frank Herbert",
+   "candidates": [
+    {
+     "title": "Dune",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Dune",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Frank Herbert's Dune Saga 6-Book Boxed Set: Dune, Dune Messiah, Children of Dune, God Emperor of Dune, Heretics of Dune, AndChapterhouse: Dune",
+     "authors": [
+      "Frank Herbert",
+      "Herbert Frank"
+     ]
+    },
+    {
+     "title": "Frank Herbert's Dune Saga 3-Book Boxed Set",
+     "authors": [
+      "FRANK. HERBERT"
+     ]
+    },
+    {
+     "title": "Dreamer of Dune",
+     "authors": [
+      "Brian Herbert"
+     ]
+    },
+    {
+     "title": "DUNE: the Graphic Novel, Book 3: the Prophet: Deluxe Collector's Edition",
+     "authors": [
+      "Brian Herbert",
+      "Kevin J. Anderson",
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Frank Herbert's Dune Saga Collection: Books 1 - 6",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Dune",
+     "authors": []
+    },
+    {
+     "title": "Dune",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Frank Herbert",
+     "authors": [
+      "Frank Herbert",
+      "Tim Oreilly"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "farma zviřat george orwell",
+   "gt": "Farma zvířat / George Orwell",
+   "best": "Farma zvirat / ['George Orwell']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Farma zviřat GEORGE ORWELL",
+   "gt_title": "Farma zvířat",
+   "gt_author": "George Orwell",
+   "candidates": [
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Farma zvirat",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm a Fairy Story",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm, George Orwell",
+     "authors": []
+    },
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George ORWELL"
+     ]
+    },
+    {
+     "title": "Animal Farm (Premium Edition)",
+     "authors": [
+      "George Orwell"
+     ]
+    },
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George Orwell",
+      "Malcolm Bradbury"
+     ]
+    },
+    {
+     "title": "Animal Farm",
+     "authors": [
+      "George Orwell"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "neuromancer william gib",
+   "gt": "Neuromancer / William Gibson",
+   "best": "Neuromancer / ['William Gibson']",
+   "conf": 0.8273,
+   "correct_any_conf": true,
+   "ocr": "Neuromancer WILLIAM GIB",
+   "gt_title": "Neuromancer",
+   "gt_author": "William Gibson",
+   "candidates": [
+    {
+     "title": "Neuromancer",
+     "authors": [
+      "William Gibson"
+     ]
+    },
+    {
+     "title": "Neuromancer",
+     "authors": [
+      "William Gibson"
+     ]
+    },
+    {
+     "title": "Neuromancer",
+     "authors": [
+      "William Gibson"
+     ]
+    },
+    {
+     "title": "Neuromancer",
+     "authors": [
+      "William Gibson",
+      "Predrag Raos"
+     ]
+    },
+    {
+     "title": "Count Zero",
+     "authors": [
+      "William Gibson"
+     ]
+    },
+    {
+     "title": "Virtual Light",
+     "authors": [
+      "William Gibson"
+     ]
+    },
+    {
+     "title": "Neuromancer",
+     "authors": [
+      "William Gibson",
+      "Alex Antunes"
+     ]
+    },
+    {
+     "title": "Neuromancer: Deluxe Edition",
+     "authors": [
+      "William Gibson"
+     ]
+    },
+    {
+     "title": "A Study Guide for William Gibson's \"Neuromancer\"",
+     "authors": [
+      "Gale, Cengage Learning"
+     ]
+    },
+    {
+     "title": "All Tomorrow's Parties",
+     "authors": [
+      "William Gibson"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "daniel defoe robinson crusoe",
+   "gt": "Robinson Crusoe / Daniel Defoe",
+   "best": "Robinson Crusoe / ['Daniel Defoe']",
+   "conf": 0.589,
+   "correct_any_conf": true,
+   "ocr": "Daniel Defoe Robinson Crusoe odeon",
+   "gt_title": "Robinson Crusoe",
+   "gt_author": "Daniel Defoe",
+   "candidates": [
+    {
+     "title": "Robinson Crusoe, Modernized Edition",
+     "authors": [
+      "Daniel Defoe"
+     ]
+    },
+    {
+     "title": "Robinson Crusoe Part 1",
+     "authors": [
+      "Daniel Defoe"
+     ]
+    },
+    {
+     "title": "The Life and Adventures of Robinson Crusoe Part 1",
+     "authors": [
+      "Daniel Defoe"
+     ]
+    },
+    {
+     "title": "Robinson Crusoe",
+     "authors": [
+      "Daniel Defoe"
+     ]
+    },
+    {
+     "title": "The Life and Adventures of Robinson Crusoe",
+     "authors": [
+      "Daniel Defoe"
+     ]
+    },
+    {
+     "title": "Robinson Crusoe",
+     "authors": [
+      "Daniel Defoe"
+     ]
+    },
+    {
+     "title": "Robinson Crusoe (Collins Classics)",
+     "authors": [
+      "Daniel Defoe"
+     ]
+    },
+    {
+     "title": "Defoe's Robinson Crusoe",
+     "authors": [
+      "Daniel Defoe"
+     ]
+    },
+    {
+     "title": "Robinson Crusoe",
+     "authors": [
+      "Daniel Defoe"
+     ]
+    },
+    {
+     "title": "Robinson Crusoe",
+     "authors": [
+      "Daniel Defoe"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "zločin trest",
+   "gt": "Zločin a trest / Fjodor Michajlovič Dostojevskij",
+   "best": "Zlocin a trest / ['Fyodor Dostoyevsky']",
+   "conf": 0.44,
+   "correct_any_conf": false,
+   "ocr": "Zločin a trest",
+   "gt_title": "Zločin a trest",
+   "gt_author": "Fjodor Michajlovič Dostojevskij",
+   "candidates": [
+    {
+     "title": "Zlocin a trest",
+     "authors": [
+      "Fyodor Dostoyevsky"
+     ]
+    },
+    {
+     "title": "Zločin a trest",
+     "authors": [
+      "Fedor Michajlovič Dostojevskij",
+      "Jiří Honzík",
+      "Jaroslav Hulák"
+     ]
+    },
+    {
+     "title": "Zločin a trest",
+     "authors": [
+      "Fjodor Michajlovič Dostojevskij"
+     ]
+    },
+    {
+     "title": "Zločin a trest",
+     "authors": [
+      "Fyodor Dostoyevsky"
+     ]
+    },
+    {
+     "title": "Zločin a trest",
+     "authors": [
+      "Fëdor Michajlovič Dostojevskij",
+      "Jiří Honzík"
+     ]
+    },
+    {
+     "title": "Zločin a trest",
+     "authors": [
+      "Fedor Michajlovič Dostojevskij"
+     ]
+    },
+    {
+     "title": "Zločin A Trest",
+     "authors": [
+      "Fyodor Dostoevsky"
+     ]
+    },
+    {
+     "title": "Obecny zakonnik trestni",
+     "authors": []
+    },
+    {
+     "title": "Crime and Punishment: Large Print",
+     "authors": [
+      "Fyodor Dostoyevsky"
+     ]
+    },
+    {
+     "title": "Crime & Punishment",
+     "authors": [
+      "Fyodor Dostoyevsky"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "jan werich",
+   "gt": "Fimfárum / Jan Werich",
+   "best": "Jan Werich / ['Pavel Chrastil']",
+   "conf": 0.6,
+   "correct_any_conf": false,
+   "ocr": "JAN WERICH",
+   "gt_title": "Fimfárum",
+   "gt_author": "Jan Werich",
+   "candidates": [
+    {
+     "title": "Jan Werich vzpomíná--vlastně potlach",
+     "authors": [
+      "Jan Werich"
+     ]
+    },
+    {
+     "title": "Jiří Voskovec & Jan Werich-- Korespondence",
+     "authors": [
+      "Jiří Voskovec",
+      "Jan Werich",
+      "Ladislav Matejka"
+     ]
+    },
+    {
+     "title": "Jan Werich vzpomina-, vlastne, Potlach",
+     "authors": [
+      "Jan Werich"
+     ]
+    },
+    {
+     "title": "Hovory s Janem Werichem",
+     "authors": [
+      "Miroslav Horníček",
+      "Jan Werich"
+     ]
+    },
+    {
+     "title": "Jan Werich",
+     "authors": [
+      "Pavel Chrastil"
+     ]
+    },
+    {
+     "title": "Jan Werich",
+     "authors": [
+      "Pavel Chrastil"
+     ]
+    },
+    {
+     "title": "Werich, Cortés a Vlachovci",
+     "authors": [
+      "Ondřej Suchý",
+      "Dáša Cortésová"
+     ]
+    },
+    {
+     "title": "Moudrost klaunů",
+     "authors": [
+      "Zdeněk Chromý"
+     ]
+    },
+    {
+     "title": "Jan Werich",
+     "authors": [
+      "Pavel Chrastil",
+      "Miroslav Zajíc"
+     ]
+    },
+    {
+     "title": "History of the Literary Cultures of East-Central Europe",
+     "authors": [
+      "Marcel Cornis-Pope",
+      "John Neubauer"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "ode juolon huek",
+   "gt": "Osudy dobrého vojáka Švejka za světové války / Jaroslav Hašek",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false,
+   "ocr": "Ode d Juolon Huek",
+   "gt_title": "Osudy dobrého vojáka Švejka za světové války",
+   "gt_author": "Jaroslav Hašek",
+   "candidates": []
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "vorleser",
+   "gt": "Der Vorleser / Bernhard Schlink",
+   "best": "Der Vorleser / ['Bernhard Schlink']",
+   "conf": 0.8,
+   "correct_any_conf": true,
+   "ocr": "Der Vorleser",
+   "gt_title": "Der Vorleser",
+   "gt_author": "Bernhard Schlink",
+   "candidates": [
+    {
+     "title": "Oxford Literature Companions: Der Vorleser",
+     "authors": [
+      "René Koglbauer",
+      "Janine Turner"
+     ]
+    },
+    {
+     "title": "Der Vorleser",
+     "authors": [
+      "Bernhard Schlink"
+     ]
+    },
+    {
+     "title": "The Reader",
+     "authors": [
+      "Bernhard Schlink"
+     ]
+    },
+    {
+     "title": "Friedrich der Grosse und sein Vorleser Jean Martin de Prades",
+     "authors": [
+      "Wilhelm Gundlach"
+     ]
+    },
+    {
+     "title": "Der Vorleser",
+     "authors": [
+      "Bernhard Schlink"
+     ]
+    },
+    {
+     "title": "Bernhard Schlink, Der Vorleser",
+     "authors": [
+      "Juliane Köster"
+     ]
+    },
+    {
+     "title": "Bernhard Schlink, Der Vorleser",
+     "authors": [
+      "Sascha Feuchert",
+      "Lars Hofmann"
+     ]
+    },
+    {
+     "title": "Bernhard Schlink, Der Vorleser",
+     "authors": [
+      "Manfred Heigenmoser"
+     ]
+    },
+    {
+     "title": "Lektürehilfen Bernhard Schlink \"Der Vorleser\"",
+     "authors": [
+      "Hanns-Peter Reisner"
+     ]
+    },
+    {
+     "title": "Die Applikation literarischer Texte",
+     "authors": [
+      "Jan Borkowski"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "rowlingová harry potte",
+   "gt": "Harry Potter a Ohnivý pohár / J. K. Rowlingová",
+   "best": "J.K. Rowling / ['Jennifer Hunsicker']",
+   "conf": 0.4987,
+   "correct_any_conf": false,
+   "ocr": ". K. ROWLINGOVÁ Harry Potte",
+   "gt_title": "Harry Potter a Ohnivý pohár",
+   "gt_author": "J. K. Rowlingová",
+   "candidates": [
+    {
+     "title": "Harry Potter and the Prisoner of Azkaban",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter and the Sorcerer's Stone",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter and the Philosopher's Stone",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter and the Goblet of Fire",
+     "authors": [
+      "Joanne Kathleen Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter and the Half-Blood Prince",
+     "authors": [
+      "J.K. Rowling"
+     ]
+    },
+    {
+     "title": "J.K. Rowling",
+     "authors": [
+      "Jennifer Hunsicker"
+     ]
+    },
+    {
+     "title": "Harry Potter and the Goblet of Fire",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter and the Prisoner of Azkaban",
+     "authors": [
+      "J. K. Rowling",
+      "Linda Ward Beech"
+     ]
+    },
+    {
+     "title": "Harry Potter and the Sorcerer's Stone",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    },
+    {
+     "title": "Harry Potter and the Order of the Phoenix",
+     "authors": [
+      "J. K. Rowling"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "thinklng fast slow danel kahneman",
+   "gt": "Thinking, Fast and Slow / Daniel Kahneman",
+   "best": "Thinking, Fast and Slow / ['Daniel Kahneman']",
+   "conf": 0.9204,
+   "correct_any_conf": true,
+   "ocr": "Thinklng, Fast and Slow DANEL KAHNEMAN",
+   "gt_title": "Thinking, Fast and Slow",
+   "gt_author": "Daniel Kahneman",
+   "candidates": [
+    {
+     "title": "Thinking, Fast and Slow",
+     "authors": [
+      "Daniel Kahneman"
+     ]
+    },
+    {
+     "title": "Thinking, Fast and Slow . . . in 30 minutes",
+     "authors": [
+      "Daniel Kahneman"
+     ]
+    },
+    {
+     "title": "Thinking, Fast and Slow",
+     "authors": [
+      "Daniel Kahneman"
+     ]
+    },
+    {
+     "title": "The Undoing Project",
+     "authors": [
+      "Michael Lewis"
+     ]
+    },
+    {
+     "title": "Thinking, Fast and Slow",
+     "authors": [
+      "Daniel Kahneman"
+     ]
+    },
+    {
+     "title": "Summary and Analysis of Thinking, Fast and Slow",
+     "authors": [
+      "Worth Books"
+     ]
+    },
+    {
+     "title": "Summary of Thinking, Fast and Slow",
+     "authors": [
+      "Instaread Summaries"
+     ]
+    },
+    {
+     "title": "Daniel Kahneman's Thinking, Fast and Slow Summary",
+     "authors": [
+      "Ant Hive Media"
+     ]
+    },
+    {
+     "title": "Summary Of \"Thinking, Fast And Slow - By Daniel Kahneman\"",
+     "authors": [
+      "Sapiens Editorial"
+     ]
+    },
+    {
+     "title": "Summary: Thinking, Fast and Slow by Daniel Kahneman",
+     "authors": [
+      "ExecutiveGrowth Summaries"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "mesiáš duny frank herbert",
+   "gt": "Mesiáš Duny / Frank Herbert",
+   "best": "Mesías de Dune / ['Frank Herbert']",
+   "conf": 0.564,
+   "correct_any_conf": false,
+   "ocr": "MESIÁŠ DUNY FRANK HERBERT",
+   "gt_title": "Mesiáš Duny",
+   "gt_author": "Frank Herbert",
+   "candidates": [
+    {
+     "title": "El mesías de Dune / Dune Messiah",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Dune Messiah",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Dune Messiah",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "El Mesías de Dune",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "El Mesías de Dune",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Mesías de Dune",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Messias de Duna",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Dune Messiah (Movie Tie-In)",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "El Mesías de Dune",
+     "authors": [
+      "Frank Herbert"
+     ]
+    },
+    {
+     "title": "Dune Messiah",
+     "authors": [
+      "Frank Herbert"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "bie rako samaty",
+   "gt": "Sto roků samoty / Gabriel García Márquez",
+   "best": null,
+   "conf": 0.0,
+   "correct_any_conf": false,
+   "ocr": "Bie rako samaty",
+   "gt_title": "Sto roků samoty",
+   "gt_author": "Gabriel García Márquez",
+   "candidates": [
+    {
+     "title": "Bole-English-Hausa Dictionary and English-Bole Wordlist",
+     "authors": [
+      "Alhaji Maina Gimba",
+      "Russell G. Schuh"
+     ]
+    },
+    {
+     "title": "Fashion",
+     "authors": [
+      "Akiko Fukai"
+     ]
+    },
+    {
+     "title": "Travels in Western India",
+     "authors": [
+      "James Tod"
+     ]
+    },
+    {
+     "title": "Folklore in Southern India",
+     "authors": [
+      "S. M. Natesa Sastri"
+     ]
+    },
+    {
+     "title": "Nyayavatara: the Earliest Jaina Work on Pure Logic",
+     "authors": [
+      "Siddhasena Divākara"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "karel jaromír erben kytice",
+   "gt": "Kytice / Karel Jaromír Erben",
+   "best": "Kytice / ['Karel Jaromír Erben']",
+   "conf": 1.0,
+   "correct_any_conf": true,
+   "ocr": "Karel Jaromír Erben Kytice",
+   "gt_title": "Kytice",
+   "gt_author": "Karel Jaromír Erben",
+   "candidates": [
+    {
+     "title": "Kytice z basni Karla Jaromira Erbena",
+     "authors": [
+      "Karel Jaromir Erben"
+     ]
+    },
+    {
+     "title": "Kytice z basni",
+     "authors": [
+      "Karel Jaromír Erben"
+     ]
+    },
+    {
+     "title": "Kytice z básní Karla Jaromíra Erbena",
+     "authors": [
+      "Karel Jaromír Erben"
+     ]
+    },
+    {
+     "title": "Karel Jaromír Erben's Book of Ballads Kytice (The Garland)",
+     "authors": [
+      "Nadia Grosser Nagarajan"
+     ]
+    },
+    {
+     "title": "Kytice z básní Karla Jaromíra Erbena",
+     "authors": [
+      "Karel Jaromír Erben"
+     ]
+    },
+    {
+     "title": "Kytice z pověstí národních",
+     "authors": [
+      "Karel Jaromír Erben"
+     ]
+    },
+    {
+     "title": "Rozbor knihy: Kytice - Karel Jaromír Erben",
+     "authors": [
+      "Maturitní četba za kafe"
+     ]
+    },
+    {
+     "title": "Kytice",
+     "authors": [
+      "Karel Jaromír Erben"
+     ]
+    },
+    {
+     "title": "Kytice z povesti narodnich",
+     "authors": [
+      "Karel Jaromír Erben"
+     ]
+    },
+    {
+     "title": "Karel Jaromír Erben",
+     "authors": [
+      "Julius Dolanský"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "karel jaromír erben",
+   "gt": "Kytice / Karel Jaromír Erben",
+   "best": "Karel Jaromír Erben / ['Josef Ošmera']",
+   "conf": 0.6,
+   "correct_any_conf": false,
+   "ocr": "Karel Jaromír Erben",
+   "gt_title": "Kytice",
+   "gt_author": "Karel Jaromír Erben",
+   "candidates": [
+    {
+     "title": "We Three Brothers",
+     "authors": [
+      "Karel Jaromir",
+      "Karel Jaromír Erben",
+      "Jan Jedli¿ka"
+     ]
+    },
+    {
+     "title": "Listen, Kids--",
+     "authors": [
+      "Karel Jaromír Erben"
+     ]
+    },
+    {
+     "title": "Karel Jaromír Erben o sobě",
+     "authors": [
+      "Karel Jaromír Erben"
+     ]
+    },
+    {
+     "title": "Kytice z básní Karla Jaromíra Erbena",
+     "authors": [
+      "Karel Jaromír Erben"
+     ]
+    },
+    {
+     "title": "Karel Jaromír Erben",
+     "authors": [
+      "Josef Ošmera"
+     ]
+    },
+    {
+     "title": "Sny",
+     "authors": [
+      "Karel Jaromír Erben",
+      "Karel Hynek Mácha"
+     ]
+    },
+    {
+     "title": "Holoubek",
+     "authors": [
+      "Antonín Dvořák"
+     ]
+    },
+    {
+     "title": "Kytice z básní",
+     "authors": [
+      "Karel Jaromír Erben",
+      "Karel-Jaromir Erben"
+     ]
+    },
+    {
+     "title": "Kytice",
+     "authors": [
+      "Karel Jaromír Erben"
+     ]
+    },
+    {
+     "title": "Kytice z pověstí národních (videokniha)",
+     "authors": [
+      "Karel Jaromír Erben"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "synthetic-in-catalog",
+   "query": "větrné hurce",
+   "gt": "Na Větrné hůrce / Emily Brontëová",
+   "best": "Na Větrné hůrce / ['Emily Brontë']",
+   "conf": 0.8,
+   "correct_any_conf": true,
+   "ocr": "Na Větrné hurce",
+   "gt_title": "Na Větrné hůrce",
+   "gt_author": "Emily Brontëová",
+   "candidates": [
+    {
+     "title": "Na Větrné hůrce",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Na Větrné hůrce",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights by Emily Bronte",
+     "authors": [
+      "Emily Bronte"
+     ]
+    },
+    {
+     "title": "Wuthering Heights Annotated",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Emily Bronte"
+     ]
+    },
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Эмили Бронте"
+     ]
+    },
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Emily Bronte"
+     ]
+    },
+    {
+     "title": "Wuthering Heights, Emily Brontë",
+     "authors": [
+      "Emily Bronte"
+     ]
+    },
+    {
+     "title": "Wuthering Heights",
+     "authors": [
+      "Emily Brontë"
+     ]
+    },
+    {
+     "title": "Příběh je mrtev?",
+     "authors": [
+      "Jiří Trávníček"
+     ]
+    }
+   ]
+  }
+ ]
+}

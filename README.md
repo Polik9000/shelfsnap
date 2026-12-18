@@ -20,6 +20,7 @@ v [docs/BENCHMARK.md](docs/BENCHMARK.md).
 | Celá fotka, Python (36 fotek, 1 707 knih) | 80,4 % hřbetů nalezeno; **69,9 %** knih z katalogu správně, **0,4 % chybně**, 29,7 % k ručnímu doplnění |
 | Celá fotka, **skutečná aplikace v prohlížeči** (WASM, 1 vlákno) | 80,7 % hřbetů nalezeno; **70,5 %** správně, **0,2 % chybně**; průměrně 9,0 s na fotku (90 % fotek do 11,9 s) |
 | Reálné fotky (8 fotek CC, většinou celé místnosti) | aplikace: 17 z 50 čitelných titulů identifikováno, 0 jistých shod mimo referenci (reference zatím neověřená člověkem) |
+| Online dohledání (58–60 hřbětů z testovací sady, odesílá se jen text) | Google Books: 26 jistých shod, všechny správně (u knih mimo katalog 11 z 20); Open Library: 17 správně, 2× španělské vydání správného díla |
 | Externí požadavky při rozpoznání | **0** (ověřuje E2E test) |
 
 Testovací data jsou hlavně syntetická. Než budete výsledky brát jako slib, přečtěte si

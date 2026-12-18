@@ -10,7 +10,7 @@
 | Google Books API | **0 Kč** | API nemá placenou úroveň. Kvóta projektu je 1 000 dotazů/den a 100/min/uživatele. Aplikace se zastaví na 900/den a 90/min (rezerva 10 %) a dotaz započítá ještě před odesláním. Po vyčerpání kvóty vrací Google HTTP 429, nic se neúčtuje. |
 | Open Library | **0 Kč** | Bez klíče. Aplikace drží ~1 dotaz/s a max. 1 000/den. |
 | Databáze ČtuApp | 0 Kč navíc | Po doplnění katalogového endpointu jde jen o malé dotazy (limit 30/min). Viz [CTUAPP_INTEGRACE.md](CTUAPP_INTEGRACE.md). |
-| GitHub Actions | 0 Kč v rámci free minut | CI ≈ 5–8 min na push. Test Google Books se spouští jen ručně, max. 100 dotazů na běh. |
+| GitHub Actions | 0 Kč v rámci free minut | CI ≈ 5–8 min na push. Test Google Books se spouští jen ručně, max. 100 dotazů na běh. Během vývoje proběhly 2 běhy po 60 dotazech, tj. 120 z 1 000 dotazů za den. |
 
 Data, která aplikace stahuje: při prvním spuštění modely OCR (≈ 12,7 MB) a runtime WASM
 (≈ 14,8 MB, gzip ≈ 3,8 MB). Pak je ukládá service worker a funguje offline. Do internetu

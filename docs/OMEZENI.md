@@ -9,9 +9,12 @@
   polic** (jedna police na fotku) a přepsat názvy. Benchmark (`research/bench`) je na to připravený.
 - **Referenční data reálných fotek přepsal AI asistent** a nejsou ověřená člověkem
   (`verified_by_human: false`). Před citováním čísel je zkontrolujte.
-- Knihy se jménem autora, ale **nečitelným názvem**, se online mohou chybně spárovat s knihou
-  *o* tom autorovi (např. „Johann Wolfgang Goethe“). Jistota se snižuje, i tak může dojít k chybě.
-  Proto se shody vždy potvrzují ručně (jedním tlačítkem).
+- Knihy se jménem autora, ale **nečitelným názvem**, se online mohou spárovat s knihou *o* tom
+  autorovi (např. „Jan Werich“ jako biografie). Pokud výsledky obsahují i knihy od téhož autora,
+  jistota se sníží na „ověřte“. Bez nich k chybě dojít může, proto se shody vždy potvrzují
+  ručně (jedním tlačítkem).
+- Online zdroje občas vrátí **jiné jazykové vydání** správného díla (Open Library: „Mesías de
+  Dune“ místo „Mesiáš Duny“). Vydání a ISBN je potřeba při potvrzení zkontrolovat.
 - **Rozmazané fotky** jsou nejtěžší podmínka (≈ 49 % identifikace na syntetických datech oproti
   ≈ 84 % při dobrém světle). Aplikace zatím neupozorní, že je fotka neostrá.
 - **Hřbety bez textu** se hledají jen mezi hřbety s textem ve stejné řadě. Samostatně stojící
