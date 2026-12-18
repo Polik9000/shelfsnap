@@ -102,3 +102,4 @@ Reference = ručně přepsané čitelné tituly (přepis provedl AI asistent, za
 | googlebooks | 60 | 2 | 58 | 26 | 26 | 0 |
 
 Vzorek: náhodné hřbety z testovací sady (2/3 knihy z katalogu, 1/3 mimo katalog) – měří, zda online zdroj dokáže knihu najít i bez místního katalogu.
+Open Library: poslední vyhodnocení běželo jen z mezipaměti předchozích běhů (dohromady 107 skutečně odeslaných dotazů). Google Books: běh v GitHub Actions s tvrdým limitem 60 dotazů (2 běhy po 60 dotazech, 120 z denní kvóty 1 000). Do vzorku se nedostaly hřbety bez textu a hřbety s textem kratším než 4 znaky; po vyčerpání limitu dotazů se další hřbety už nehledaly.
